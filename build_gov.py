@@ -133,12 +133,12 @@ STATE_CODES = {
 }
 
 # The single row for the federal government.
-FEDERAL_ROW = {"ein": "GOV-usajobs.gov", "name": "U.S. federal government (USAJobs)", "city": "",
+FEDERAL_ROW = {"ein": "GOV-usajobs.gov", "name": "U.S. federal government (USAJobs)", "city": "", "zip": "",
                "state": "US", "size_tier": "A", "website": "https://www.usajobs.gov",
                "gov_type": "federal", "population": "", "enrollment": "", "source": "usajobs"}
 
 # gov_orgs.csv columns.
-COLUMNS = ["ein", "name", "city", "state", "size_tier", "website", "gov_type", "population",
+COLUMNS = ["ein", "name", "city", "state", "zip", "size_tier", "website", "gov_type", "population",
            "enrollment", "source"]
 
 # Identify this program to the data sites, with a way to find out more.
@@ -326,6 +326,7 @@ def district_rows(records: Iterable[dict]) -> List[Dict[str, str]]:
         row.update(ein=f"LEA-{rec['leaid']}", name=(rec.get("lea_name") or "").strip(),
                    city=(rec.get("city_location") or rec.get("city_mailing") or "").strip(),
                    state=(rec.get("state_location") or rec.get("state_mailing") or "").strip(),
+                   zip=str(rec.get("zip_location") or rec.get("zip_mailing") or "").strip()[:5],
                    size_tier=tier_for(enrollment, ENROLLMENT_TIERS), website=website,
                    gov_type="school district", enrollment=str(enrollment), source="nces")
         rows.append(row)

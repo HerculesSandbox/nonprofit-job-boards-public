@@ -123,6 +123,8 @@ class DetectTests(unittest.TestCase):
         self.check("https://jobs.jobvite.com/acme-org/jobs", "jobvite", "acme-org")
         self.check("https://www.idealist.org/en/nonprofit/0a1b2c-acme-org", "idealist", "0a1b2c-acme-org")
         self.check("https://recruit.hirebridge.com/v3/Jobs/list.aspx?cid=7712", "hirebridge", "7712")
+        self.check("https://www.applitrack.com/springfield186/onlineapp/default.aspx", "applitrack", "springfield186")
+        self.check("https://www.schooljobs.com/careers/springfieldps", "neogov", "springfieldps")
 
     def test_patterns_stay_fast_on_long_strings(self):
         # A long unbroken run of letters (like minified code) once took hours to search.

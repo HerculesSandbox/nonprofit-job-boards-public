@@ -207,6 +207,8 @@ ATS_PATTERNS: List[Tuple[str, str, str]] = [
     ("breezy", r"(?<![a-z0-9-])([a-z0-9-]{1,63})\.breezy\.hr", "https://{1}.breezy.hr"),
     ("recruitee", r"(?<![a-z0-9-])([a-z0-9-]{1,63})\.recruitee\.com", "https://{1}.recruitee.com"),
     ("neogov", r"governmentjobs\.com/careers/([a-z0-9]+)", "https://www.governmentjobs.com/careers/{1}"),
+    # Frontline Recruiting and Hiring (AppliTrack): thousands of school districts post jobs here.
+    ("applitrack", r"applitrack\.com/([a-z0-9]+)/onlineapp", "https://www.applitrack.com/{1}/onlineapp/"),
     # NEOGOV's site for school districts.
     ("neogov", r"schooljobs\.com/careers/([a-z0-9]+)", "https://www.schooljobs.com/careers/{1}"),
     # UKG Ready (formerly Kronos Workforce Ready), common at small employers. The server name

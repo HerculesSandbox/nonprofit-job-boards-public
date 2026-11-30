@@ -148,6 +148,42 @@ class GuessTests(unittest.TestCase):
         self.assertEqual(fw.parse_wikidata(answer), {"000000005": "https://exampleartsfoundation.org/"})
 
 
+class DistrictTests(unittest.TestCase):
+    """School districts: their own domain patterns and page check."""
+
+    DISTRICT = {"ein": "LEA-1700001", "name": "SPRINGFIELD SCHOOL DISTRICT 186", "city": "SPRINGFIELD",
+                "state": "IL", "zip": "62701", "size_tier": "C", "gov_type": "school district", "website": ""}
+
+    def test_district_guesses(self):
+        guesses = fw.district_guesses(self.DISTRICT)
+        # The number first, then the place with each district ending, then the state's k12 domain.
+        self.assertEqual(guesses[:2], ["springfieldsd186.org", "springfield186.org"])
+        self.assertIn("springfieldschools.org", guesses)
+        self.assertEqual(guesses[-1], "springfield.k12.il.us")
+        # Abbreviations are spelled out, and initials are tried for longer names.
+        self.assertIn("fcps.org", fw.district_guesses({"name": "FAIRFAX CO PBLC SCHS", "state": "VA"}))
+
+    def test_district_page_check(self):
+        page = ("<title>Springfield Public Schools District 186</title>"
+                "<p>1900 W Monroe St, Springfield, IL 62704. Serving 13,000 students.</p>")
+        self.assertEqual(fw.district_page_ok(page, self.DISTRICT, "sps186.org"), "name+place")
+        # Same place name, wrong state: rejected.
+        other_state = page.replace("IL 62704", "MO 65802")
+        self.assertEqual(fw.district_page_ok(other_state, dict(self.DISTRICT, zip="62701", city="X"), "x.org"), "")
+
+    def test_districts_use_their_own_guesses(self):
+        site = "https://springfieldsd186.org"
+        page = "<title>Springfield SD 186</title><p>Springfield, Illinois schools</p>"
+
+        def fetch(url):
+            if url == site:
+                return url + "/", page
+            raise urllib.error.URLError("Name or service not known")
+
+        with mock.patch.object(fb, "fetch_home", fetch):
+            self.assertEqual(fw.guess_website(self.DISTRICT)["website"], site)
+
+
 class FullRunTest(unittest.TestCase):
 
     def setUp(self):

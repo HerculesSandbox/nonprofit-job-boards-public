@@ -60,7 +60,7 @@ import find_boards as fb
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # Bump this when the guessing rules change, so every organization is guessed again.
-WEBSITES_VERSION = "3"
+WEBSITES_VERSION = "3"  # District guesses are new rows, so no bump is needed.
 
 # Look again at organizations we found nothing for after this many days.
 RECHECK_DAYS = 90
@@ -142,6 +142,36 @@ HEAD_PATTERNS = [
 US_STATES = set(
     "AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ "
     "NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY PR GU VI AS MP".split())
+
+# School districts: words that say what kind of district it is. The district's place is the
+# words before the first of these ("austin" in "AUSTIN ISD", "round rock" in "ROUND ROCK ISD").
+DISTRICT_WORDS = {"independent", "unified", "consolidated", "community", "public", "city", "county",
+                  "school", "schools", "district", "isd", "cisd", "usd", "cusd", "sd", "csd", "unit",
+                  "union", "high", "elementary", "joint", "regional", "area", "central", "township",
+                  "parish", "borough", "no", "number", "of", "the", "r", "c", "j", "ps"}
+# The federal directory abbreviates district names ("FAIRFAX CO PBLC SCHS"); spell them out.
+DISTRICT_ABBREVIATIONS = {
+    "co": "county", "cty": "county", "pblc": "public", "pub": "public", "schs": "schools",
+    "sch": "school", "schl": "school", "dist": "district", "cons": "consolidated", "unif": "unified",
+    "ind": "independent", "indep": "independent", "twp": "township", "reg": "regional",
+    "elem": "elementary", "comm": "community", "cmty": "community", "hs": "high",
+}
+# Endings districts add to their place to make a domain: "austinisd", "springfieldschools", ...
+DISTRICT_SUFFIXES = ["isd", "schools", "k12", "sd", "usd", "publicschools", "ps", "cisd", "csd", "cusd"]
+# Full state names, for checking that a district's page is in the right state.
+STATE_NAMES = {
+    "AL": "alabama", "AK": "alaska", "AZ": "arizona", "AR": "arkansas", "CA": "california",
+    "CO": "colorado", "CT": "connecticut", "DE": "delaware", "DC": "district of columbia",
+    "FL": "florida", "GA": "georgia", "HI": "hawaii", "ID": "idaho", "IL": "illinois",
+    "IN": "indiana", "IA": "iowa", "KS": "kansas", "KY": "kentucky", "LA": "louisiana",
+    "ME": "maine", "MD": "maryland", "MA": "massachusetts", "MI": "michigan", "MN": "minnesota",
+    "MS": "mississippi", "MO": "missouri", "MT": "montana", "NE": "nebraska", "NV": "nevada",
+    "NH": "new hampshire", "NJ": "new jersey", "NM": "new mexico", "NY": "new york",
+    "NC": "north carolina", "ND": "north dakota", "OH": "ohio", "OK": "oklahoma", "OR": "oregon",
+    "PA": "pennsylvania", "RI": "rhode island", "SC": "south carolina", "SD": "south dakota",
+    "TN": "tennessee", "TX": "texas", "UT": "utah", "VT": "vermont", "VA": "virginia",
+    "WA": "washington", "WV": "west virginia", "WI": "wisconsin", "WY": "wyoming", "PR": "puerto rico",
+}
 
 # websites.csv columns.
 COLUMNS = ["ein", "name", "city", "state", "size_tier", "website", "source", "evidence", "tried",
@@ -230,6 +260,68 @@ def domain_guesses(name: str) -> List[str]:
     return [lab + ending for ending in ENDINGS for lab in labels]
 
 
+def district_place(name: str) -> Tuple[str, str]:
+    """
+    A school district's place and number: "SPRINGFIELD SCHOOL DISTRICT 186" -> ("springfield", "186"),
+    "ROUND ROCK ISD" -> ("roundrock", "").
+    """
+    words = [DISTRICT_ABBREVIATIONS.get(w, w) for w in re.findall(r"[a-z0-9]+", (name or "").lower())]
+    place = []
+    for w in words:
+        if w in DISTRICT_WORDS or w.isdigit():
+            break
+        place.append(w)
+    numbers = [w for w in words if w.isdigit()]
+    return "".join(place), (numbers[0] if numbers else "")
+
+
+def district_guesses(org: Dict[str, str]) -> List[str]:
+    """
+    Domains to try for a school district, most likely first: the place plus a district ending,
+    under .org, .net and the state's k12 domain ("austinisd.org", "springfield.k12.il.us").
+    """
+    place, number = district_place(org.get("name", ""))
+    if len(place) < 3:
+        return []
+    labels = [place + suffix for suffix in DISTRICT_SUFFIXES]
+    # Initials, which big districts often use: "fairfax county public schools" -> "fcps",
+    # "los angeles unified" -> "lau" + "sd" -> "lausd". Only from names of 3+ words, since
+    # shorter initials are too common.
+    words = [DISTRICT_ABBREVIATIONS.get(w, w) for w in re.findall(r"[a-z]+", org.get("name", "").lower())]
+    words = [w for w in words if w not in ("of", "the")]
+    if len(words) >= 3:
+        initials = "".join(w[0] for w in words)
+        labels += [initials, initials + "sd"]
+    if number:
+        # "Springfield School District 186" -> "sd186", "springfield186".
+        labels = [place + "sd" + number, place + number] + labels
+    state = (org.get("state") or "").lower()
+    guesses = [lab + ending for ending in (".org", ".net") for lab in labels]
+    # The state's k12 domain, older but still common: "springfield.k12.il.us".
+    if state:
+        guesses.append(f"{place}.k12.{state}.us")
+    return guesses
+
+
+def district_page_ok(page: str, org: Dict[str, str], domain: str) -> str:
+    """
+    "name+place" if a homepage is this school district's: its title or headings name the
+    district's place, the page talks about schools, and it gives the district's city or ZIP
+    and its state. Otherwise "".
+    """
+    if PARKED.search(page[:300_000]):
+        return ""
+    place, _ = district_place(org.get("name", ""))
+    head = squash(head_text(page).replace(domain.lower(), " "))
+    text = page.lower()
+    state = (org.get("state") or "").upper()
+    in_state = STATE_NAMES.get(state, "~") in text or bool(re.search(r"\b" + state + r"\b", page))
+    if place and place in head and re.search(r"\b(schools?|district|isd|students)\b", text) \
+            and mentions_place(page, org) and in_state:
+        return "name+place"
+    return ""
+
+
 def head_text(page: str) -> str:
     """The text of a page's title, social-media title and site name, and main headings, lowercased."""
     pieces = []
@@ -310,7 +402,11 @@ def guess_website(org: Dict[str, str]) -> Dict[str, str]:
     """Try domain guesses for one organization. Returns a websites.csv row."""
     row = new_row(org)
     tried = []
-    for domain in domain_guesses(org.get("name", "")):
+    # School districts have their own naming patterns and their own page check.
+    is_district = org.get("gov_type") == "school district"
+    guesses = district_guesses(org) if is_district else domain_guesses(org.get("name", ""))
+    page_check = district_page_ok if is_district else page_names_org
+    for domain in guesses:
         tried.append(domain)
         try:
             # fetch_home also tries "www." and http, and broken certificates.
@@ -321,7 +417,7 @@ def guess_website(org: Dict[str, str]) -> Dict[str, str]:
         # A guess that forwards to a directory or social-media page isn't the organization's site.
         if BLOCKED_HOSTS.search(hostname(final_url)):
             continue
-        evidence = page_names_org(page, org, domain)
+        evidence = page_check(page, org, domain)
         if evidence:
             row.update(website=home_address(final_url), source="guess", evidence=evidence)
             break
@@ -393,7 +489,8 @@ def write_websites(path: str, rows: Iterable[Dict[str, str]]) -> None:
 def sort_key(org: Dict[str, str]) -> Tuple[int, float]:
     """Biggest tiers first; within a tier, largest revenue or assets (for foundations) first."""
     order = {t: i for i, t in enumerate(fb.TIER_ORDER)}
-    size = max(float(org.get("revenue") or 0), float(org.get("assets") or 0))
+    # Revenue or assets for nonprofits, enrollment or population for governments.
+    size = max(float(org.get(k) or 0) for k in ("revenue", "assets", "enrollment", "population"))
     return order.get(org.get("size_tier", ""), 9), -size
 
 
@@ -439,6 +536,8 @@ def print_summary(rows: Dict[str, Dict[str, str]], checked: int) -> None:
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Find websites for organizations whose returns listed none.")
     parser.add_argument("--orgs", default=os.path.join(HERE, "orgs.csv"), help="Input: orgs.csv from stage 1.")
+    parser.add_argument("--gov-orgs", default=os.path.join(HERE, "gov_orgs.csv"),
+                        help="Optional: gov_orgs.csv from build_gov.py (mostly school districts need websites).")
     parser.add_argument("--out", default=os.path.join(HERE, "websites.csv"), help="Output (and progress file).")
     parser.add_argument("--max-minutes", type=float, default=None, help="Stop starting guesses after this many minutes.")
     parser.add_argument("--limit", type=int, default=None, help="Guess for at most this many organizations.")
@@ -450,7 +549,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     today = datetime.date.today()
 
     # The organizations that need a website, and what earlier runs found for them.
-    orgs = sorted((o for o in read_csv(args.orgs) if needs_website(o)), key=sort_key)
+    orgs = sorted((o for o in read_csv(args.orgs) + read_csv(args.gov_orgs) if needs_website(o)), key=sort_key)
     earlier = {r["ein"]: r for r in read_csv(args.out)}
     # Keep only rows for organizations still on the list (an org that now lists a website drops off).
     rows = {o["ein"]: earlier[o["ein"]] for o in orgs if o["ein"] in earlier}

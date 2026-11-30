@@ -71,6 +71,8 @@ nothing found are tried again after 90 days. Results land on the branch `results
   elections) and districts that seldom have staff (utility, fire, drainage) are left off.
 - **School districts** with 5,000+ students from the federal school directory (NCES Common Core
   of Data, via the Urban Institute's Education Data API).
+  The directory has no websites, so `find_websites.py` guesses district domains (`austinisd.org`,
+  `springfield.k12.il.us`), and the crawl and reverse search also look for Frontline AppliTrack boards.
 - **Size tiers** from Census population (A: 250,000+, B: 50,000+) and enrollment (A: 50,000+,
   B: 15,000+). State agencies are tier A.
 - **Federal jobs** are one row pointing to USAJobs, where nearly every agency hires.

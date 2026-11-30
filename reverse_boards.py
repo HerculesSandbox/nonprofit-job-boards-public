@@ -120,6 +120,9 @@ SYSTEMS: Dict[str, Dict] = {
                    "keep": r"greenhouse\.io/", "workers": 5, "pause": 0.2},
     "lever": {"surts": ["co,lever,jobs)/"], "keep": r"jobs\.lever\.co/", "workers": 5, "pause": 0.2},
     "ashby": {"surts": ["com,ashbyhq,jobs)/"], "keep": r"jobs\.ashbyhq\.com/", "workers": 5, "pause": 0.2},
+    # Frontline AppliTrack: school districts' hiring system.
+    "applitrack": {"surts": ["com,applitrack)/"], "keep": r"applitrack\.com/[a-z0-9]+/onlineapp",
+                   "workers": 3, "pause": 0.5},
     # NEOGOV: most cities, counties and school districts post jobs here.
     "neogov": {"surts": ["com,governmentjobs)/careers/", "com,schooljobs)/careers/"],
                "keep": r"(?:governmentjobs|schooljobs)\.com/careers/[a-z0-9]+", "workers": 3, "pause": 0.5},
@@ -136,7 +139,7 @@ NAME_NOISE = {"inc", "incorporated", "the", "of", "and", "corp", "corporation", 
               # The hiring systems' own names, which appear in many page titles.
               "paylocity", "adp", "paycom", "ukg", "ultipro", "workday", "icims", "bamboohr",
               "applicantpro", "jazzhr", "isolved", "dayforce", "paycor", "greenhouse", "lever", "ashby",
-              "neogov", "governmentjobs", "schooljobs"}
+              "neogov", "governmentjobs", "schooljobs", "applitrack", "frontline", "online", "application"}
 
 # Only legal endings are ignored when comparing a board ID with a name ("woundedwarriorproject"
 # matches "WOUNDED WARRIOR PROJECT INC", but "accenture" doesn't match "ACCENTURE FOUNDATION INC").
