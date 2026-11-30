@@ -6,7 +6,8 @@
 - Explain what a command does before running it or asking me to approve it.
 - I work in short gaps. Don't leave values for me to fill in (versions, paths, names). If you need
   information, tell me how to find it or ask, then build it into the code.
-- Make changes on a new branch, not directly on `main`, so I can review before merging.
+- Make changes on a new branch, not directly on `main`. When a pull request is ready, ask me
+  whether to merge it; once I say yes, merge it yourself, so I don't have to switch to GitHub.
 - Never commit secrets. API keys go in `.env` (ignored by git); list the key names in `.env.example`.
 
 ## This project
