@@ -1,0 +1,38 @@
+Crawls: CC-MAIN-2026-47, CC-MAIN-2026-43, CC-MAIN-2026-39
+  CC-MAIN-2026-47 paylocity: 2 blocks, 3409 new boards
+Traceback (most recent call last):
+  File "/home/runner/work/nonprofit-job-boards-public/nonprofit-job-boards-public/reverse_boards.py", line 660, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/nonprofit-job-boards-public/nonprofit-job-boards-public/reverse_boards.py", line 621, in main
+    boards = boards_in_crawls(crawls, systems)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nonprofit-job-boards-public/nonprofit-job-boards-public/reverse_boards.py", line 265, in boards_in_crawls
+    lists = list(pool.map(lambda b: read_block(crawl, b), blocks[system]))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nonprofit-job-boards-public/nonprofit-job-boards-public/reverse_boards.py", line 265, in <lambda>
+    lists = list(pool.map(lambda b: read_block(crawl, b), blocks[system]))
+                                    ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nonprofit-job-boards-public/nonprofit-job-boards-public/reverse_boards.py", line 235, in read_block
+    text = gzip.decompress(resp.read()).decode("utf-8", errors="replace")
+                           ^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 510, in read
+    s = self._safe_read(self.length)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 671, in _safe_read
+    raise IncompleteRead(data, amt - len(data))
+http.client.IncompleteRead: IncompleteRead(89474 bytes read, 158836 more expected)
