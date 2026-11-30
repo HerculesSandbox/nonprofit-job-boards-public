@@ -68,7 +68,7 @@ TIMEOUT = 30
 
 # How many boards of one system to read at once, and the pause after each request.
 # Shared hosts (one company serving thousands of boards) get fewer at a time.
-PACE = {"default": (4, 0.3), "workday": (4, 0.3), "adp": (3, 0.5), "paylocity": (3, 0.5),
+PACE = {"default": (4, 0.3), "workday": (4, 0.3), "adp": (2, 1.5), "paylocity": (3, 0.5),
         "greenhouse": (6, 0.1), "lever": (6, 0.1), "ashby": (6, 0.1), "bamboohr": (6, 0.1)}
 
 # Words in a job title that point to impact, data and evaluation work. Matched as whole words
@@ -89,34 +89,18 @@ SENIOR = re.compile(r"\b(chief|vice president|vp|svp|evp|director|head of|execut
 # Systems with no reader yet: the run saves a few raw pages from each into samples/.
 # Each entry lists extra addresses to try besides the board page; {id} is the board ID.
 SAMPLE_SYSTEMS = {
-    "paylocity": ["https://recruiting.paylocity.com/recruiting/v2/api/feed/jobs/{id}"],
-    "paycom": [],
-    "ukg": [],
-    "icims": ["{board}/search?pr=0&in_iframe=1"],
-    "isolved": [],
-    "jazzhr": [],
+    "paycom": ["https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey={id}&fromHomepage=1"],
     "ukg_ready": [],
-    "applicantpro": [],
-    "paycor": [],
-    "oracle": [],
     "dayforce": [],
-    "neogov": ["https://www.governmentjobs.com/careers/home/index?agency={id}&sort=PositionTitle"
-               "&isDescendingSort=false"],
     "applitrack": [],
-    "rippling": ["https://ats.rippling.com/api/v2/board/{id}/jobs"],
+    "rippling": ["https://ats.rippling.com/api/v2/board/{id}/jobs", "https://ats.rippling.com/api/board/{id}/jobs"],
     "taleo": [],
-    "applicantstack": [],
-    "trinet": [],
-    "careerplug": [],
     "gusto": [],
-    "hiringthing": [],
     "idealist": [],
-    "peopleadmin": [],
-    "pinpoint": ["{board}/postings.json"],
-    "jobvite": [],
+    "peopleadmin": ["{board}?page=1"],
+    "pinpoint": ["{board}/postings.json", "{board}/api/v1/job_postings"],
     "zoho": [],
-    "hirebridge": [],
-    "hireology": [],
+    "hireology": ["https://api.hireology.com/v2/public/careers/{id}"],
     "successfactors": [],
     "clearcompany": [],
     "teamtailor": [],
@@ -147,9 +131,26 @@ def get_json(url: str, data: Optional[dict] = None, headers: Optional[Dict[str, 
     if body is not None:
         req_headers["Content-Type"] = "application/json"
     req_headers.update(headers or {})
-    req = urllib.request.Request(url, data=body, headers=req_headers)
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-        return json.loads(resp.read().decode("utf-8", errors="replace"))
+    return json.loads(fetch_text(url, body, req_headers))
+
+
+def fetch_text(url: str, body: Optional[bytes] = None, headers: Optional[Dict[str, str]] = None) -> str:
+    """
+    Fetch a URL's text. When the system answers "429 Too Many Requests" or "503 Service
+    Unavailable" (both mean "slow down"), wait and try again: 20 seconds, then 60.
+    """
+    req_headers = {"User-Agent": fb.USER_AGENT, "Accept-Language": "en-US,en;q=0.9"}
+    req_headers.update(headers or {})
+    for wait in (20, 60, None):
+        req = urllib.request.Request(url, data=body, headers=req_headers)
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+                return resp.read().decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as err:
+            if err.code not in (429, 503) or wait is None:
+                raise
+            time.sleep(wait)
+    raise RuntimeError("unreachable")  # The loop always returns or raises.
 
 
 def job(platform: str, board_id: str, job_id, title, job_url: str, location="", department="",
@@ -351,12 +352,213 @@ def read_breezy(board: Dict[str, str]) -> List[Dict[str, str]]:
     return rows
 
 
+# Systems whose answer format we've only seen partly: the first answer from each is saved to
+# samples/shapes.txt, so the next code change can be checked against real data.
+SHAPES: Dict[str, str] = {}
+SHAPES_LOCK = threading.Lock()
+
+
+def note_shape(system: str, url: str, text: str) -> None:
+    """Keep the first non-empty answer from a system (its first 3,000 characters)."""
+    with SHAPES_LOCK:
+        if system not in SHAPES and text.strip():
+            SHAPES[system] = f"URL: {url}\n{text[:3000]}"
+
+
+def clean_text(fragment: str) -> str:
+    """Visible text of an HTML fragment: tags removed, "&amp;" turned back into "&", spaces tidied."""
+    return " ".join(fb.html.unescape(re.sub(r"<[^>]+>", " ", fragment or "")).split())
+
+
+# The link reader: systems whose board pages list every job as a link with a recognizable address.
+# For each: the job-link pattern (groups: address, job ID, link text), and the page to read
+# ({board} is the board address, {page} the page number for boards split over pages).
+LINK_SYSTEMS = {
+    "jazzhr": (r'href="(https?://[a-z0-9-]+\.applytojob\.com/apply/([A-Za-z0-9]+)/[^"]*)"[^>]*>(.*?)</a>', "{board}"),
+    "careerplug": (r'href="(/jobs/(\d+)[^"]*)"[^>]*>(.*?)</a>', "{board}"),
+    "hiringthing": (r'href="(/job/(\d+)/[^"]*)"[^>]*>(.*?)</a>', "{board}"),
+    "applicantstack": (r'href="(https?://[^"]*applicantstack\.com/x/detail/([a-z0-9]+)[^"]*)"[^>]*>(.*?)</a>', "{board}"),
+    "hirebridge": (r'href="([^"]*jid=(\d+)[^"]*)"[^>]*>(.*?)</a>', "{board}"),
+    "trinet": (r'href="([^"]*/jobs/(\d+)[^"]*)"[^>]*>(.*?)</a>', "{board}"),
+    "jobvite": (r'href="(/[a-z0-9-]+/job/([A-Za-z0-9]+))"[^>]*>(.*?)</a>', "{board}"),
+    "paycor": (r'href="([^"]*JobIntroduction\.action[^"]*id=([0-9a-f]+)[^"]*)"[^>]*>(.*?)</a>', "{board}"),
+    "icims": (r'href="(https?://[^"]*icims\.com/jobs/(\d+)/[^"]*)"[^>]*>(.*?)</a>',
+              "{root}/jobs/search?pr={page}&in_iframe=1"),
+}
+# Link text that isn't a job title.
+NOT_TITLES = re.compile(r"^(learn more|apply( now)?|view( job| details)?|details|read more|more info|share)$", re.I)
+
+
+def read_links(board: Dict[str, str]) -> List[Dict[str, str]]:
+    """Read a board in LINK_SYSTEMS: fetch its page(s) and turn each job link into a row."""
+    system = board["ats_platform"]
+    pattern, page_url = LINK_SYSTEMS[system]
+    # iCIMS addresses end in "/jobs"; its search pages hang off the part before that.
+    root = re.sub(r"/jobs/?$", "", board["board_url"].rstrip("/"))
+    found: Dict[str, Dict[str, str]] = {}
+    for page in range(10 if "{page}" in page_url else 1):
+        url = page_url.format(board=board["board_url"], root=root, page=page)
+        final, text = fb.fetch_with_fallback(url)
+        before = len(found)
+        for href, job_id, label in re.findall(pattern, text, re.IGNORECASE | re.DOTALL):
+            title = clean_text(label)
+            # iCIMS prefixes "Job Title"; CareerPlug appends "Location: ...".
+            title = re.sub(r"^Job Title\s+", "", title)
+            location = ""
+            if " Location: " in title:
+                title, location = title.split(" Location: ", 1)
+            if not title or NOT_TITLES.match(title):
+                continue
+            # A job linked twice keeps its first, fuller entry.
+            found.setdefault(job_id, job(system, board["board_id"], job_id, title,
+                                         urllib.parse.urljoin(final, fb.html.unescape(href)), location=location))
+        # No new jobs on this page: the last page was the one before.
+        if len(found) == before or len(found) >= MAX_JOBS_PER_BOARD:
+            break
+    return list(found.values())
+
+
+def read_paylocity(board: Dict[str, str]) -> List[Dict[str, str]]:
+    """Paylocity: the board page embeds its job list as window.pageData = {...}."""
+    final, text = fb.fetch_with_fallback(board["board_url"])
+    m = re.search(r"window\.pageData\s*=\s*(\{.*?\});\s*\n", text, re.DOTALL)
+    if not m:
+        raise ValueError("no pageData on the board page")
+    data = json.loads(m.group(1))
+    jobs = data.get("Jobs") or []
+    if jobs:
+        note_shape("paylocity", final, json.dumps(jobs[:2]))
+    rows = []
+    for j in jobs:
+        loc = j.get("JobLocation") or {}
+        job_id = j.get("JobId")
+        rows.append(job("paylocity", board["board_id"], job_id, j.get("JobTitle"),
+                        f"https://recruiting.paylocity.com/Recruiting/Jobs/Details/{job_id}",
+                        location=place(loc.get("City"), loc.get("State")) or j.get("LocationName"),
+                        department=j.get("HiringDepartment"), posted=j.get("PublishedDate"),
+                        remote=j.get("IsRemote")))
+    return rows
+
+
+def read_neogov(board: Dict[str, str]) -> List[Dict[str, str]]:
+    """
+    NEOGOV (governmentjobs.com, schooljobs.com): the board page's script asks the same address
+    for the job list with an "X-Requested-With" header, 10 or so jobs a page.
+    """
+    host = "https://www.schooljobs.com" if "schooljobs.com" in board["board_url"] else "https://www.governmentjobs.com"
+    agency = board["board_id"]
+    found: Dict[str, Dict[str, str]] = {}
+    for page in range(1, 51):
+        url = (f"{host}/careers/home/index?agency={agency}&sort=PostingDate&isDescendingSort=true"
+               f"&page={page}")
+        text = fetch_text(url, headers={"X-Requested-With": "XMLHttpRequest", "Accept": "text/html, */*"})
+        if page == 1:
+            note_shape("neogov", url, text)
+        before = len(found)
+        for href, job_id, label in re.findall(r'href="(/careers/[a-z0-9]+/jobs/(\d+)/[^"]*)"[^>]*>(.*?)</a>',
+                                              text, re.IGNORECASE | re.DOTALL):
+            title = clean_text(label)
+            if title and not NOT_TITLES.match(title):
+                found.setdefault(job_id, job("neogov", agency, job_id, title, host + fb.html.unescape(href)))
+        if len(found) == before or len(found) >= MAX_JOBS_PER_BOARD:
+            break
+        time.sleep(0.3)
+    return list(found.values())
+
+
+def read_ukg(board: Dict[str, str]) -> List[Dict[str, str]]:
+    """UKG Pro (UltiPro): the board page POSTs a search to .../JobBoardView/LoadSearchResults, 50 at a time."""
+    m = re.match(r"(https://[^/]+)/([A-Za-z0-9]+)/JobBoard/([0-9a-f-]{36})", board["board_url"], re.IGNORECASE)
+    if not m:
+        raise ValueError("not a UKG Pro board address")
+    host, tenant, guid = m.groups()
+    api = f"{host}/{tenant}/JobBoard/{guid}/JobBoardView/LoadSearchResults"
+    rows, skip = [], 0
+    while skip < MAX_JOBS_PER_BOARD:
+        data = get_json(api, {"opportunitySearch": {"Top": 50, "Skip": skip, "QueryString": "",
+                                                    "OrderBy": [{"Value": "postedDateDesc", "PropertyName": "PostedDate",
+                                                                 "Ascending": False}], "Filters": []},
+                              "matchCriteria": {"PreferredJobs": [], "Educations": [], "LicenseAndCertifications": [],
+                                                "Skills": [], "hasNoLicenses": False, "SkippedSkills": []}})
+        if skip == 0:
+            note_shape("ukg", api, json.dumps(data)[:3000])
+        opps = data.get("opportunities") or []
+        for o in opps:
+            locs = o.get("Locations") or [{}]
+            addr = (locs[0] or {}).get("Address") or {}
+            rows.append(job("ukg", board["board_id"], o.get("Id"), o.get("Title"),
+                            f"{host}/{tenant}/JobBoard/{guid}/OpportunityDetail?opportunityId={o.get('Id')}",
+                            location=place(addr.get("City"), (addr.get("State") or {}).get("Code")),
+                            department=o.get("JobCategoryName"), posted=o.get("PostedDate")))
+        skip += 50
+        if not opps or skip >= (data.get("totalCount") or 0):
+            break
+    return rows
+
+
+def read_oracle(board: Dict[str, str]) -> List[Dict[str, str]]:
+    """Oracle Recruiting Cloud: the candidate site reads a public REST resource, 200 at a time."""
+    m = re.match(r"https://([^/]+)/hcmUI/CandidateExperience/[a-z-]+/sites/([A-Za-z0-9_-]+)", board["board_url"], re.I)
+    if not m:
+        raise ValueError("not an Oracle candidate site address")
+    host, site = m.groups()
+    rows, offset = [], 0
+    while offset < MAX_JOBS_PER_BOARD:
+        url = (f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true"
+               f"&expand=requisitionList&finder=findReqs;siteNumber={site},limit=200,offset={offset}")
+        data = get_json(url)
+        if offset == 0:
+            note_shape("oracle", url, json.dumps(data)[:3000])
+        items = data.get("items") or [{}]
+        reqs = items[0].get("requisitionList") or []
+        for r in reqs:
+            rows.append(job("oracle", board["board_id"], r.get("Id"), r.get("Title"),
+                            f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{r.get('Id')}",
+                            location=r.get("PrimaryLocation"), department=r.get("Organization"),
+                            posted=r.get("PostedDate"), remote=r.get("WorkplaceType")))
+        offset += 200
+        if len(reqs) < 200:
+            break
+    return rows
+
+
+def read_applicantpro(board: Dict[str, str]) -> List[Dict[str, str]]:
+    """
+    ApplicantPro and isolved Hire (one platform): the board page names its "domain_id", and the
+    page's script loads the jobs from /core/jobs/{domain_id}.
+    """
+    final, text = fb.fetch_with_fallback(board["board_url"])
+    m = re.search(r'"domain_id"\s*:\s*"(\d+)"', text)
+    if not m:
+        raise ValueError("no domain_id on the board page")
+    host = urllib.parse.urlsplit(final).netloc
+    url = f"https://{host}/core/jobs/{m.group(1)}"
+    data = get_json(url)
+    note_shape(board["ats_platform"], url, json.dumps(data)[:3000])
+    # The list may sit at the top or under "data"; accept either.
+    jobs = data.get("data", data) if isinstance(data, dict) else data
+    jobs = jobs.get("jobs", []) if isinstance(jobs, dict) else jobs
+    rows = []
+    for j in jobs or []:
+        job_id = j.get("id") or j.get("jobId")
+        rows.append(job(board["ats_platform"], board["board_id"], job_id, j.get("title") or j.get("jobTitle"),
+                        j.get("jobUrl") or f"https://{host}/jobs/{job_id}",
+                        location=place(j.get("city"), j.get("abbreviation") or j.get("state")),
+                        department=j.get("department") or j.get("categoryName"),
+                        posted=j.get("startDate") or j.get("postedDate"), remote=j.get("workplaceType")))
+    return rows
+
+
 # Which reader handles which system.
 READERS: Dict[str, Callable[[Dict[str, str]], List[Dict[str, str]]]] = {
     "workday": read_workday, "greenhouse": read_greenhouse, "lever": read_lever, "ashby": read_ashby,
     "bamboohr": read_bamboohr, "smartrecruiters": read_smartrecruiters, "adp": read_adp,
     "workable": read_workable, "recruitee": read_recruitee, "breezy": read_breezy,
+    "paylocity": read_paylocity, "neogov": read_neogov, "ukg": read_ukg, "oracle": read_oracle,
+    "applicantpro": read_applicantpro, "isolved": read_applicantpro,
 }
+# Every system in LINK_SYSTEMS uses the link reader.
+READERS.update({system: read_links for system in LINK_SYSTEMS})
 
 
 # ---------------------------------------------------------------------------
@@ -508,6 +710,13 @@ def main(argv: Optional[List[str]] = None) -> int:
         t.start()
     for t in threads:
         t.join()
+
+    # The first answers from systems whose format we've only partly seen.
+    if SHAPES and not args.no_samples:
+        os.makedirs(args.samples, exist_ok=True)
+        with open(os.path.join(args.samples, "shapes.txt"), "w", encoding="utf-8") as f:
+            for system, text in sorted(SHAPES.items()):
+                f.write(f"===== {system}\n{text}\n\n")
 
     # Merge with the last run: keep first_seen for jobs still open, and keep the last run's
     # jobs for boards that failed or weren't reached this time.
