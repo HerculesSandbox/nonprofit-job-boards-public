@@ -120,6 +120,12 @@ SYSTEMS: Dict[str, Dict] = {
                    "keep": r"greenhouse\.io/", "workers": 5, "pause": 0.2},
     "lever": {"surts": ["co,lever,jobs)/"], "keep": r"jobs\.lever\.co/", "workers": 5, "pause": 0.2},
     "ashby": {"surts": ["com,ashbyhq,jobs)/"], "keep": r"jobs\.ashbyhq\.com/", "workers": 5, "pause": 0.2},
+    # Frontline AppliTrack: school districts' hiring system.
+    "applitrack": {"surts": ["com,applitrack)/"], "keep": r"applitrack\.com/[a-z0-9]+/onlineapp",
+                   "workers": 3, "pause": 0.5},
+    # NEOGOV: most cities, counties and school districts post jobs here.
+    "neogov": {"surts": ["com,governmentjobs)/careers/", "com,schooljobs)/careers/"],
+               "keep": r"(?:governmentjobs|schooljobs)\.com/careers/[a-z0-9]+", "workers": 3, "pause": 0.5},
 }
 
 # Words that say nothing about which organization a name is, removed before comparing names.
@@ -132,7 +138,8 @@ NAME_NOISE = {"inc", "incorporated", "the", "of", "and", "corp", "corporation", 
               "recruiting", "recruitment", "hiring", "positions", "open", "listings", "welcome", "to",
               # The hiring systems' own names, which appear in many page titles.
               "paylocity", "adp", "paycom", "ukg", "ultipro", "workday", "icims", "bamboohr",
-              "applicantpro", "jazzhr", "isolved", "dayforce", "paycor", "greenhouse", "lever", "ashby"}
+              "applicantpro", "jazzhr", "isolved", "dayforce", "paycor", "greenhouse", "lever", "ashby",
+              "neogov", "governmentjobs", "schooljobs", "applitrack", "frontline", "online", "application"}
 
 # Only legal endings are ignored when comparing a board ID with a name ("woundedwarriorproject"
 # matches "WOUNDED WARRIOR PROJECT INC", but "accenture" doesn't match "ACCENTURE FOUNDATION INC").
@@ -588,6 +595,8 @@ def combine(orgs: List[Dict[str, str]], crawl_rows: List[Dict[str, str]],
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Find job boards by searching Common Crawl.")
     parser.add_argument("--orgs", default=os.path.join(HERE, "orgs.csv"))
+    parser.add_argument("--gov-orgs", default=os.path.join(HERE, "gov_orgs.csv"),
+                        help="Optional: gov_orgs.csv from build_gov.py, matched alongside orgs.csv.")
     parser.add_argument("--boards", default=os.path.join(HERE, "boards.csv"), help="find_boards.py's output.")
     parser.add_argument("--out", default=os.path.join(HERE, "reverse_boards.csv"))
     parser.add_argument("--combined", default=os.path.join(HERE, "job_boards.csv"))
@@ -598,7 +607,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     started = time.monotonic()
     stop_at = started + args.max_minutes * 60 if args.max_minutes is not None else None
     systems = [s.strip() for s in args.systems.split(",") if s.strip()] or list(SYSTEMS)
-    orgs = read_csv(args.orgs)
+    # Nonprofits, plus government employers if build_gov.py's list is here.
+    orgs = read_csv(args.orgs) + read_csv(args.gov_orgs)
     matcher = OrgMatcher(orgs)
     # Earlier visits, so reruns only visit new or stale boards.
     results = {r["board_url"].lower(): r for r in read_csv(args.out)}

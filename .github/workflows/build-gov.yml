@@ -1,0 +1,109 @@
+# Builds gov_orgs.csv, the list of government employers (build_gov.py): cities, counties, states,
+# special districts and tribes from the .gov list; school districts from the federal school
+# directory; Census populations for size tiers; one row for federal jobs (USAJobs).
+# Runs on GitHub's computers because the Census and school-directory sites aren't reachable
+# from Claude's network. Results go to results/gov-<branch>; the job-board crawl and the
+# reverse search read gov_orgs.csv from results/gov-main.
+
+name: Build government list
+
+on:
+  # The "Run workflow" button in the Actions tab.
+  workflow_dispatch:
+  # Runs when the builder changes, on any branch including main after a merge.
+  push:
+    branches-ignore: ["results/**"]
+    paths:
+      - "build_gov.py"
+      - ".github/workflows/build-gov.yml"
+  # Monthly on the 2nd at 06:13 UTC, a day after the nonprofit list, for new .gov domains.
+  schedule:
+    - cron: "13 6 2 * *"
+  # A pull request runs only the tests.
+  pull_request:
+    paths:
+      - "build_gov.py"
+      - "tests/**"
+      - ".github/workflows/build-gov.yml"
+
+# Needed to push the side branch with the results.
+permissions:
+  contents: write
+
+# A second run on the same branch waits for the first.
+concurrency:
+  group: build-gov-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v5
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Run the tests
+        run: python -m unittest discover -s tests -v
+
+  build:
+    needs: tests
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    # A few downloads; the school directory comes in pages and takes the longest.
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      # "set +e" lets the step finish so the exit code is saved; "tee" keeps the log.
+      - name: Build the government list
+        run: |
+          set +e
+          python -u build_gov.py 2>&1 | tee gov_summary.txt
+          echo "${PIPESTATUS[0]}" > exit_code.txt
+
+      - name: Write the run summary
+        if: always()
+        run: |
+          echo '### Government list build' >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          cat gov_summary.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || echo "(no summary)" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+
+      # Push gov_orgs.csv and the log to results/gov-<branch>, even after a failure.
+      - name: Push the result to a side branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RESULTS_BRANCH="results/gov-${GITHUB_REF_NAME}"
+          OUT="$(mktemp -d)"
+          for f in gov_orgs.csv gov_summary.txt exit_code.txt; do
+            if [ -f "$f" ]; then cp "$f" "$OUT"/; fi
+          done
+          cd "$OUT"
+          git init -q -b "$RESULTS_BRANCH"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Government list built from ${GITHUB_REF_NAME} at ${GITHUB_SHA::7}"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$RESULTS_BRANCH"
+
+      - name: Report the builder's result
+        if: always()
+        run: |
+          CODE="$(cat exit_code.txt 2>/dev/null || echo 1)"
+          echo "Builder exit code: $CODE"
+          exit "$CODE"
