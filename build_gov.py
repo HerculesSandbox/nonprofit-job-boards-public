@@ -58,7 +58,8 @@ DOTGOV_URL = "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current
 # Census population estimates for states, counties, cities and towns (one file covers all).
 # Newest first; the first that downloads is used. {y} is the last year in the file.
 POPULATION_URLS = [
-    "https://www2.census.gov/programs-surveys/popest/datasets/2020-{y}/cities/totals/sub-est{y}.csv"
+    # .format(y=y) fills in the year; without it the address would contain a literal "{y}".
+    "https://www2.census.gov/programs-surveys/popest/datasets/2020-{y}/cities/totals/sub-est{y}.csv".format(y=y)
     for y in (2025, 2024, 2023)
 ]
 
@@ -66,6 +67,14 @@ POPULATION_URLS = [
 # Newest first; the first year that answers is used.
 DISTRICTS_URL = "https://educationdata.urban.org/api/v1/school-districts/ccd/directory/{year}/"
 DISTRICT_YEARS = [2024, 2023, 2022]
+
+# The directory above has no website field. NCES's map service (EDGE) publishes district
+# administrative data as map layers that can be queried like a database; we try its layers,
+# newest school year first, for a website field. {layer} is the layer's name.
+EDGE_URL = ("https://nces.ed.gov/opengis/rest/services/School_District_Boundaries/{layer}/MapServer/0/query"
+            "?where=1%3D1&outFields=*&returnGeometry=false&f=json&resultOffset={offset}&resultRecordCount=1000")
+EDGE_LAYERS = ["EDGE_ADMINDATA_SCHOOLDISTRICTS_SY2425", "EDGE_ADMINDATA_SCHOOLDISTRICTS_SY2324",
+               "EDGE_ADMINDATA_SCHOOLDISTRICTS_SY2223", "EDGE_ADMINDATA_SCHOOLDISTRICTS_SY2122"]
 
 # .gov domain types to keep, and the gov_type we record for each.
 DOTGOV_TYPES = {
@@ -344,6 +353,42 @@ def fetch_districts() -> Tuple[List[dict], str]:
     return [], ""
 
 
+def edge_websites() -> Dict[str, str]:
+    """
+    {district ID: website} from NCES's map service, or {} if no layer answers or none has a
+    website field. Prints the fields it found either way, so a missing field shows in the log.
+    """
+    for layer in EDGE_LAYERS:
+        sites: Dict[str, str] = {}
+        offset = 0
+        try:
+            while True:
+                page = json.loads(download(EDGE_URL.format(layer=layer, offset=offset), tries=2))
+                if "error" in page:
+                    raise ValueError(page["error"])
+                # Each feature's "attributes" holds one district's fields.
+                rows = [f.get("attributes", {}) for f in page.get("features", [])]
+                if offset == 0:
+                    print(f"School map service {layer}: fields {sorted(rows[0]) if rows else 'none'}")
+                for attrs in rows:
+                    # Field names differ by year; match them without regard to case.
+                    lower = {k.lower(): v for k, v in attrs.items()}
+                    lea = str(lower.get("leaid") or "").strip()
+                    site = str(lower.get("website") or lower.get("url") or "").strip()
+                    if lea and site and site.lower() not in ("none", "n/a", "m"):
+                        sites[lea] = site
+                # The service says when more records remain past this page.
+                if not rows or not page.get("exceededTransferLimit"):
+                    break
+                offset += len(rows)
+        except (urllib.error.URLError, OSError, ValueError) as err:
+            print(f"School map service {layer}: {err}")
+            continue
+        if sites:
+            return sites
+    return {}
+
+
 # ---------------------------------------------------------------------------
 # The run
 # ---------------------------------------------------------------------------
@@ -391,6 +436,12 @@ def main(argv: Optional[List[str]] = None) -> int:
             # Show which fields the directory has, so a renamed field is easy to spot in the log.
             print(f"School directory {year}: {len(records)} districts; fields: {sorted(records[0])}")
         districts = district_rows(records)
+        # Websites from the map service, where the directory had none.
+        sites = edge_websites() if districts else {}
+        for d in districts:
+            site = sites.get(d["ein"][len("LEA-"):], "")
+            if site and not d["website"]:
+                d["website"] = site if site.lower().startswith(("http://", "https://")) else "http://" + site
         print(f"School districts with {MIN_ENROLLMENT}+ students: {len(districts)}; "
               f"with a website: {sum(1 for d in districts if d['website'])}")
 
