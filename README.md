@@ -127,12 +127,12 @@ Runs daily after the website crawl. Results land on the branch `results/reverse-
 Reads `job_boards.csv` and asks each hiring system for each board's open jobs, using the public
 job feed the board's own page uses:
 
-- **Feeds and search interfaces:** Workday, Greenhouse, Lever, Ashby, BambooHR, SmartRecruiters,
+- **Feeds and search interfaces:** NEOGOV (RSS, with salary ranges), Workday, Greenhouse, Lever, Ashby, BambooHR, SmartRecruiters,
   ADP Workforce Now, Workable, Recruitee, Breezy, Paylocity, UKG Pro, Oracle, ApplicantPro and isolved.
 - **Job links on the board page:** JazzHR, CareerPlug, HiringThing, ApplicantStack, Hirebridge,
   TriNet, Jobvite, Paycor, iCIMS.
 - **Not read yet** (raw sample pages are saved in `samples/` so readers can be written against real
-  data): NEOGOV, Paycom, Dayforce, UKG Ready, AppliTrack, Rippling, Taleo and a few smaller systems.
+  data): Paycom, Dayforce, UKG Ready, AppliTrack, Rippling, Taleo and a few smaller systems.
   Jobs posted on an organization's own site (`site_page`) aren't read yet either.
 
 **Outputs:**

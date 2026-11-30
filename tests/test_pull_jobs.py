@@ -121,6 +121,25 @@ class PullJobsTests(unittest.TestCase):
         # The board failed this run: its job from last time is kept.
         self.assertIn("greenhouse:brokenboard:9", jobs)
 
+    def test_neogov_feed(self):
+        feed = """\ufeff<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:joblisting="http://www.neogov.com/namespaces/JobListing"><channel>
+<item><guid>https://www.governmentjobs.com/careers/springfield/jobs/5550001-0</guid>
+<link>https://www.governmentjobs.com/careers/springfield/jobs/5550001-0</link>
+<title>Performance Management Analyst</title><pubDate>Fri, 13 Nov 2026 19:05:51 GMT</pubDate>
+<joblisting:jobId>5550001</joblisting:jobId><joblisting:minimumSalary>80000</joblisting:minimumSalary>
+<joblisting:maximumSalary>95000</joblisting:maximumSalary><joblisting:salaryInterval>Year</joblisting:salaryInterval>
+<joblisting:department>City Manager's Office</joblisting:department>
+<joblisting:location>Springfield, IL</joblisting:location></item></channel></rss>"""
+        board = {"board_url": "https://www.governmentjobs.com/careers/springfield", "board_id": "springfield"}
+        with mock.patch.object(pj, "fetch_text", lambda url, body=None, headers=None: feed):
+            rows = pj.read_neogov(board)
+        self.assertEqual(len(rows), 1)
+        r = rows[0]
+        self.assertEqual((r["job_key"], r["title"], r["salary"], r["posted"], r["department"]),
+                         ("neogov:springfield:5550001", "Performance Management Analyst", "80000-95000 per year",
+                          "2026-11-13", "City Manager's Office"))
+
     def test_relevance_flags(self):
         board = {"board_url": "x", "org_names": ["X"], "ein": "1"}
         tagged = pj.tag_job(pj.job("x", "x", 1, "VP, Impact & Learning", ""), board)

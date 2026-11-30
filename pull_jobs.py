@@ -33,6 +33,8 @@ import gzip
 # datetime stamps first_seen and last_seen; json reads the systems' answers.
 import datetime
 import json
+# xml.etree reads RSS feeds (NEOGOV's job feed is one).
+import xml.etree.ElementTree as ET
 # os builds file paths; re finds IDs in addresses and keywords in titles.
 import os
 import re
@@ -90,13 +92,6 @@ SENIOR = re.compile(r"\b(chief|vice president|vp|svp|evp|director|head of|execut
 # Each entry lists extra addresses to try besides the board page; {id} is the board ID and
 # {board} the board address. An entry can be (address, request headers).
 SAMPLE_SYSTEMS = {
-    # read_neogov timed out on every board; these show which list address answers, and how.
-    "neogov": [("https://www.governmentjobs.com/careers/home/index?agency={id}&sort=PostingDate"
-                "&isDescendingSort=true&page=1", {"X-Requested-With": "XMLHttpRequest"}),
-               ("https://www.governmentjobs.com/careers/{id}?page=1", {"X-Requested-With": "XMLHttpRequest"}),
-               "https://www.governmentjobs.com/SearchEngine/JobsFeed?agency={id}",
-               "https://www.governmentjobs.com/careers/{id}/rss",
-               "https://www.governmentjobs.com/jobs/rss?agency={id}"],
     "paycom": ["https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey={id}&fromHomepage=1"],
     "ukg_ready": [],
     "dayforce": [],
@@ -120,7 +115,7 @@ SAMPLE_BYTES = 150_000
 
 # jobs.csv.gz and relevant_jobs.csv columns.
 JOB_COLUMNS = ["job_key", "platform", "board_url", "org_name", "ein", "state", "size_tier", "sector",
-               "title", "department", "location", "remote", "posted", "job_url", "relevant",
+               "title", "department", "location", "remote", "posted", "salary", "job_url", "relevant",
                "senior", "first_seen", "last_seen"]
 
 
@@ -162,9 +157,9 @@ def fetch_text(url: str, body: Optional[bytes] = None, headers: Optional[Dict[st
 
 
 def job(platform: str, board_id: str, job_id, title, job_url: str, location="", department="",
-        posted="", remote="") -> Dict[str, str]:
+        posted="", remote="", salary="") -> Dict[str, str]:
     """One job as a row. job_key identifies it across runs: system, board and the system's job ID."""
-    return {"job_key": f"{platform}:{board_id}:{job_id}", "platform": platform,
+    return {"job_key": f"{platform}:{board_id}:{job_id}", "platform": platform, "salary": salary,
             "title": " ".join(str(title or "").split()), "job_url": job_url,
             "location": " ".join(str(location or "").split()), "department": str(department or "").strip(),
             "posted": str(posted or "")[:10], "remote": "yes" if remote is True else str(remote or "")}
@@ -448,30 +443,37 @@ def read_paylocity(board: Dict[str, str]) -> List[Dict[str, str]]:
     return rows
 
 
+# NEOGOV's feed puts its own fields in this XML "namespace" (a prefix that keeps them apart
+# from standard RSS fields); ElementTree writes namespaced names as "{namespace}name".
+NEOGOV_NS = "{http://www.neogov.com/namespaces/JobListing}"
+
+
 def read_neogov(board: Dict[str, str]) -> List[Dict[str, str]]:
     """
-    NEOGOV (governmentjobs.com, schooljobs.com): the board page's script asks the same address
-    for the job list with an "X-Requested-With" header, 10 or so jobs a page.
+    NEOGOV (governmentjobs.com, schooljobs.com): every agency has an RSS feed of its open jobs,
+    with department, location and salary range.
     """
     host = "https://www.schooljobs.com" if "schooljobs.com" in board["board_url"] else "https://www.governmentjobs.com"
     agency = board["board_id"]
-    found: Dict[str, Dict[str, str]] = {}
-    for page in range(1, 51):
-        url = (f"{host}/careers/home/index?agency={agency}&sort=PostingDate&isDescendingSort=true"
-               f"&page={page}")
-        text = fetch_text(url, headers={"X-Requested-With": "XMLHttpRequest", "Accept": "text/html, */*"})
-        if page == 1:
-            note_shape("neogov", url, text)
-        before = len(found)
-        for href, job_id, label in re.findall(r'href="(/careers/[a-z0-9]+/jobs/(\d+)/[^"]*)"[^>]*>(.*?)</a>',
-                                              text, re.IGNORECASE | re.DOTALL):
-            title = clean_text(label)
-            if title and not NOT_TITLES.match(title):
-                found.setdefault(job_id, job("neogov", agency, job_id, title, host + fb.html.unescape(href)))
-        if len(found) == before or len(found) >= MAX_JOBS_PER_BOARD:
-            break
-        time.sleep(0.3)
-    return list(found.values())
+    text = fetch_text(f"{host}/SearchEngine/JobsFeed?agency={agency}", headers={"Accept": "application/rss+xml, */*"})
+    # Some feeds start with an invisible byte-order mark, which the XML reader rejects.
+    root = ET.fromstring(text.lstrip("\ufeff").encode("utf-8"))
+    rows = []
+    for item in root.iter("item"):
+        def field(name: str) -> str:
+            # A NEOGOV field's text, or "" if the item doesn't have it.
+            return (item.findtext(NEOGOV_NS + name) or "").strip()
+        low, high, per = field("minimumSalary"), field("maximumSalary"), field("salaryInterval")
+        salary = f"{low}-{high} per {per.lower()}" if low and high and per else ""
+        # The feed's date looks like "Fri, 13 Nov 2026 19:05:51 GMT"; keep it as a plain date.
+        try:
+            posted = datetime.datetime.strptime((item.findtext("pubDate") or "")[:16], "%a, %d %b %Y").date().isoformat()
+        except ValueError:
+            posted = ""
+        rows.append(job("neogov", agency, field("jobId") or item.findtext("guid"), item.findtext("title"),
+                        item.findtext("link") or "", location=field("location"), department=field("department"),
+                        posted=posted, salary=salary))
+    return rows
 
 
 def read_ukg(board: Dict[str, str]) -> List[Dict[str, str]]:
@@ -567,7 +569,7 @@ READERS: Dict[str, Callable[[Dict[str, str]], List[Dict[str, str]]]] = {
     "workday": read_workday, "greenhouse": read_greenhouse, "lever": read_lever, "ashby": read_ashby,
     "bamboohr": read_bamboohr, "smartrecruiters": read_smartrecruiters, "adp": read_adp,
     "workable": read_workable, "recruitee": read_recruitee, "breezy": read_breezy,
-    "paylocity": read_paylocity, "ukg": read_ukg, "oracle": read_oracle,
+    "paylocity": read_paylocity, "neogov": read_neogov, "ukg": read_ukg, "oracle": read_oracle,
     "applicantpro": read_applicantpro, "isolved": read_applicantpro,
 }
 # Every system in LINK_SYSTEMS uses the link reader.
