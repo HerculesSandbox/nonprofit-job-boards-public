@@ -1,0 +1,51 @@
+Crawls: CC-MAIN-2026-47, CC-MAIN-2026-43, CC-MAIN-2026-39
+  CC-MAIN-2026-47 paylocity: 2 blocks, 3409 new boards
+  CC-MAIN-2026-47 adp: 3 blocks, 2096 new boards
+  CC-MAIN-2026-47 paycom: 1 blocks, 0 new boards
+  CC-MAIN-2026-47 ukg: 4 blocks, 2355 new boards
+  CC-MAIN-2026-47 workday: 28 blocks, 3142 new boards
+  CC-MAIN-2026-47 icims: 16 blocks, 2740 new boards
+  CC-MAIN-2026-47 bamboohr: 4 blocks, 3454 new boards
+  CC-MAIN-2026-47 applicantpro: 2 blocks, 373 new boards
+  CC-MAIN-2026-47 jazzhr: 1 blocks, 68 new boards
+  CC-MAIN-2026-47 isolved: 2 blocks, 263 new boards
+  CC-MAIN-2026-47 dayforce: 5 blocks, 1941 new boards
+  CC-MAIN-2026-47 paycor: 1 blocks, 0 new boards
+  CC-MAIN-2026-47 greenhouse: 28 blocks, 4281 new boards
+  CC-MAIN-2026-47 lever: 1 blocks, 1 new boards
+  CC-MAIN-2026-47 ashby: 3 blocks, 1118 new boards
+  CC-MAIN-2026-43: couldn't read its table of contents: HTTP Error 503: Service Unavailable
+  CC-MAIN-2026-39 paylocity: 2 blocks, 2699 new boards
+  CC-MAIN-2026-39 adp: 3 blocks, 1479 new boards
+  CC-MAIN-2026-39 paycom: 1 blocks, 0 new boards
+  CC-MAIN-2026-39 ukg: 4 blocks, 1044 new boards
+  CC-MAIN-2026-39 workday: 24 blocks, 1296 new boards
+  CC-MAIN-2026-39 icims: 15 blocks, 769 new boards
+  CC-MAIN-2026-39 bamboohr: 5 blocks, 1920 new boards
+  CC-MAIN-2026-39 applicantpro: 2 blocks, 263 new boards
+  CC-MAIN-2026-39 jazzhr: 1 blocks, 63 new boards
+  CC-MAIN-2026-39 isolved: 1 blocks, 169 new boards
+  CC-MAIN-2026-39 dayforce: 2 blocks, 201 new boards
+  CC-MAIN-2026-39 paycor: 1 blocks, 1 new boards
+  CC-MAIN-2026-39 greenhouse: 29 blocks, 1415 new boards
+  CC-MAIN-2026-39 lever: 1 blocks, 27 new boards
+  CC-MAIN-2026-39 ashby: 8 blocks, 2011 new boards
+Boards in Common Crawl: 38598; to visit now: 5751
+
+Visited this run: 5751; still to visit: 0
+Boards visited so far: 50966; with a name: 29349; matched to our list: 1632
+  paylocity: 8588 visited, 8473 named, 744 matched, 115 errors
+  adp: 4756 visited, 0 named, 2 matched, 491 errors
+  ukg: 4061 visited, 0 named, 0 matched, 1727 errors
+  workday: 7509 visited, 106 named, 53 matched, 2873 errors
+  icims: 4112 visited, 2739 named, 71 matched, 779 errors
+  bamboohr: 6671 visited, 6662 named, 425 matched, 9 errors
+  applicantpro: 842 visited, 637 named, 59 matched, 0 errors
+  jazzhr: 160 visited, 160 named, 10 matched, 0 errors
+  isolved: 594 visited, 539 named, 49 matched, 0 errors
+  dayforce: 3838 visited, 2321 named, 35 matched, 1517 errors
+  paycor: 1 visited, 1 named, 0 matched, 0 errors
+  greenhouse: 6259 visited, 4623 named, 133 matched, 1636 errors
+  lever: 286 visited, 228 named, 2 matched, 58 errors
+  ashby: 3289 visited, 2860 named, 49 matched, 428 errors
+job_boards.csv: 41553 rows ({'website crawl': 39921, 'both': 925, 'reverse search': 707}); organizations with a hiring-system board: 10585
