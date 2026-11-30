@@ -207,6 +207,8 @@ ATS_PATTERNS: List[Tuple[str, str, str]] = [
     ("breezy", r"(?<![a-z0-9-])([a-z0-9-]{1,63})\.breezy\.hr", "https://{1}.breezy.hr"),
     ("recruitee", r"(?<![a-z0-9-])([a-z0-9-]{1,63})\.recruitee\.com", "https://{1}.recruitee.com"),
     ("neogov", r"governmentjobs\.com/careers/([a-z0-9]+)", "https://www.governmentjobs.com/careers/{1}"),
+    # NEOGOV's site for school districts.
+    ("neogov", r"schooljobs\.com/careers/([a-z0-9]+)", "https://www.schooljobs.com/careers/{1}"),
     # UKG Ready (formerly Kronos Workforce Ready), common at small employers. The server name
     # (secure, secure3, secure4...) differs by customer, so it's captured too.
     ("ukg_ready", r"(?<![a-z0-9-])(secure\d*\.saashr\.com)/ta/([a-z0-9]+)\.careers",
@@ -748,6 +750,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Find each organization's job board.")
     parser.add_argument("--orgs", default=os.path.join(HERE, "orgs.csv"), help="Input: orgs.csv from stage 1.")
     parser.add_argument("--out", default=os.path.join(HERE, "boards.csv"), help="Output (and progress file).")
+    parser.add_argument("--gov-orgs", default=os.path.join(HERE, "gov_orgs.csv"),
+                        help="Optional: gov_orgs.csv from build_gov.py, checked alongside orgs.csv.")
     parser.add_argument("--websites", default=os.path.join(HERE, "websites.csv"),
                         help="Optional: websites.csv from find_websites.py, for orgs with no website in orgs.csv.")
     parser.add_argument("--tiers", default="", help="Comma-separated tiers to check, e.g. A,B. Default: all.")
@@ -765,7 +769,10 @@ def main(argv: Optional[List[str]] = None) -> int:
 
     # Earlier results, keyed by EIN, so reruns continue where the last one stopped.
     results = {r["ein"]: r for r in read_csv(args.out)}
-    orgs = [o for o in read_csv(args.orgs) if o.get("size_tier") in tiers]
+    # Nonprofits, then government employers if build_gov.py's list is here (read_csv returns an
+    # empty list for a missing file). Their IDs never collide: tax IDs are digits, government
+    # IDs start with "GOV-" or "LEA-".
+    orgs = [o for o in read_csv(args.orgs) + read_csv(args.gov_orgs) if o.get("size_tier") in tiers]
     # Fill in websites that find_websites.py found for organizations whose returns had none.
     # read_csv returns an empty list if the file doesn't exist, so this step is optional.
     found = {w["ein"]: w["website"] for w in read_csv(args.websites) if w.get("website")}

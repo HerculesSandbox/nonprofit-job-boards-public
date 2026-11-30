@@ -64,6 +64,24 @@ The job-board finder uses these websites when `orgs.csv` has none.
 Runs daily at 05:47 UTC and from the **Find websites** button in the Actions tab. Organizations with
 nothing found are tried again after 90 days. Results land on the branch `results/websites-main`.
 
+## Stage 1g: `build_gov.py` (government employers)
+
+- **Cities, counties, states and their agencies, special districts and tribes** from CISA's list of
+  every `.gov` domain. Offices that share their city's or county's job board (police, courts,
+  elections) and districts that seldom have staff (utility, fire, drainage) are left off.
+- **School districts** with 5,000+ students from the federal school directory (NCES Common Core
+  of Data, via the Urban Institute's Education Data API).
+- **Size tiers** from Census population (A: 250,000+, B: 50,000+) and enrollment (A: 50,000+,
+  B: 15,000+). State agencies are tier A.
+- **Federal jobs** are one row pointing to USAJobs, where nearly every agency hires.
+
+**Output: `gov_orgs.csv`.** Its `ein` column holds `GOV-<domain>` or `LEA-<district ID>` instead
+of a tax ID. The job-board finder and the reverse search check these alongside `orgs.csv`, so
+government boards land in the same `boards.csv` and `job_boards.csv`.
+
+Runs monthly, when `build_gov.py` changes, and from the **Build government list** button.
+Results land on the branch `results/gov-main`.
+
 ## Stage 2: `find_boards.py`
 
 For each organization in `orgs.csv` with a website, biggest tiers first:

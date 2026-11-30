@@ -73,6 +73,8 @@ jobs:
           }
           restore orgs.csv results/orgs
           restore boards.csv results/boards || true
+          # gov_orgs.csv (from build-gov.yml) is optional: government employers.
+          restore gov_orgs.csv results/gov || true
           restore reverse_boards.csv results/reverse || true
 
       # Push runs are tests of a change, so they stop starting visits after 20 minutes.
