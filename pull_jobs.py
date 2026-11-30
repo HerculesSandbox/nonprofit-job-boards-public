@@ -87,8 +87,16 @@ SENIOR = re.compile(r"\b(chief|vice president|vp|svp|evp|director|head of|execut
                     re.IGNORECASE)
 
 # Systems with no reader yet: the run saves a few raw pages from each into samples/.
-# Each entry lists extra addresses to try besides the board page; {id} is the board ID.
+# Each entry lists extra addresses to try besides the board page; {id} is the board ID and
+# {board} the board address. An entry can be (address, request headers).
 SAMPLE_SYSTEMS = {
+    # read_neogov timed out on every board; these show which list address answers, and how.
+    "neogov": [("https://www.governmentjobs.com/careers/home/index?agency={id}&sort=PostingDate"
+                "&isDescendingSort=true&page=1", {"X-Requested-With": "XMLHttpRequest"}),
+               ("https://www.governmentjobs.com/careers/{id}?page=1", {"X-Requested-With": "XMLHttpRequest"}),
+               "https://www.governmentjobs.com/SearchEngine/JobsFeed?agency={id}",
+               "https://www.governmentjobs.com/careers/{id}/rss",
+               "https://www.governmentjobs.com/jobs/rss?agency={id}"],
     "paycom": ["https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey={id}&fromHomepage=1"],
     "ukg_ready": [],
     "dayforce": [],
@@ -532,9 +540,14 @@ def read_applicantpro(board: Dict[str, str]) -> List[Dict[str, str]]:
     if not m:
         raise ValueError("no domain_id on the board page")
     host = urllib.parse.urlsplit(final).netloc
-    url = f"https://{host}/core/jobs/{m.group(1)}"
-    data = get_json(url)
-    note_shape(board["ats_platform"], url, json.dumps(data)[:3000])
+    # The page hands its script a settings block, "getParams : {...}"; the jobs address takes it
+    # as a parameter. Send it back as found (or "{}" if the page has none).
+    params = re.search(r"getParams\s*:\s*(\{.*?\})\s*,\s*\n", text, re.DOTALL)
+    url = (f"https://{host}/core/jobs/{m.group(1)}?getParams="
+           + urllib.parse.quote(params.group(1) if params else "{}"))
+    answer = fetch_text(url, headers={"Accept": "application/json", "X-Requested-With": "XMLHttpRequest"})
+    note_shape(board["ats_platform"], url, answer)
+    data = json.loads(answer)
     # The list may sit at the top or under "data"; accept either.
     jobs = data.get("data", data) if isinstance(data, dict) else data
     jobs = jobs.get("jobs", []) if isinstance(jobs, dict) else jobs
@@ -554,7 +567,7 @@ READERS: Dict[str, Callable[[Dict[str, str]], List[Dict[str, str]]]] = {
     "workday": read_workday, "greenhouse": read_greenhouse, "lever": read_lever, "ashby": read_ashby,
     "bamboohr": read_bamboohr, "smartrecruiters": read_smartrecruiters, "adp": read_adp,
     "workable": read_workable, "recruitee": read_recruitee, "breezy": read_breezy,
-    "paylocity": read_paylocity, "neogov": read_neogov, "ukg": read_ukg, "oracle": read_oracle,
+    "paylocity": read_paylocity, "ukg": read_ukg, "oracle": read_oracle,
     "applicantpro": read_applicantpro, "isolved": read_applicantpro,
 }
 # Every system in LINK_SYSTEMS uses the link reader.
@@ -576,12 +589,17 @@ def save_samples(boards: List[Dict[str, str]], folder: str) -> int:
     for system, picks in by_system.items():
         for n, b in enumerate(picks, 1):
             # The board page itself, then any extra addresses for this system.
-            urls = [b["board_url"]] + [u.format(id=b["board_id"], board=b["board_url"].rstrip("/"))
-                                       for u in SAMPLE_SYSTEMS[system]]
-            for k, url in enumerate(urls):
+            # Each extra address is a string, or (address, headers) when it needs request headers.
+            probes = [(p, None) if isinstance(p, str) else p for p in SAMPLE_SYSTEMS[system]]
+            urls = [(b["board_url"], None)] + [(u.format(id=b["board_id"], board=b["board_url"].rstrip("/")), h)
+                                               for u, h in probes]
+            for k, (url, headers) in enumerate(urls):
                 try:
-                    final, text = fb.fetch_with_fallback(url)
-                except fb.NETWORK_ERRORS as err:
+                    if headers:
+                        final, text = url, fetch_text(url, headers=dict(headers, Accept="text/html, */*"))
+                    else:
+                        final, text = fb.fetch_with_fallback(url)
+                except (fb.NETWORK_ERRORS + (TimeoutError,)) as err:
                     final, text = url, f"ERROR: {err!r}"
                 name = os.path.join(folder, f"{system}_{n}_{k}.txt")
                 with open(name, "w", encoding="utf-8") as f:

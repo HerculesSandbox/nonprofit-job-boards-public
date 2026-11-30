@@ -121,3 +121,25 @@ combined list: one row per organization per board or careers page, with `source`
 `website crawl`, `reverse search` or `both`.
 
 Runs daily after the website crawl. Results land on the branch `results/reverse-main`.
+
+## Stage 3: `pull_jobs.py` (open jobs)
+
+Reads `job_boards.csv` and asks each hiring system for each board's open jobs, using the public
+job feed the board's own page uses:
+
+- **Feeds and search interfaces:** Workday, Greenhouse, Lever, Ashby, BambooHR, SmartRecruiters,
+  ADP Workforce Now, Workable, Recruitee, Breezy, Paylocity, UKG Pro, Oracle, ApplicantPro and isolved.
+- **Job links on the board page:** JazzHR, CareerPlug, HiringThing, ApplicantStack, Hirebridge,
+  TriNet, Jobvite, Paycor, iCIMS.
+- **Not read yet** (raw sample pages are saved in `samples/` so readers can be written against real
+  data): NEOGOV, Paycom, Dayforce, UKG Ready, AppliTrack, Rippling, Taleo and a few smaller systems.
+  Jobs posted on an organization's own site (`site_page`) aren't read yet either.
+
+**Outputs:**
+- `jobs.csv.gz`: every open job, with organization, sector (nonprofit or government), title,
+  location, link, and `first_seen` / `last_seen` dates. A board that fails keeps its last jobs.
+- `relevant_jobs.csv`: jobs whose titles mention impact, evaluation, data, research, learning,
+  strategy or similar words (`relevant` lists which), with leadership titles flagged in `senior`.
+  The word list is broad on purpose; ranking comes later.
+
+Runs daily at 02:37 UTC, after the reverse search. Results land on the branch `results/jobs-main`.
