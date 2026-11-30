@@ -227,8 +227,13 @@ def read_block(crawl: str, block: Tuple[str, int, int], tries: int = 3) -> List[
             with urllib.request.urlopen(req, timeout=120) as resp:
                 text = gzip.decompress(resp.read()).decode("utf-8", errors="replace")
             break
-        except (urllib.error.URLError, OSError, EOFError):
+        # Any failure while downloading or unpacking: the network dropping (OSError), the server
+        # closing the connection partway (http.client.IncompleteRead, which isn't an OSError),
+        # or a cut-off file that won't unzip (EOFError, zlib.error). Wait and try again; after the
+        # last try, skip this block. One lost block costs a few addresses, not the whole run.
+        except Exception as err:
             if attempt == tries:
+                print(f"  skipped block {file} @ {offset} after {tries} tries: {err!r}")
                 return []
             time.sleep(10 * attempt)
     addresses = []
