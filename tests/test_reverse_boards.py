@@ -104,6 +104,17 @@ class NameTests(unittest.TestCase):
         self.assertEqual(rb.website_label("https://www.the-arc.org/careers"), "thearc")
         self.assertEqual(rb.website_label("none"), "")
 
+    def test_read_block_survives_a_cut_off_download(self):
+        # The server closes the connection partway on every try: the block is skipped, not fatal.
+        import http.client
+
+        def cut_off(*args, **kwargs):
+            raise http.client.IncompleteRead(b"partial")
+
+        with mock.patch.object(rb.urllib.request, "urlopen", cut_off), \
+                mock.patch.object(rb.time, "sleep", lambda s: None), mock.patch("builtins.print"):
+            self.assertEqual(rb.read_block("CC-MAIN-2026-01", ("cdx-00001.gz", 0, 100)), [])
+
     def test_combine(self):
         crawl = [
             {"ein": "000000001", "ats_platform": "paylocity", "board_id": GUID,
