@@ -1,0 +1,43 @@
+Boards in job_boards.csv: 8259; with a reader: 6585
+Samples saved: 63
+
+Open jobs: 153414 (153414 new today); with relevant titles: 5175 (536 senior)
+  oracle: 79 boards read, 1 failed, 36313 jobs
+  workday: 418 boards read, 34 failed, 27979 jobs
+  icims: 227 boards read, 6 failed, 18107 jobs
+  ukg: 285 boards read, 111 failed, 14074 jobs
+  paylocity: 998 boards read, 64 failed, 13304 jobs
+  adp: 1238 boards read, 47 failed, 11408 jobs
+  neogov: 55 boards read, 3 failed, 5633 jobs
+  greenhouse: 260 boards read, 15 failed, 5136 jobs
+  bamboohr: 719 boards read, 26 failed, 3182 jobs
+  jazzhr: 296 boards read, 0 failed, 2715 jobs
+  isolved: 324 boards read, 5 failed, 2701 jobs
+  applicantpro: 220 boards read, 14 failed, 2477 jobs
+  paycor: 169 boards read, 2 failed, 2072 jobs
+  smartrecruiters: 27 boards read, 0 failed, 1671 jobs
+  lever: 59 boards read, 4 failed, 885 jobs
+  workable: 79 boards read, 1 failed, 836 jobs
+  ashby: 55 boards read, 5 failed, 623 jobs
+  jobvite: 21 boards read, 1 failed, 571 jobs
+  applicantstack: 54 boards read, 0 failed, 423 jobs
+  breezy: 91 boards read, 6 failed, 422 jobs
+  careerplug: 47 boards read, 1 failed, 267 jobs
+  trinet: 50 boards read, 3 failed, 125 jobs
+  hiringthing: 20 boards read, 3 failed, 84 jobs
+  hirebridge: 7 boards read, 0 failed, 82 jobs
+  recruitee: 9 boards read, 2 failed, 13 jobs
+Most common errors:
+    111 ukg: error: HTTPError: HTTP Error 404: Not Found
+     60 paylocity: error: TimeoutError: The read operation timed out
+     46 adp: error: ValueError: not an ADP Workforce Now board
+     23 bamboohr: error: JSONDecodeError: Expecting value: line 1 column 1 (ch
+     23 workday: error: HTTPError: HTTP Error 404: Not Found
+     15 greenhouse: error: HTTPError: HTTP Error 404: Not Found
+     14 applicantpro: error: ValueError: no domain_id on the board page
+     10 workday: error: HTTPError: HTTP Error 422: Unprocessable Entity
+      6 breezy: error: HTTPError: HTTP Error 404: Not Found
+      6 icims: error: HTTPError: HTTP Error 404: Not Found
+      5 ashby: error: HTTPError: HTTP Error 404: Not Found
+      5 isolved: error: ValueError: no domain_id on the board page
+Run time: 20 min

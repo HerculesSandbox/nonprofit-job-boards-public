@@ -1,0 +1,4 @@
+URL: https://commonlit.pinpointhq.com/api/v1/job_postings
+FINAL: https://commonlit.pinpointhq.com/api/v1/job_postings
+
+ERROR: <HTTPError 401: 'Unauthorized'>

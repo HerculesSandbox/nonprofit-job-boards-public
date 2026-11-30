@@ -1,0 +1,4 @@
+URL: https://rethinkpriorities.pinpointhq.com/postings.json
+FINAL: https://rethinkpriorities.pinpointhq.com/postings.json
+
+{"data":[]}
