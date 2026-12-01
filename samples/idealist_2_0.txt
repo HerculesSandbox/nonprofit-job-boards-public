@@ -1,0 +1,1229 @@
+URL: https://www.idealist.org/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami
+FINAL: https://www.idealist.org/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami
+
+<!DOCTYPE html><html lang="en" translate="no" class="notranslate"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, shrink-to-fit=no"/><link rel="preload" as="image" href="/static/images/logos/logo-mark.webp"/><link rel="preload" as="image" href="/static/images/logos/logo-idealist.svg"/><meta http-equiv="x-ua-compatible" content="ie=edge"/><meta name="google" content="notranslate"/><meta name="google-site-verification" content="cZk3kuptNOWn8YM9zKNFNiqJmkt9XJpBXogACmnqEAo"/><link rel="manifest" href="/manifest.json"/><meta name="apple-mobile-web-app-title" content="Idealist"/><meta name="application-name" content="Idealist"/><meta name="theme-color" content="#ffffff"/><link rel="shortcut icon" href="/favicon.ico"/><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"/><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0275d8"/><link rel="preload" href="/static/fonts/source-sans-3/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="anonymous"/><title>Americans for Immigrant Justice - Organization - Idealist</title><meta property="og:title" content="Americans for Immigrant Justice - Organization"/><meta name="description" content="&lt;p&gt;Americans for Immigrant Justice (AI Justice – formerly FIAC), a not-for-profit law firm founded in 1996 to protect and promote the basic human rights of immigrants, has a multicultural and a multil"/><meta name="twitter:card" content="summary_large_image"/><meta property="og:image" content="https://www.idealist.org/images/no_metadata/output=format:webp/resize=w:600,h:315,fit:max/quality=value:90/compress/cache=expiry:max/UqTlo6lNTLi3daoDQBAO"/><link rel="alternate" href="https://www.idealist.org/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami" hrefLang="en"/><link rel="alternate" href="https://www.idealist.org/es/ong/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami" hrefLang="es"/><link rel="alternate" href="https://www.idealist.org/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami" hrefLang="x-default"/><link rel="canonical" href="https://www.idealist.org/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/entry.client-DBThRxzy.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/rolldown-runtime-BWaJ3C7D.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/app-B7QNJ6ds.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/layout-It_hO31l.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/algolia-BKNDh6QX.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/cms-CpKo1F4m.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/root-wPtGvcGf.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/Layout-CkeUeSZV.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/ViewOrg.route-BSOfJW3W.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/ViewOrg.page-f_ZQgpKZ.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/ImagePickerField-Q0rEU1tf.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/search-hit--6lEHw0j.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/listing-view-DNyYfKZi.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/OrgListingsTabs-BjrndbeN.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/orgDashboardApiOrg-BD2ltH4P.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/useRouteSearchParams-Bo8S6ey8.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/formatToHumanReadableUrl-BtDJVJeK.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/BulletList-CqQSK8sC.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/InfoList-daXEIsZ1.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/LogoPickerField-C1DD117-.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/ImagePicker-ClG9XfQ-.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/Table-2MA_hd2d.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/useTabsController-CqI7CFg0.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/TabsHorizontal-ncYarB_I.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/ExpandButton-DtTJxjqK.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/Table.styled-B1RR1x_n.js"/><link rel="modulepreload" href="/assets/28a9249e33c80b8db382c7f617e574510fdaae85/patchJson-CXCDX4m_.js"/><style>:root {
+  --transition: 0.3s cubic-bezier(0.215, 0.61, 0.355, 1);
+  --color-black: #000;
+  --color-white: #fff;
+  --color-brandBlue: #0d73d9;
+  --color-brandGreen: #68bd53;
+  --color-brandYellow: #f7c702;
+  --color-skyBlue: #5dc2f1;
+  --color-secondarySkyBlue: #1d91e9;
+  --color-softBlue: #ebf6ff;
+  --color-backgroundBlue: #f8fcff;
+  --color-dustyBlue: #bdcddc;
+  --color-dustyPurple: #c6bbd5;
+  --color-lightYellow: #fff6d1;
+  --color-lightRed: #ffedef;
+  --color-lightSage: #dbfdd3;
+  --color-lightPurple: #f5edff;
+  --color-selectionBlue: #cff0ff;
+  --color-backgroundGrey: #fbfbfb;
+  --color-inputGrey: #f8f6f6;
+  --color-calloutGrey: #f1f1f1;
+  --color-selectionGrey: #e6e6e6;
+  --color-paleCoolGrey: #f4f5f7;
+  --color-lightCoolGrey: #e3e5e8;
+  --color-elementGrey: #c4c8cc;
+  --color-lightContentGrey: #717375;
+  --color-mediumContentGrey: #484848;
+  --color-darkContentGrey: #242424;
+  --color-charcoalGrey: #3e3e3e;
+  --color-accessibleYellow: #ce8903;
+  --color-hoverBlue: #0042c1;
+  --color-decorativePlum: #645694;
+  --color-brightPlum: #9b489b;
+  --color-alertRed: #d0021b;
+  --color-alertRedHover: #b40016;
+  --color-natureGreen: #2d7b1a;
+  --color-backgroundGreen: #ddffd5;
+  --color-tagLemonGreen: #7de963;
+  --color-lemon: #f7fc26;
+  --color-decorativePoppy: #ef444d;
+  --color-decorativeStraw: #f9d86d;
+
+  font-family: 'Source Sans Pro', 'Source Sans Pro-fallback', sans-serif;
+  color: var(--color-mediumContentGrey);
+  font-size: 18px;
+
+  --root-padding-top: calc(
+    var(--local-base-header-height, 0px) +
+      var(--local-desktop-search-height, 0px) +
+      var(--local-submenu-height, 0px) +
+      var(--local-flash-message-height, 0px) + var(--local-banner-height, 0px)
+  );
+
+  --root-padding-bottom: 0px;
+
+  scroll-padding-top: var(--root-padding-top);
+  padding-top: var(--root-padding-top);
+  padding-bottom: var(--root-padding-bottom);
+}
+
+:root:has(#embed-search-widget) {
+  --root-padding-top: 0px;
+}
+
+:root:has([data-dark-background]) {
+  background: var(--color-backgroundGrey);
+}
+
+:root:has(#pt-sunset-banner) {
+  --local-banner-height: 64px;
+}
+
+@media all and (max-width: 639px) {
+  :root:has(#pt-sunset-banner) {
+    --local-banner-height: 96px;
+  }
+}
+
+/* Root padding top start */
+
+:root:has(#layout-header) {
+  --local-base-header-height: 58px;
+}
+
+:root:has(#layout-focused-header-submenu) {
+  --local-submenu-height: 53px;
+}
+
+@media all and (max-width: 991px) {
+  :root:has(#staff-layout-header) {
+    --local-base-header-height: 40px;
+  }
+
+  :root:has(#mobile-search-v2) {
+    --local-submenu-height: 65px;
+  }
+
+  :root:has([data-dashboard-mobile-nav]) {
+    --root-padding-bottom: calc(88px + env(safe-area-inset-bottom));
+  }
+}
+
+@media all and (min-width: 992px) {
+  :root:has(#staff-layout-header) {
+    --local-base-header-height: 102px;
+  }
+
+  :root:has(#layout-desktop-search-bar) {
+    --local-desktop-search-height: 81px;
+  }
+
+  :root:has(#sticky-search-refinements) {
+    --local-submenu-height: 70px;
+  }
+}
+
+:root:has(#flash-message-container) {
+  --local-flash-message-height: 50px;
+}
+
+/* Root padding top end */
+
+@media all and (min-width: 768px) {
+  :root {
+    font-size: 20px;
+  }
+}
+
+@media all and (prefers-reduced-motion: no-preference) {
+  :root {
+    scroll-behavior: smooth;
+  }
+}
+
+@media all and (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@page {
+  margin-bottom: 0;
+  size: auto;
+  box-decoration-break: clone;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Source Sans Pro', 'Source Sans Pro-fallback', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  box-sizing: border-box;
+  --route-loading-one: 0;
+}
+
+body[data-loading],
+body:has(#loadingRoute[data-hydrated]) {
+  --route-loading-one: 1;
+  --route-loading-display: block;
+}
+
+body:has(#scrolledDirection[data-direction='down']) {
+  --scrolled-down-zero: 0;
+  --scrolled-down-visible: visible;
+}
+
+:root:has(#embed-search-widget) body {
+  overflow: hidden;
+}
+
+svg {
+  box-sizing: content-box;
+  pointer-events: none;
+}
+
+strong {
+  font-weight: 600;
+}
+
+button {
+  padding: 0;
+  appearance: none;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  color: inherit;
+}
+
+a {
+  color: #0d73d9;
+}
+
+a:hover {
+  color: #0042c1;
+}
+
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.form-submitting {
+  --form-submitting-one-if-submitting: 1;
+  --form-submitting-display-block-if-submitting: block;
+}
+
+:target {
+  animation: highlight-target 2s ease;
+}
+
+@keyframes highlight-target {
+  from {
+    background-color: var(--color-softBlue);
+  }
+  to {
+    background-color: inherit;
+  }
+}
+
+/* Date-picker */
+.react-datepicker-popper {
+  width: max-content;
+}
+
+/*
+ * Fonts
+ */
+
+@font-face {
+  font-family: 'Source Sans Pro-fallback';
+  src: local('Verdana');
+  size-adjust: 83%;
+  ascent-override: 119%;
+  descent-override: 52%;
+}
+
+@font-face {
+  font-family: 'Source Sans Pro';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url(/static/fonts/source-sans-3/source-sans-3-latin-ext-wght-normal.woff2)
+    format('woff2-variations');
+  unicode-range:
+    U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+    U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Source Sans Pro';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url(/static/fonts/source-sans-3/source-sans-3-latin-wght-normal.woff2)
+    format('woff2-variations');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Source Sans Pro';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url(/static/fonts/source-sans-3/source-sans-3-latin-ext-wght-italic.woff2)
+    format('woff2-variations');
+  unicode-range:
+    U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+    U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Source Sans Pro';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url(/static/fonts/source-sans-3/source-sans-3-latin-wght-italic.woff2)
+    format('woff2-variations');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style><style data-styled="true" data-styled-version="6.5.3">.jdjhzk{background:currentcolor;display:inline-flex;flex-shrink:0;pointer-events:none;vertical-align:middle;mask-image:var(--src);-webkit-mask-image:var(--src);mask-repeat:no-repeat;mask-position:center;}/*!sc*/
+data-styled.g1[id="sc-250eiy-0"]{content:"jdjhzk,"}/*!sc*/
+.hcPyhb{display:inline-flex;gap:8px;align-items:center;justify-content:center;text-decoration:none;font-family:inherit;cursor:pointer;transition:all var(--transition);border:1px solid transparent;}/*!sc*/
+.hcPyhb:disabled,.hcPyhb[aria-disabled='true']{cursor:not-allowed;opacity:0.6;}/*!sc*/
+.hcPyhb.full-width{width:100%;}/*!sc*/
+.hcPyhb.primary{border-radius:8px;font-weight:400;letter-spacing:0.5px;background-color:var(--color-brandBlue);border-color:var(--color-brandBlue);color:var(--color-white);}/*!sc*/
+.hcPyhb.primary:hover,.hcPyhb.primary:focus{background-color:var(--color-hoverBlue);border-color:var(--color-hoverBlue);text-decoration:none;}/*!sc*/
+.hcPyhb.secondary{border-radius:8px;font-weight:400;letter-spacing:0.5px;border-color:var(--color-brandBlue);color:var(--color-brandBlue);}/*!sc*/
+.hcPyhb.secondary:hover,.hcPyhb.secondary:focus{background-color:var(--color-softBlue);text-decoration:none;}/*!sc*/
+.hcPyhb.secondary-white{border-radius:8px;font-weight:400;letter-spacing:0.5px;border-color:var(--color-white);color:var(--color-white);}/*!sc*/
+.hcPyhb.secondary-white:hover,.hcPyhb.secondary-white:focus{color:var(--color-brandBlue);background-color:var(--color-softBlue);text-decoration:none;}/*!sc*/
+.hcPyhb.secondary-green{border-radius:8px;font-weight:400;letter-spacing:0.5px;border-color:var(--color-selectionGrey);color:var(--color-lightContentGrey);}/*!sc*/
+.hcPyhb.secondary-green:hover,.hcPyhb.secondary-green:focus{color:var(--color-white);background-color:var(--color-brandGreen);border-color:var(--color-brandGreen);text-decoration:none;}/*!sc*/
+.hcPyhb.danger{border-radius:8px;font-weight:400;letter-spacing:0.5px;background-color:var(--color-alertRed);border-color:var(--color-alertRed);color:var(--color-white);}/*!sc*/
+.hcPyhb.danger:hover,.hcPyhb.danger:focus{background-color:var(--color-alertRedHover);border-color:var(--color-alertRedHover);text-decoration:none;}/*!sc*/
+.hcPyhb.danger-outline{border-radius:8px;font-weight:400;letter-spacing:0.5px;border-color:var(--color-alertRed);color:var(--color-alertRedHover);}/*!sc*/
+.hcPyhb.danger-outline:hover,.hcPyhb.danger-outline:focus{background-color:var(--color-alertRedHover);color:white;text-decoration:none;}/*!sc*/
+.hcPyhb.tertiary{border-radius:8px;font-weight:400;letter-spacing:0.5px;color:var(--color-brandBlue);font-weight:600;}/*!sc*/
+.hcPyhb.tertiary:hover,.hcPyhb.tertiary:focus{color:var(--color-hoverBlue);text-decoration-line:underline;text-decoration-color:var(--color-hoverBlue);}/*!sc*/
+.hcPyhb.tertiary-grey{border-radius:8px;font-weight:400;letter-spacing:0.5px;color:var(--color-mediumContentGrey);font-weight:700;}/*!sc*/
+.hcPyhb.tertiary-grey:hover,.hcPyhb.tertiary-grey:focus{color:var(--color-hoverBlue);text-decoration-line:underline;text-decoration-color:var(--color-mediumContentGrey);}/*!sc*/
+.hcPyhb.tertiary-white{color:var(--color-brandBlue);font-weight:600;overflow-wrap:break-word;color:white;text-decoration-line:underline;}/*!sc*/
+.hcPyhb.tertiary-white,.hcPyhb.tertiary-white:active,.hcPyhb.tertiary-white:visited{text-decoration:none;}/*!sc*/
+.hcPyhb.tertiary-white:hover{color:var(--color-hoverBlue);text-decoration:underline;}/*!sc*/
+.hcPyhb.tertiary-white:hover{color:white;text-decoration-color:white;}/*!sc*/
+.hcPyhb.tertiary-danger{border-radius:8px;font-weight:400;letter-spacing:0.5px;color:var(--color-alertRedHover);font-weight:700;}/*!sc*/
+.hcPyhb.tertiary-danger:hover,.hcPyhb.tertiary-danger:focus{text-decoration-line:underline;text-decoration-color:var(--color-alertRedHover);}/*!sc*/
+.hcPyhb.link{color:var(--color-brandBlue);font-weight:600;overflow-wrap:break-word;}/*!sc*/
+.hcPyhb.link,.hcPyhb.link:active,.hcPyhb.link:visited{text-decoration:none;}/*!sc*/
+.hcPyhb.link:hover{color:var(--color-hoverBlue);text-decoration:underline;}/*!sc*/
+.hcPyhb.link-grey{color:var(--color-brandBlue);font-weight:600;overflow-wrap:break-word;color:var(--color-mediumContentGrey);}/*!sc*/
+.hcPyhb.link-grey,.hcPyhb.link-grey:active,.hcPyhb.link-grey:visited{text-decoration:none;}/*!sc*/
+.hcPyhb.link-grey:hover{color:var(--color-hoverBlue);text-decoration:underline;}/*!sc*/
+.hcPyhb.link-danger{color:var(--color-brandBlue);font-weight:600;overflow-wrap:break-word;color:var(--color-alertRedHover);}/*!sc*/
+.hcPyhb.link-danger,.hcPyhb.link-danger:active,.hcPyhb.link-danger:visited{text-decoration:none;}/*!sc*/
+.hcPyhb.link-danger:hover{color:var(--color-hoverBlue);text-decoration:underline;}/*!sc*/
+.hcPyhb.link-white{color:var(--color-brandBlue);font-weight:600;overflow-wrap:break-word;color:white;text-decoration-line:underline;}/*!sc*/
+.hcPyhb.link-white,.hcPyhb.link-white:active,.hcPyhb.link-white:visited{text-decoration:none;}/*!sc*/
+.hcPyhb.link-white:hover{color:var(--color-hoverBlue);text-decoration:underline;}/*!sc*/
+.hcPyhb.link-white:hover{color:white;text-decoration-color:white;}/*!sc*/
+.hcPyhb.active{color:var(--color-darkContentGrey);text-decoration:underline;font-weight:700;}/*!sc*/
+.hcPyhb.glow-up{border-radius:8px;font-weight:400;letter-spacing:0.5px;background:linear-gradient(var(--color-softBlue),var(--color-softBlue)) padding-box,linear-gradient( 270deg,var(--color-brandYellow),var(--color-brandGreen),var(--color-brandBlue) ) border-box;border:3px solid transparent;}/*!sc*/
+.hcPyhb.tiny{font-size:12px;padding:0 4px;min-height:20px;}/*!sc*/
+.hcPyhb.small{font-size:14px;padding:0.4em 1.2em;min-height:34px;}/*!sc*/
+.hcPyhb.medium{font-size:16px;padding:8px 16px;min-height:41px;}/*!sc*/
+.hcPyhb.large{font-size:18px;padding:12px 24px;min-height:52px;}/*!sc*/
+.hcPyhb.tiny.no-padding,.hcPyhb.small.no-padding,.hcPyhb.medium.no-padding,.hcPyhb.large.no-padding{padding:0;}/*!sc*/
+.hcPyhb.tiny.no-bold:not(.active),.hcPyhb.small.no-bold:not(.active),.hcPyhb.medium.no-bold:not(.active),.hcPyhb.large.no-bold:not(.active){font-weight:400;}/*!sc*/
+.hcPyhb.rounded{border-radius:1000rem;}/*!sc*/
+data-styled.g2[id="sc-94nvzk-0"]{content:"hcPyhb,"}/*!sc*/
+.bpcHkZ{display:inline-flex;margin:-1px -2px;}/*!sc*/
+data-styled.g3[id="sc-94nvzk-1"]{content:"bpcHkZ,"}/*!sc*/
+.gJWmXJ{font-weight:400;font-size:12px;letter-spacing:1.8px;text-transform:uppercase;line-height:1.5;}/*!sc*/
+.gJWmXJ:first-child{margin-top:0;}/*!sc*/
+.gJWmXJ >*:first-child{margin-top:0;}/*!sc*/
+.jLsZii{font-weight:600;font-size:26px;line-height:1.25;}/*!sc*/
+.jLsZii:first-child{margin-top:0;}/*!sc*/
+.jLsZii >*:first-child{margin-top:0;}/*!sc*/
+@media all and (min-width: 768px){.jLsZii{font-size:32px;}}/*!sc*/
+@media all and (min-width: 992px){.jLsZii{font-size:36px;}}/*!sc*/
+.ikwXjT{font-weight:400;font-size:14px;line-height:1.875;}/*!sc*/
+.ikwXjT:first-child{margin-top:0;}/*!sc*/
+.ikwXjT >*:first-child{margin-top:0;}/*!sc*/
+@media all and (min-width: 768px){.ikwXjT{font-size:16px;}}/*!sc*/
+.ikwXjT a{font-weight:600;}/*!sc*/
+.cXdNcy{font-weight:600;font-size:22px;line-height:1.458333333333333;}/*!sc*/
+.cXdNcy:first-child{margin-top:0;}/*!sc*/
+.cXdNcy >*:first-child{margin-top:0;}/*!sc*/
+@media all and (min-width: 768px){.cXdNcy{font-size:24px;}}/*!sc*/
+.jeEuRO{font-weight:400;font-size:18px;line-height:1.75;}/*!sc*/
+.jeEuRO:first-child{margin-top:0;}/*!sc*/
+.jeEuRO >*:first-child{margin-top:0;}/*!sc*/
+@media all and (min-width: 768px){.jeEuRO{font-size:20px;}}/*!sc*/
+data-styled.g4[id="sc-lz777p-0"]{content:"gJWmXJ,jLsZii,ikwXjT,cXdNcy,fppNYm,jeEuRO,"}/*!sc*/
+.kEGDxt{color:var(--color-brandBlue);font-weight:600;overflow-wrap:break-word;}/*!sc*/
+.kEGDxt,.kEGDxt:active,.kEGDxt:visited{text-decoration:none;}/*!sc*/
+.kEGDxt:hover{color:var(--color-hoverBlue);text-decoration:underline;}/*!sc*/
+data-styled.g10[id="sc-sy6iuz-0"]{content:"kEGDxt,"}/*!sc*/
+.kvFAtW{display:inline-flex;align-items:center;--idealist-logo-height:36px;height:var(--idealist-logo-height);gap:calc(var(--idealist-logo-height) / 4);}/*!sc*/
+@media screen and (max-width:991px){.kvFAtW{--idealist-logo-height:28px;}}/*!sc*/
+.kDlDMB{display:inline-flex;align-items:center;--idealist-logo-height:56px;height:var(--idealist-logo-height);gap:calc(var(--idealist-logo-height) / 4);}/*!sc*/
+@media screen and (max-width:991px){.kDlDMB{--idealist-logo-height:56px;}}/*!sc*/
+data-styled.g11[id="sc-mitz6h-0"]{content:"kvFAtW,kDlDMB,"}/*!sc*/
+.jTxIDp{display:inline-flex;width:auto;height:100%;object-fit:contain;object-position:center;}/*!sc*/
+data-styled.g12[id="sc-mitz6h-1"]{content:"jTxIDp,"}/*!sc*/
+.edqGga{width:auto;height:100%;object-fit:contain;object-position:center;}/*!sc*/
+data-styled.g13[id="sc-mitz6h-2"]{content:"edqGga,"}/*!sc*/
+.ehIgqR{display:inline-flex;--details-one-closed-minus-one-open:1;--details-one-closed-zero-open:1;}/*!sc*/
+@media all and (min-width:992px){.ehIgqR{position:relative;}}/*!sc*/
+.ehIgqR[open]{z-index:200;--details-one-closed-minus-one-open:-1;--details-one-closed-zero-open:0;--details-brand-blue-when-open:var(--color-brandBlue);--details-callout-grey-when-open:var(--color-calloutGrey);--details-selection-grey-when-open:var(--color-selectionGrey);}/*!sc*/
+.ehIgqR.rd-open menu{transition:var(--transition);transition-property:transform;}/*!sc*/
+.ehIgqR.rd-closed menu{visibility:hidden;}/*!sc*/
+@media all and (max-width:991px){.ehIgqR.rd-closed menu{transform:translateY(-10%);}}/*!sc*/
+@media all and (min-width:992px){.ehIgqR.rd-closed menu{transform:translateY(-10px);}}/*!sc*/
+data-styled.g14[id="sc-vw19sm-0"]{content:"ehIgqR,"}/*!sc*/
+.KgjmS{list-style:'';position:relative;}/*!sc*/
+.KgjmS::-webkit-details-marker{display:none;}/*!sc*/
+data-styled.g15[id="sc-vw19sm-1"]{content:"KgjmS,"}/*!sc*/
+.gOKWBS{position:absolute;border:1px solid var(--color-calloutGrey);box-shadow:0 4px 9px rgba(0,0,0,0.1),0 1px rgba(0,0,0,0.0375);background:var(--color-white);border-radius:8px 0 8px 8px;margin:0;padding:0;z-index:99;width:var(--dropdown-menu-width,max-content);}/*!sc*/
+@media all and (min-width:992px){.gOKWBS.placement-bottom-left{top:100%;margin-left:var(--dropdown-menu-offset-x);margin-top:var(--dropdown-menu-offset-y);right:0;}}/*!sc*/
+@media all and (min-width:992px){.gOKWBS.placement-bottom-right{margin-left:var(--dropdown-menu-offset-x);margin-top:var(--dropdown-menu-offset-y);top:100%;left:0;}}/*!sc*/
+@media all and (min-width:992px){.gOKWBS.placement-top-left{bottom:100%;right:0;margin-left:var(--dropdown-menu-offset-x);margin-bottom:var(--dropdown-menu-offset-y);}}/*!sc*/
+@media all and (min-width:992px){.gOKWBS.placement-top-right{bottom:100%;margin-left:var(--dropdown-menu-offset-x);margin-bottom:var(--dropdown-menu-offset-y);left:0;}}/*!sc*/
+@media all and (max-width:992px){.gOKWBS.mobile-placement-bottom-left{top:100%;margin-left:var(--dropdown-menu-offset-x);margin-top:var(--dropdown-menu-offset-y);right:0;}}/*!sc*/
+@media all and (max-width:992px){.gOKWBS.mobile-placement-bottom-right{margin-left:var(--dropdown-menu-offset-x);margin-top:var(--dropdown-menu-offset-y);top:100%;left:0;}}/*!sc*/
+@media all and (max-width:992px){.gOKWBS.mobile-placement-top-left{bottom:100%;right:0;margin-left:var(--dropdown-menu-offset-x);margin-bottom:var(--dropdown-menu-offset-y);}}/*!sc*/
+@media all and (max-width:992px){.gOKWBS.mobile-placement-top-right{bottom:100%;margin-left:var(--dropdown-menu-offset-x);margin-bottom:var(--dropdown-menu-offset-y);left:0;}}/*!sc*/
+data-styled.g16[id="sc-5x1fcv-0"]{content:"gOKWBS,"}/*!sc*/
+.cDLzQg{margin-left:6px;transition:var(--transition);transition-property:transform;transform:scaleY(var(--details-one-closed-minus-one-open,1));}/*!sc*/
+data-styled.g24[id="sc-31knru-0"]{content:"cDLzQg,"}/*!sc*/
+.eSJPuM{border:0;clip:rect(0 0 0 0);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;}/*!sc*/
+data-styled.g37[id="sc-k9u70x-0"]{content:"eSJPuM,"}/*!sc*/
+.kQYqCj{position:relative;height:45px;}/*!sc*/
+.kQYqCj .react-autosuggest__input{appearance:none;margin:0;padding:11px 12px;font:inherit;font-size:18px;color:var(--color-darkContentGrey);border-radius:8px;border:solid 1px;border-color:var(--color-elementGrey);height:45px;width:100%;background-color:var(--color-white);transition:all var(--transition);}/*!sc*/
+.kQYqCj .react-autosuggest__input ::placeholder{color:var(--color-elementGrey);}/*!sc*/
+.kQYqCj .react-autosuggest__input:focus{border-color:var(--color-brandBlue);box-shadow:0 0 0 1px var(--color-brandBlue);outline:0;}/*!sc*/
+.kQYqCj .react-autosuggest__input:disabled{background-color:var(--color-inputGrey);}/*!sc*/
+.kQYqCj .react-autosuggest__suggestions-container{display:none;}/*!sc*/
+.kQYqCj .react-autosuggest__suggestions-container--open,.kQYqCj .react-autosuggest__suggestions-container[data-loading='true']{display:block;margin-top:4px;position:absolute;width:100%;overflow-y:scroll;max-height:400px;border:1px solid;border-color:var(--color-elementGrey);background-color:#fff;font-size:18px;line-height:19px;border-radius:8px;z-index:2;}/*!sc*/
+.kQYqCj .react-autosuggest__suggestions-list{margin:0;padding:0 0px;list-style-type:none;}/*!sc*/
+.kQYqCj .react-autosuggest__suggestion{cursor:pointer;padding:10px 1em;transition:all var(--transition);box-shadow:0 -0px rgb(255 255 255 / 0) inset,0 0px rgb(255 255 255 / 0) inset;}/*!sc*/
+.kQYqCj .react-autosuggest__suggestion >.disabled{background-color:var(--color-calloutGrey);margin:-10px -1em;padding:10px 1em;}/*!sc*/
+.kQYqCj .react-autosuggest__suggestion:not(:first-child){border-top:1px dashed var(--color-selectionGrey);}/*!sc*/
+.kQYqCj .react-autosuggest__suggestion--highlighted{background-color:var(--color-calloutGrey);box-shadow:0 -0px white inset,0 0px white inset;}/*!sc*/
+data-styled.g38[id="sc-c3wapk-0"]{content:"kQYqCj,"}/*!sc*/
+.kNEUOf{position:relative;}/*!sc*/
+data-styled.g39[id="sc-c3wapk-1"]{content:"kNEUOf,"}/*!sc*/
+.ghDOTq{position:relative;display:flex;font-size:16px;height:45px;width:auto;background:var(--input-background-color);border-radius:8px;color:var(--color-darkContentGrey);transition:all var(--transition);box-shadow:0 0 0 var(--input-shadow-size,0) var(--input-highlight-color);border:solid 1px var(--input-border-color);overflow:hidden;--input-affix-text-color:var(--color-lightContentGrey);--input-background-color:var(--color-inputGrey);--input-highlight-color:var(--color-elementGrey);--input-border-color:var(--input-background-color);--input-highlight-color:var(--color-elementGrey);}/*!sc*/
+.ghDOTq input:placeholder-shown+label{display:none;}/*!sc*/
+.ghDOTq:focus-within{--input-highlight-color:var(--color-brandBlue);--input-shadow-size:1px;}/*!sc*/
+.ghDOTq:focus-within{--input-border-color:var(--color-brandBlue);}/*!sc*/
+@media all and (min-width:768px){.ghDOTq{font-size:18px;}}/*!sc*/
+data-styled.g45[id="sc-xv7phh-0"]{content:"ghDOTq,"}/*!sc*/
+.gmpalb{display:inline-flex;align-items:center;color:var(--input-affix-text-color);background:var(--input-affix-background-color);transition:all var(--transition);}/*!sc*/
+data-styled.g46[id="sc-xv7phh-1"]{content:"gmpalb,"}/*!sc*/
+.fFheCh{padding:11px 12px;flex:1;width:100%;appearance:none;box-shadow:none;border:none;outline:none;font:inherit;background:transparent;}/*!sc*/
+.fFheCh::placeholder{color:var(--color-elementGrey);}/*!sc*/
+data-styled.g47[id="sc-xv7phh-2"]{content:"fFheCh,"}/*!sc*/
+.heVop{position:relative;}/*!sc*/
+data-styled.g49[id="sc-l0ol7f-0"]{content:"heVop,"}/*!sc*/
+.jtxRmG.skeleton{background-color:var(--color-calloutGrey);background-position:center;background-repeat:no-repeat;background-size:contain;}/*!sc*/
+data-styled.g53[id="sc-egxgr2-0"]{content:"jtxRmG,"}/*!sc*/
+.jexOxn{width:100%;height:45px;padding-left:1em;padding-right:36px;border:solid 1px var(--color-elementGrey);color:var(--color-darkContentGrey);background-color:white;border-radius:8px;appearance:none;font-size:16px;font-family:'Source Sans Pro','Source Sans Pro-fallback',sans-serif;transition:all var(--transition);}/*!sc*/
+.jexOxn:disabled+div{display:none;}/*!sc*/
+.jexOxn:focus{border-color:var(--color-brandBlue);box-shadow:0 0 0 1px var(--color-brandBlue) inset;outline:0;}/*!sc*/
+.jexOxn::-ms-expand{display:none;}/*!sc*/
+.jexOxn option{color:var(--color-mediumContentGrey);}/*!sc*/
+@media all and (min-width:768px){.jexOxn{font-size:18px;}}/*!sc*/
+data-styled.g69[id="sc-9qwlxd-0"]{content:"jexOxn,"}/*!sc*/
+.ncIVN{color:var(--color-brandBlue);font-weight:600;overflow-wrap:break-word;}/*!sc*/
+.ncIVN,.ncIVN:active,.ncIVN:visited{text-decoration:none;}/*!sc*/
+.ncIVN:hover{color:var(--color-hoverBlue);text-decoration:underline;}/*!sc*/
+data-styled.g78[id="sc-m6gz00-0"]{content:"ncIVN,"}/*!sc*/
+.XDdns{margin:0;width:100%;border:none;border-bottom:1px solid var(--color-selectionGrey);}/*!sc*/
+data-styled.g107[id="sc-p125hp-0"]{content:"XDdns,"}/*!sc*/
+.bjQvIE{overflow:auto;}/*!sc*/
+@media print{.bjQvIE{display:none;width:auto;border:0;margin:0;padding:0;float:none;overflow:visible;}}/*!sc*/
+data-styled.g109[id="sc-vr427o-0"]{content:"bjQvIE,"}/*!sc*/
+.hNnMSf{max-width:1420px;margin:0 auto;position:relative;display:flex;flex-direction:row-reverse;padding-left:var(--listing-layout-horizontal-padding);padding-right:var(--listing-layout-horizontal-padding);font-size:16px;}/*!sc*/
+@media all and (max-width:991px){.hNnMSf{--listing-layout-horizontal-padding:24px;font-size:14px;}}/*!sc*/
+@media all and (min-width:992px) and (max-width:1279px){.hNnMSf{gap:40px;--listing-layout-horizontal-padding:30px;}}/*!sc*/
+@media all and (min-width:1280px){.hNnMSf{gap:80px;--listing-layout-horizontal-padding:44px;}}/*!sc*/
+.hNnMSf .idlst-rchtxt{font-size:16px;}/*!sc*/
+data-styled.g127[id="sc-x4eeb4-0"]{content:"hNnMSf,"}/*!sc*/
+.fuRhbY{flex:1;padding-top:32px;}/*!sc*/
+@media all and (max-width:991px){.fuRhbY:has([data-mobile-compact]):not(:has([data-listing-expired-tag])){padding-top:0;}}/*!sc*/
+data-styled.g128[id="sc-zyk6zo-0"]{content:"fuRhbY,"}/*!sc*/
+.dhbrVa{display:flex;flex-direction:column;flex-grow:0;flex-shrink:0;position:sticky;top:var(--root-padding-top);height:100%;padding-top:24px;overflow-wrap:break-word;}/*!sc*/
+@media all and (max-width:991px){.dhbrVa{display:none;}}/*!sc*/
+@media all and (min-width:992px) and (max-width:1279px){.dhbrVa{width:308px;}}/*!sc*/
+@media all and (min-width:1280px){.dhbrVa{width:418px;}}/*!sc*/
+data-styled.g129[id="sc-0unx6n-0"]{content:"dhbrVa,"}/*!sc*/
+.hRpWlt{overflow-wrap:anywhere;font-size:16px;line-height:1.75;color:var(--color-darkContentGrey);}/*!sc*/
+.hRpWlt >:first-child{margin-top:0;}/*!sc*/
+.hRpWlt >:last-child{margin-bottom:0;}/*!sc*/
+.hRpWlt p{margin:8px 0;}/*!sc*/
+.hRpWlt h4 strong{font-weight:inherit;}/*!sc*/
+.hRpWlt ul{padding-left:48px;}/*!sc*/
+.hRpWlt ol{list-style:decimal;padding-left:48px;}/*!sc*/
+.hRpWlt ol::before{content:none;}/*!sc*/
+.hRpWlt ol ol{list-style-type:lower-alpha;}/*!sc*/
+.hRpWlt ol ol ol{list-style-type:lower-roman;}/*!sc*/
+.hRpWlt ul li::marker{font-size:0.7em;}/*!sc*/
+.hRpWlt .ql-picker.ql-header .ql-picker-label::before{content:'Body';}/*!sc*/
+.hRpWlt .ql-picker.ql-header .ql-picker-label[data-value='4']::before{content:'Headline';}/*!sc*/
+.hRpWlt .ql-picker.ql-header .ql-picker-item::before{font-size:1em;content:'Body';}/*!sc*/
+.hRpWlt .ql-picker.ql-header .ql-picker-item[data-value='4']::before{content:'Headline';}/*!sc*/
+data-styled.g142[id="sc-w889qy-0"]{content:"hRpWlt,"}/*!sc*/
+.cCfvFH:has(+ label input:not(:checked)){max-height:var(--local-rich-text-height);text-overflow:ellipsis;overflow:hidden;position:relative;}/*!sc*/
+.cCfvFH:has(+ label input:not(:checked))::before{content:'';position:absolute;left:0;height:40px;width:100%;bottom:0;background:linear-gradient(to top,var(--color-white),transparent);pointer-events:none;z-index:1;}/*!sc*/
+data-styled.g143[id="sc-l6rfb2-0"]{content:"cCfvFH,"}/*!sc*/
+.kBmDUb{margin-top:24px;border-top:solid 1px var(--color-selectionGrey);padding-top:24px;}/*!sc*/
+data-styled.g156[id="sc-99uqi7-0"]{content:"kBmDUb,"}/*!sc*/
+.iPrrZg{font-weight:600;font-size:22px;line-height:1.458333333333333;margin-bottom:24px;}/*!sc*/
+.iPrrZg:first-child{margin-top:0;}/*!sc*/
+.iPrrZg >*:first-child{margin-top:0;}/*!sc*/
+@media all and (min-width: 768px){.iPrrZg{font-size:24px;}}/*!sc*/
+data-styled.g157[id="sc-99uqi7-1"]{content:"iPrrZg,"}/*!sc*/
+.iwMyPk{text-align:center;width:100%;}/*!sc*/
+@media all and (min-width:768px){.iwMyPk{text-align:left;width:50%;}}/*!sc*/
+data-styled.g160[id="sc-v4k0ly-0"]{content:"iwMyPk,"}/*!sc*/
+.CkbMi{display:flex;justify-content:center;}/*!sc*/
+@media all and (min-width:768px){.CkbMi{width:50%;}}/*!sc*/
+data-styled.g161[id="sc-v4k0ly-1"]{content:"CkbMi,"}/*!sc*/
+.fjNndV{display:none;}/*!sc*/
+@media all and (min-width:768px){.fjNndV{display:block;}}/*!sc*/
+data-styled.g162[id="sc-v4k0ly-2"]{content:"fjNndV,"}/*!sc*/
+.fdRhHh{position:relative;overflow:hidden;box-shadow:0 2px 4px rgb(0 0 0 / 0.1);background:var(--color-white);position:relative;display:flex;flex:1;padding-block:64px;padding-inline:32px;border-radius:4px;}/*!sc*/
+.fdRhHh::before{content:'';position:absolute;bottom:100%;left:0;transform:translateY(10px);width:100%;height:10px;background-image:linear-gradient( to left,var(--color-skyBlue),var(--color-brandBlue) );background-size:100% 10px;background-repeat:no-repeat;border-top-right-radius:4px;border-top-left-radius:4px;}/*!sc*/
+data-styled.g163[id="sc-s9wedf-0"]{content:"fdRhHh,"}/*!sc*/
+.fvMTu{--toast-list-offset:20px;position:fixed;bottom:var(--toast-list-offset);left:var(--toast-list-offset);z-index:1000;display:flex;flex-direction:column;width:780px;max-width:calc(100vw - var(--toast-list-offset) * 2);justify-content:stretch;gap:10px;pointer-events:none;}/*!sc*/
+data-styled.g182[id="sc-1wxeix-0"]{content:"fvMTu,"}/*!sc*/
+.kTfoVV{position:relative;width:100%;height:4px;display:var(--route-loading-display,none);background:var(--color-backgroundGrey);overflow:hidden;}/*!sc*/
+.kTfoVV::before{content:'';position:absolute;left:0;top:0;width:100%;height:100%;background:var(--color-brandBlue);animation:indeterminate-animation 1s infinite linear;transform-origin:0 50%;}/*!sc*/
+@keyframes indeterminate-animation{0%{transform:translateX(0) scaleX(0);}40%{transform:translateX(0) scaleX(0.4);}100%{transform:translateX(100%) scaleX(0.5);}}/*!sc*/
+data-styled.g197[id="sc-vr3v3b-0"]{content:"kTfoVV,"}/*!sc*/
+@keyframes heUXUE{0%{background:var(--color-brandBlue);}40%{background:var(--color-brandGreen);}60%{background:var(--color-brandGreen);}100%{background:var(--color-brandBlue);}}/*!sc*/
+data-styled.g200[id="sc-keyframes-heUXUE"]{content:"heUXUE,"}/*!sc*/
+.hZEDqy{color:var(--color-white);transition:var(--transition);display:inline-flex;align-items:center;height:38px;font-size:15px;border-radius:6px;text-decoration:none;cursor:pointer;user-select:none;padding:0 12px;justify-content:space-between;}/*!sc*/
+.hZEDqy[data-small-horizontal-padding]{padding:0 8px;}/*!sc*/
+.hZEDqy[data-center-horizontally]{justify-content:center;}/*!sc*/
+.hZEDqy >*{pointer-events:none;}/*!sc*/
+.hZEDqy:hover{text-decoration:none;}/*!sc*/
+@media all and (max-width:991px){.hZEDqy[data-breakpoint='desktop']{display:none;}.hZEDqy[data-small-horizontal-padding-mobile]{padding:0 8px;}}/*!sc*/
+@media all and (min-width:992px){.hZEDqy{border-radius:6px;}.hZEDqy[data-breakpoint='mobile']{display:none;}.hZEDqy[data-round-bottom-when-open]{border-radius:6px 6px calc(var(--details-one-closed-zero-open,1) * 6px) calc(var(--details-one-closed-zero-open,1) * 6px);}}/*!sc*/
+.hZEDqy[data-variant='blue']{color:var(--color-white);background:var(--color-brandBlue);outline-color:var(--color-hoverBlue);}/*!sc*/
+.hZEDqy[data-variant='blue']:hover{color:var(--color-white);background:var(--color-hoverBlue);}/*!sc*/
+.hZEDqy[data-variant='grey']{color:var(--details-brand-blue-when-open,var(--color-darkContentGrey));background:var(--details-callout-grey-when-open);}/*!sc*/
+.hZEDqy[data-variant='grey']:hover{background:var(--color-selectionGrey);}/*!sc*/
+.hZEDqy[data-variant='grey']:is(a):hover{color:var(--color-brandBlue);}/*!sc*/
+.hZEDqy[data-variant='secondary']{border:1px solid var(--color-brandBlue);color:var(--color-brandBlue);background:var(--details-callout-grey-when-open);}/*!sc*/
+.hZEDqy[data-variant='secondary']:hover{background-color:var(--color-softBlue);}/*!sc*/
+.hZEDqy[data-variant='secondary']:is(a):hover{color:var(--color-brandBlue);}/*!sc*/
+.hZEDqy[data-variant='secondaryGrey']{border:1px solid var(--color-elementGrey);color:var(--color-lightContentGrey);background:var(--details-callout-grey-when-open);}/*!sc*/
+.hZEDqy[data-variant='secondaryGrey']:hover{background-color:var(--color-selectionGrey);}/*!sc*/
+.hZEDqy[data-variant='secondaryGrey']:is(a):hover{color:var(--color-brandBlue);}/*!sc*/
+.hZEDqy[data-variant='green']{color:var(--color-white);background:var(--color-brandGreen);}/*!sc*/
+.hZEDqy[data-variant='white']{color:var(--color-lightContentGrey);background:var(--color-white);}/*!sc*/
+.hZEDqy[data-variant='blueGreenAnimate']{color:var(--color-white);background:var(--color-brandBlue);animation:heUXUE 1.5s;}/*!sc*/
+.hZEDqy[data-round]{justify-content:center;width:38px;padding:0;border-radius:50%;background:none;box-shadow:0 0 0 3px var(--details-selection-grey-when-open,transparent);}/*!sc*/
+.hZEDqy[data-round]:hover{background:none;box-shadow:0 0 0 3px var(--color-selectionGrey);}/*!sc*/
+data-styled.g201[id="sc-1bxhg2-0"]{content:"hZEDqy,"}/*!sc*/
+.eRVhCx{--dropdown-fold-menu-item-width:185px;position:absolute;top:100%;display:flex;flex-direction:column;margin:0;padding:0;}/*!sc*/
+@media all and (max-width:991px){.eRVhCx{width:100%;left:0;border-top:1px solid var(--color-selectionGrey);z-index:99;}}/*!sc*/
+@media all and (min-width:992px){.eRVhCx{border-radius:8px;margin-top:8px;box-shadow:0 4px 9px rgba(0,0,0,0.1),0 1px rgba(0,0,0,0.0375);left:var(--dropdown-fold-menu-desk-left);z-index:101;background:var(--color-white);}}/*!sc*/
+data-styled.g203[id="sc-rgkq2s-0"]{content:"eRVhCx,"}/*!sc*/
+.iAnyHQ{position:absolute;top:0;width:100%;height:100vh;background:var(--color-calloutGrey);z-index:-1;}/*!sc*/
+@media all and (min-width:992px){.iAnyHQ{display:none;}}/*!sc*/
+data-styled.g204[id="sc-rgkq2s-1"]{content:"iAnyHQ,"}/*!sc*/
+@media all and (max-width:991px){.kIcVrH{background:var(--color-white);}}/*!sc*/
+@media all and (min-width:992px){.kIcVrH{position:relative;display:flex;flex-direction:column;padding:12px 24px 24px;flex-shrink:0;}}/*!sc*/
+data-styled.g205[id="sc-rgkq2s-2"]{content:"kIcVrH,"}/*!sc*/
+@media all and (max-width:991px){.iYBIAI{display:none;}}/*!sc*/
+@media all and (min-width:992px){.iYBIAI{color:var(--color-lightContentGrey);font-size:10px;text-transform:uppercase;letter-spacing:0.11em;margin-bottom:22px;}}/*!sc*/
+data-styled.g206[id="sc-rgkq2s-3"]{content:"iYBIAI,"}/*!sc*/
+@media all and (max-width:991px){.dvoSFQ{display:flex;flex-direction:column;}}/*!sc*/
+@media all and (min-width:992px){.dvoSFQ{display:flex;flex-flow:column wrap;gap:3px;max-height:240px;width:calc( var(--dropdown-fold-menu-item-width) * var(--dropdown-fold-menu-columns-count) + 3px * (var(--dropdown-fold-menu-columns-count) - 1) );}}/*!sc*/
+data-styled.g208[id="sc-rgkq2s-5"]{content:"dvoSFQ,"}/*!sc*/
+.cHaJlj{transition:var(--transition);text-decoration:none;position:relative;}/*!sc*/
+@media all and (max-width:991px){.cHaJlj{display:flex;align-items:center;gap:10px;color:var(--color-mediumContentGrey);height:64px;border-bottom:1px solid var(--color-selectionGrey);font-size:16px;padding-left:32px;}.cHaJlj .image-holder{display:none;}}/*!sc*/
+@media all and (min-width:992px){.cHaJlj[data-variant='left']{display:inline-flex;align-items:center;height:48px;width:var(--dropdown-fold-menu-item-width);background:var(--color-backgroundBlue);gap:12px;color:var(--color-brandBlue);padding:0 16px;line-height:20.5px;}.cHaJlj[data-variant='right']{border-radius:8px;flex-direction:column;align-items:flex-start;gap:8px;margin:-6px;padding:6px;padding-left:60px;width:360px;display:inline-flex;}.cHaJlj[data-variant='right'] .image-holder{position:absolute;left:10px;top:6px;}.cHaJlj[data-variant='right'] .image-holder img{width:40px;}.cHaJlj[data-variant='right']:not(:hover) .image-holder>img:last-of-type,.cHaJlj[data-variant='right']:hover .image-holder>img:first-of-type{border:0;clip:rect(0 0 0 0);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;}.cHaJlj:hover{background:var(--color-calloutGrey);}}/*!sc*/
+data-styled.g209[id="sc-rgkq2s-6"]{content:"cHaJlj,"}/*!sc*/
+@media all and (max-width:991px){.bwdkJV{display:flex;flex-direction:column;}}/*!sc*/
+@media all and (min-width:992px){.bwdkJV{display:flex;flex-flow:column wrap;gap:16px;max-height:200px;width:max-content;}}/*!sc*/
+data-styled.g210[id="sc-rgkq2s-7"]{content:"bwdkJV,"}/*!sc*/
+@media all and (min-width:992px){.eNhuXh{color:var(--color-mediumContentGrey);font-size:16px;}}/*!sc*/
+data-styled.g211[id="sc-rgkq2s-8"]{content:"eNhuXh,"}/*!sc*/
+@media all and (max-width:991px){.itAXBS{display:none;}}/*!sc*/
+@media all and (min-width:992px){.itAXBS{color:var(--color-lightContentGrey);font-size:14px;line-height:18.5px;}}/*!sc*/
+data-styled.g212[id="sc-rgkq2s-9"]{content:"itAXBS,"}/*!sc*/
+.dXAXga{display:block;flex-direction:row;}/*!sc*/
+@media all and (min-width:992px){.dXAXga{display:flex;}}/*!sc*/
+data-styled.g213[id="sc-rgkq2s-10"]{content:"dXAXga,"}/*!sc*/
+@media all and (min-width:992px){.bjPSgu{display:none;}}/*!sc*/
+data-styled.g214[id="sc-ic8mls-0"]{content:"bjPSgu,"}/*!sc*/
+@media all and (max-width:991px){.dQXveq{display:none;}}/*!sc*/
+data-styled.g215[id="sc-ic8mls-1"]{content:"dQXveq,"}/*!sc*/
+.gwFATa{position:fixed;top:0;left:0;width:100%;height:100%;z-index:101;overflow-y:scroll;background:var(--color-white);box-shadow:-2px 0 4px rgb(0 0 0 / 0.1);}/*!sc*/
+@media all and (min-width:992px){.gwFATa{display:none;}}/*!sc*/
+data-styled.g216[id="sc-nrpevr-0"]{content:"gwFATa,"}/*!sc*/
+.egUdcF{display:flex;align-items:center;justify-content:flex-end;position:sticky;top:0;z-index:1;height:60px;padding:0 24px;border-bottom:1px solid var(--color-selectionGrey);background:var(--color-white);}/*!sc*/
+data-styled.g217[id="sc-nrpevr-1"]{content:"egUdcF,"}/*!sc*/
+.dZiJZw{display:flex;flex-direction:column;padding-bottom:24px;}/*!sc*/
+data-styled.g218[id="sc-nrpevr-2"]{content:"dZiJZw,"}/*!sc*/
+.fcvcvN{font-weight:400;font-size:12px;letter-spacing:1.8px;text-transform:uppercase;line-height:1.5;color:var(--color-lightContentGrey);margin:0;padding:16px 24px 8px;}/*!sc*/
+.fcvcvN:first-child{margin-top:0;}/*!sc*/
+.fcvcvN >*:first-child{margin-top:0;}/*!sc*/
+data-styled.g219[id="sc-nrpevr-3"]{content:"fcvcvN,"}/*!sc*/
+.kSsVFe{list-style:none;margin:0;padding:0;}/*!sc*/
+data-styled.g220[id="sc-nrpevr-4"]{content:"kSsVFe,"}/*!sc*/
+.icfzrd{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:0 24px;color:var(--color-mediumContentGrey);font-size:16px;font-weight:normal;text-align:left;text-decoration:none;transition:var(--transition);transition-property:color,background-color;}/*!sc*/
+.icfzrd:hover,.icfzrd:focus-visible{color:var(--color-brandBlue);background-color:rgb(0 0 0 / 5.5%);text-decoration:none;}/*!sc*/
+data-styled.g221[id="sc-nrpevr-5"]{content:"icfzrd,"}/*!sc*/
+.fyHnVl{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:24px;height:24px;}/*!sc*/
+.fyHnVl img{width:24px;height:24px;}/*!sc*/
+data-styled.g223[id="sc-iwcqa0-0"]{content:"fyHnVl,"}/*!sc*/
+.dGnMfQ{flex:1;}/*!sc*/
+data-styled.g224[id="sc-iwcqa0-1"]{content:"dGnMfQ,"}/*!sc*/
+@media all and (min-width:992px){.flvoLl{display:none;}}/*!sc*/
+data-styled.g225[id="sc-nv5txb-0"]{content:"flvoLl,"}/*!sc*/
+.sc-nv5txb-1+.sc-nv5txb-1{border-top:1px solid var(--color-selectionGrey);}/*!sc*/
+data-styled.g226[id="sc-nv5txb-1"]{content:"eCJCsa,"}/*!sc*/
+.cSxwWP[data-nested]{padding-left:36px;}/*!sc*/
+data-styled.g227[id="sc-nv5txb-2"]{content:"cSxwWP,"}/*!sc*/
+.oWjNE{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:0 24px;color:var(--color-mediumContentGrey);font-size:16px;font-weight:normal;text-align:left;text-decoration:none;transition:var(--transition);transition-property:color,background-color;border:0;background:none;cursor:pointer;font-family:inherit;}/*!sc*/
+.oWjNE:hover,.oWjNE:focus-visible{color:var(--color-brandBlue);background-color:rgb(0 0 0 / 5.5%);text-decoration:none;}/*!sc*/
+.oWjNE[aria-expanded='true']{color:var(--color-brandBlue);}/*!sc*/
+data-styled.g228[id="sc-nv5txb-3"]{content:"oWjNE,"}/*!sc*/
+.ybiXE{display:inline-flex;flex-shrink:0;margin-left:auto;}/*!sc*/
+data-styled.g229[id="sc-nv5txb-4"]{content:"ybiXE,"}/*!sc*/
+@keyframes laLpmr{from{box-shadow:none;}to{box-shadow:0 2px 4px rgb(0 0 0 / 0.075);}}/*!sc*/
+data-styled.g233[id="sc-keyframes-laLpmr"]{content:"laLpmr,"}/*!sc*/
+.fMcQZv{position:fixed;top:0;left:0;width:100%;z-index:101;display:flex;flex-direction:column;background:var(--color-white);box-shadow:0 2px 4px rgb(0 0 0 / 0.075);font-size:15px;line-height:normal;}/*!sc*/
+:root:has([data-dashboard-shell],[data-header-shadow-on-scroll]) .fMcQZv{animation:laLpmr linear both;animation-timeline:scroll(root);animation-range:0 16px;}/*!sc*/
+@media print{.fMcQZv{display:none;}}/*!sc*/
+data-styled.g234[id="sc-evkje2-0"]{content:"fMcQZv,"}/*!sc*/
+.ithele{display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:58px;position:relative;}/*!sc*/
+data-styled.g235[id="sc-evkje2-1"]{content:"ithele,"}/*!sc*/
+.cssovx{display:flex;align-items:center;}/*!sc*/
+@media (max-width:991px){.cssovx[data-collapsible]{flex:1;min-width:0;}}/*!sc*/
+@media (max-width:991px){.sc-evkje2-1:has(> .sc-c4a26o-0)>.cssovx{display:none;}}/*!sc*/
+data-styled.g236[id="sc-evkje2-2"]{content:"cssovx,"}/*!sc*/
+.hLgBaT{display:flex;}/*!sc*/
+@media (max-width:991px){.sc-evkje2-2[data-collapsible] .hLgBaT{flex:1;min-width:0;container-type:inline-size;container-name:layout-header-logo;}}/*!sc*/
+@container layout-header-logo (width < 117px){.hLgBaT .sc-mitz6h-2{display:none;}}/*!sc*/
+data-styled.g237[id="sc-evkje2-3"]{content:"hLgBaT,"}/*!sc*/
+.kHmrtW{display:flex;align-items:center;gap:8px;}/*!sc*/
+@media (max-width:991px){.kHmrtW{display:none;}}/*!sc*/
+data-styled.g239[id="sc-evkje2-5"]{content:"kHmrtW,"}/*!sc*/
+@media (max-width:1140px){.iPgTCn{display:none;}}/*!sc*/
+data-styled.g240[id="sc-evkje2-6"]{content:"iPgTCn,"}/*!sc*/
+.jMoZhK{display:flex;align-items:center;flex-shrink:0;}/*!sc*/
+@media (max-width:991px){.sc-evkje2-1:has(> .sc-c4a26o-0)>.jMoZhK{display:none;}}/*!sc*/
+data-styled.g242[id="sc-evkje2-8"]{content:"jMoZhK,"}/*!sc*/
+.jOXYTP{display:inline-flex;margin-right:24px;}/*!sc*/
+data-styled.g243[id="sc-evkje2-9"]{content:"jOXYTP,"}/*!sc*/
+.hoDpib{padding:0 4px;color:var(--color-mediumContentGrey);font-size:inherit;transition:color var(--transition);}/*!sc*/
+.hoDpib,.hoDpib:hover,.hoDpib:focus{text-decoration:none;}/*!sc*/
+.hoDpib:hover,.hoDpib:focus{color:var(--color-brandBlue);}/*!sc*/
+data-styled.g244[id="sc-evkje2-10"]{content:"hoDpib,"}/*!sc*/
+.hBMaoL{display:flex;align-items:center;flex-shrink:0;gap:16px;}/*!sc*/
+@media (max-width:992px){.hBMaoL{margin-right:8px;}}/*!sc*/
+.hBMaoL a{position:relative;}/*!sc*/
+.hBMaoL a::before{content:'';position:absolute;top:50%;right:-8px;transform:translateY(-50%);width:1px;height:20px;background:var(--color-elementGrey);opacity:0.5;}/*!sc*/
+@media (min-width:992px){.hBMaoL a:last-child::before{display:none;}}/*!sc*/
+data-styled.g245[id="sc-evkje2-11"]{content:"hBMaoL,"}/*!sc*/
+@media all and (max-width:320px){.bjyNFR{display:none;}}/*!sc*/
+data-styled.g246[id="sc-evkje2-12"]{content:"bjyNFR,"}/*!sc*/
+.laAEKH{position:absolute;width:100%;top:0;left:0;z-index:1;}/*!sc*/
+data-styled.g249[id="sc-evkje2-15"]{content:"laAEKH,"}/*!sc*/
+.cYEjwH{position:relative;flex-shrink:0;color:var(--color-black);}/*!sc*/
+.cYEjwH:has(select:disabled){opacity:0.75;--local-location-radius-display-chevron:none;}/*!sc*/
+data-styled.g253[id="sc-2iwkvu-0"]{content:"cYEjwH,"}/*!sc*/
+.fMxlML{appearance:none;height:43px;background:var(--color-inputGrey);border:none;padding-top:11px;padding-bottom:11px;padding-left:40px;padding-right:40px;border-radius:8px;font-size:18px;font-family:'Source Sans Pro','Source Sans Pro-fallback',sans-serif;color:inherit;}/*!sc*/
+.fMxlML:focus{border-color:var(--color-brandBlue);box-shadow:0 0 0 1px var(--color-brandBlue) inset;outline:0;}/*!sc*/
+data-styled.g254[id="sc-2iwkvu-1"]{content:"fMxlML,"}/*!sc*/
+.fmvTYk{position:absolute;left:8px;top:50%;transform:translateY(-50%);}/*!sc*/
+data-styled.g255[id="sc-2iwkvu-2"]{content:"fmvTYk,"}/*!sc*/
+.dGTOZL{position:absolute;right:16px;top:50%;transform:translateY(-50%);display:var(--local-location-radius-display-chevron);}/*!sc*/
+data-styled.g256[id="sc-2iwkvu-3"]{content:"dGTOZL,"}/*!sc*/
+.PHhZd{border-radius:8px;border:none;background:var(--color-inputGrey);color:var(--color-brandBlue);}/*!sc*/
+.PHhZd .react-select__control{border:none;background:var(--color-inputGrey);}/*!sc*/
+.PHhZd .react-select__single-value{color:var(--color-brandBlue);}/*!sc*/
+data-styled.g257[id="sc-lmi8sj-0"]{content:"PHhZd,"}/*!sc*/
+@media all and (min-width:992px){.ejxTlB{display:none;}}/*!sc*/
+data-styled.g281[id="sc-xq2mo3-1"]{content:"ejxTlB,"}/*!sc*/
+.jXZLZr{display:flex;align-items:center;gap:12px;font-size:18px;}/*!sc*/
+data-styled.g289[id="sc-y0sho2-0"]{content:"jXZLZr,"}/*!sc*/
+.fywYWq{display:flex;flex:10;align-items:center;gap:12px;}/*!sc*/
+data-styled.g290[id="sc-y0sho2-1"]{content:"fywYWq,"}/*!sc*/
+.ciBtWa{max-width:336px;flex:1;}/*!sc*/
+data-styled.g291[id="sc-dun379-0"]{content:"ciBtWa,"}/*!sc*/
+.kTFaRD{flex:1;min-width:106px;max-width:162px;}/*!sc*/
+data-styled.g292[id="sc-6b1ueb-0"]{content:"kTFaRD,"}/*!sc*/
+.gteMwt{flex:1;max-width:258px;}/*!sc*/
+data-styled.g293[id="sc-c7ihpu-0"]{content:"gteMwt,"}/*!sc*/
+.gvFlpF{flex:2;}/*!sc*/
+data-styled.g294[id="sc-j7hitb-0"]{content:"gvFlpF,"}/*!sc*/
+.bxlbTf{display:flex;flex-direction:column;}/*!sc*/
+data-styled.g300[id="sc-vq1x5s-0"]{content:"bxlbTf,"}/*!sc*/
+.gexatB{padding:16px 24px;background-color:var(--color-white);border-top:1px solid var(--color-selectionGrey);}/*!sc*/
+@media all and (max-width:991px){.gexatB{display:none;}}/*!sc*/
+data-styled.g301[id="sc-vq1x5s-1"]{content:"gexatB,"}/*!sc*/
+.dDkjib{display:flex;flex-direction:column;min-height:calc( 100dvh - var(--root-padding-top) - var(--root-padding-bottom) );}/*!sc*/
+@media print{.dDkjib{min-height:unset;}}/*!sc*/
+data-styled.g313[id="sc-dynjf6-0"]{content:"dDkjib,"}/*!sc*/
+.fTfgaS{flex:1;position:relative;opacity:calc(1 - var(--route-loading-one) * 0.25);transition:var(--transition);}/*!sc*/
+data-styled.g314[id="sc-dynjf6-1"]{content:"fTfgaS,"}/*!sc*/
+.jMEfXh{display:flex;align-items:center;gap:24px;}/*!sc*/
+.jMEfXh >*:not(:last-child)::before{content:'';position:absolute;top:50%;transform:translateY(-50%);right:-12px;height:16px;width:1px;background:currentcolor;pointer-events:none;}/*!sc*/
+data-styled.g317[id="sc-a99kh5-0"]{content:"jMEfXh,"}/*!sc*/
+.hfZURe{position:relative;font-size:16px;font-weight:normal;color:var(--color-lightContentGrey);}/*!sc*/
+data-styled.g318[id="sc-a99kh5-1"]{content:"hfZURe,"}/*!sc*/
+.fCaxFy{display:flex;flex-direction:column;margin:0 auto;width:1248px;max-width:100%;padding-left:24px;padding-right:24px;padding-bottom:100px;}/*!sc*/
+@media screen and (min-width:992px){.fCaxFy{padding-left:48px;padding-right:48px;padding-bottom:20px;}}/*!sc*/
+@media print{.fCaxFy{display:none;}}/*!sc*/
+data-styled.g319[id="sc-my6vxl-0"]{content:"fCaxFy,"}/*!sc*/
+.lhvvHv{display:flex;justify-content:center;align-items:center;width:32px;height:32px;border-radius:100%;background:var(--color-secondarySkyBlue);transition:var(--transition);}/*!sc*/
+.lhvvHv:hover,.lhvvHv:focus{background:var(--color-hoverBlue);}/*!sc*/
+data-styled.g320[id="sc-my6vxl-1"]{content:"lhvvHv,"}/*!sc*/
+.hRiUNS{display:flex;padding-top:70px;}/*!sc*/
+@media all and (max-width:1279px){.hRiUNS{flex-direction:column;}}/*!sc*/
+data-styled.g321[id="sc-my6vxl-2"]{content:"hRiUNS,"}/*!sc*/
+.iTchcz{display:flex;justify-content:space-between;flex-grow:1;}/*!sc*/
+@media all and (min-width:1280px){.iTchcz{margin-right:56px;}}/*!sc*/
+@media all and (max-width:991px){.iTchcz{flex-wrap:wrap;gap:30px;align-self:center;width:290px;}.iTchcz .item:nth-child(2n + 1){clear:both;}}/*!sc*/
+data-styled.g322[id="sc-my6vxl-3"]{content:"iTchcz,"}/*!sc*/
+.fVMEYn{display:flex;flex-direction:column;gap:24px;flex-shrink:0;}/*!sc*/
+@media all and (max-width:991px){.fVMEYn{width:130px;gap:16px;}}/*!sc*/
+data-styled.g323[id="sc-my6vxl-4"]{content:"fVMEYn,"}/*!sc*/
+.knxpig{font-weight:normal;color:var(--color-mediumContentGrey);font-size:20px;margin:0;}/*!sc*/
+data-styled.g324[id="sc-my6vxl-5"]{content:"knxpig,"}/*!sc*/
+.hbhLlF{display:flex;flex-direction:column;gap:20px;}/*!sc*/
+@media all and (max-width:991px){.hbhLlF{gap:16px;}}/*!sc*/
+@media all and (width <= 400px){.hbhLlF{gap:10px;}}/*!sc*/
+data-styled.g325[id="sc-my6vxl-6"]{content:"hbhLlF,"}/*!sc*/
+.igaMIY{font-size:16px;color:var(--color-lightContentGrey);}/*!sc*/
+.igaMIY:not(:hover){text-decoration:none;}/*!sc*/
+data-styled.g326[id="sc-my6vxl-7"]{content:"igaMIY,"}/*!sc*/
+.hhnVQX{display:flex;flex-direction:column;flex-basis:25%;}/*!sc*/
+@media all and (max-width:1279px){.hhnVQX{align-items:center;margin-top:30px;padding-left:48px;padding-right:48px;padding-top:30px;border-top:1px solid var(--color-selectionGrey);}}/*!sc*/
+data-styled.g327[id="sc-my6vxl-8"]{content:"hhnVQX,"}/*!sc*/
+.hgwmFl{margin-bottom:24px;}/*!sc*/
+@media all and (max-width:1279px){.hgwmFl{display:none;}}/*!sc*/
+data-styled.g328[id="sc-my6vxl-9"]{content:"hgwmFl,"}/*!sc*/
+.glFTzD{font-size:16px;line-height:28.5px;margin:0;color:var(--color-lightContentGrey);}/*!sc*/
+@media all and (max-width:1279px){.glFTzD{text-align:center;width:100%;}}/*!sc*/
+data-styled.g329[id="sc-my6vxl-10"]{content:"glFTzD,"}/*!sc*/
+.jorjcn{display:flex;align-items:center;gap:16px;}/*!sc*/
+@media all and (max-width:1279px){.jorjcn{margin-top:40px;}}/*!sc*/
+@media all and (min-width:1280px){.jorjcn{margin-top:40px;}}/*!sc*/
+data-styled.g330[id="sc-my6vxl-11"]{content:"jorjcn,"}/*!sc*/
+.cUEJyP{display:flex;margin-top:40px;}/*!sc*/
+@media all and (max-width:991px){.cUEJyP{flex-direction:column;align-items:center;gap:40px;}}/*!sc*/
+@media all and (min-width:992px){.cUEJyP{align-items:center;justify-content:space-between;}}/*!sc*/
+data-styled.g331[id="sc-my6vxl-12"]{content:"cUEJyP,"}/*!sc*/
+.bHuCIM{display:flex;align-items:center;gap:24px;}/*!sc*/
+.bHuCIM >*:not(:last-child)::before{content:'';position:absolute;top:50%;transform:translateY(-50%);right:-12px;height:16px;width:1px;background:currentcolor;pointer-events:none;}/*!sc*/
+data-styled.g332[id="sc-my6vxl-13"]{content:"bHuCIM,"}/*!sc*/
+.egsNcd{display:inline-flex;position:relative;font-size:16px;font-weight:normal;color:var(--color-lightContentGrey);text-decoration:none;}/*!sc*/
+.egsNcd:is(div){opacity:0.5;}/*!sc*/
+data-styled.g333[id="sc-my6vxl-14"]{content:"egsNcd,"}/*!sc*/
+.kUGtma{font-size:16px;color:var(--color-lightContentGrey);}/*!sc*/
+@media all and (min-width:1280px){.kUGtma{flex-basis:25%;}}/*!sc*/
+data-styled.g334[id="sc-my6vxl-15"]{content:"kUGtma,"}/*!sc*/
+.jGtRzb{margin-top:60px;padding-bottom:12px;}/*!sc*/
+data-styled.g335[id="sc-9ym3kk-0"]{content:"jGtRzb,"}/*!sc*/
+.iPMuLo{font-weight:normal;color:var(--color-mediumContentGrey);font-size:18px;margin-top:0;margin-bottom:24px;}/*!sc*/
+data-styled.g336[id="sc-9ym3kk-1"]{content:"iPMuLo,"}/*!sc*/
+.ePZlB{display:flex;align-items:center;row-gap:12px;column-gap:24px;flex-wrap:wrap;overflow:hidden;}/*!sc*/
+.ePZlB >*:not(:first-child)::before{content:'';position:absolute;top:50%;transform:translateY(-50%);left:-12px;height:16px;width:1px;background:currentcolor;pointer-events:none;}/*!sc*/
+data-styled.g337[id="sc-9ym3kk-2"]{content:"ePZlB,"}/*!sc*/
+.jbWTFi{flex-shrink:0;position:relative;font-size:16px;font-weight:normal;color:var(--color-lightContentGrey);}/*!sc*/
+.jbWTFi:not(:hover){opacity:0.5;}/*!sc*/
+data-styled.g338[id="sc-9ym3kk-3"]{content:"jbWTFi,"}/*!sc*/
+.jRYIPE{width:100%;font-weight:400;font-size:14px;line-height:1.875;}/*!sc*/
+.jRYIPE:first-child{margin-top:0;}/*!sc*/
+.jRYIPE >*:first-child{margin-top:0;}/*!sc*/
+@media all and (min-width: 768px){.jRYIPE{font-size:16px;}}/*!sc*/
+.jRYIPE a{font-weight:600;}/*!sc*/
+.jRYIPE thead th{text-align:left;color:var(--color-lightContentGrey);font-size:14px;font-weight:600;}/*!sc*/
+.jRYIPE th,.jRYIPE td{padding:8px;}/*!sc*/
+.jRYIPE tbody>tr:nth-of-type(odd):not([data-expansion])>*{background-color:var(--color-backgroundGrey);}/*!sc*/
+data-styled.g380[id="sc-jq24xr-0"]{content:"jRYIPE,"}/*!sc*/
+.dBaBDr{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;}/*!sc*/
+data-styled.g588[id="sc-9zflhk-0"]{content:"dBaBDr,"}/*!sc*/
+.kSXWLc{min-height:67px;position:fixed;width:100%;left:0;bottom:0;z-index:3;}/*!sc*/
+@media all and (min-width:992px){.kSXWLc{display:none;}}/*!sc*/
+@media print{.kSXWLc{display:none;}}/*!sc*/
+data-styled.g604[id="sc-w13z7r-0"]{content:"kSXWLc,"}/*!sc*/
+.ytvaX{align-items:center;display:flex;justify-content:center;margin-bottom:0;min-height:67px;background-color:var(--color-white);box-shadow:0 -3px 4px 1px rgb(0 0 0 / 0.15);}/*!sc*/
+.ytvaX>button,.ytvaX>a{margin-right:16px;}/*!sc*/
+.ytvaX>button:first-child,.ytvaX>a:first-child{margin-left:16px;}/*!sc*/
+data-styled.g605[id="sc-w13z7r-1"]{content:"ytvaX,"}/*!sc*/
+.Zmhqc{list-style:none;margin:0;padding:0;}/*!sc*/
+@media all and (min-width:992px){.Zmhqc{display:none;}}/*!sc*/
+.gSHfKJ{list-style:none;margin:0;padding:0;}/*!sc*/
+data-styled.g629[id="sc-5cnog2-0"]{content:"Zmhqc,gSHfKJ,"}/*!sc*/
+.hbdnyI{align-items:center;display:inline-flex;gap:4px;padding:2px 5px;border-radius:4px;letter-spacing:0.3px;line-height:16px;font-size:14px;font-weight:400;border:1px solid var(--color-lemon);border-left-width:1px;color:var(--color-mediumContentGrey);background-color:var(--color-lemon);}/*!sc*/
+data-styled.g642[id="sc-ngkmlw-0"]{content:"hbdnyI,"}/*!sc*/
+.bngxjz{appearance:none;margin:0;padding:0;display:flex;align-items:center;gap:12px;list-style:none;}/*!sc*/
+.bngxjz:not(:empty){margin-top:16px;}/*!sc*/
+data-styled.g643[id="sc-4e2l3v-0"]{content:"bngxjz,"}/*!sc*/
+.dHiLoJ{appearance:none;}/*!sc*/
+data-styled.g644[id="sc-4e2l3v-1"]{content:"dHiLoJ,"}/*!sc*/
+.dbLviQ{display:flex;justify-content:center;align-items:center;width:28px;height:28px;border-radius:100%;background:var(--color-secondarySkyBlue);transition:var(--transition);transition-property:background;color:var(--color-white);}/*!sc*/
+.dbLviQ:hover,.dbLviQ:focus{color:var(--color-white);background:var(--color-hoverBlue);}/*!sc*/
+data-styled.g645[id="sc-4e2l3v-2"]{content:"dbLviQ,"}/*!sc*/
+.kJJnuS{background:#fdbe0f;color:var(--color-black);}/*!sc*/
+data-styled.g646[id="sc-4e2l3v-3"]{content:"kJJnuS,"}/*!sc*/
+@media all and (min-width:1280px){.ejUeKV{margin-bottom:16px;margin-top:32px;}}/*!sc*/
+data-styled.g648[id="sc-cekqrw-0"]{content:"ejUeKV,"}/*!sc*/
+.sftRZ{background:var(--color-backgroundGrey);margin-top:70px;padding:70px 0;text-align:center;}/*!sc*/
+data-styled.g649[id="sc-cekqrw-1"]{content:"sftRZ,"}/*!sc*/
+.cjhUuP{margin:0 auto;max-width:1248px;padding:0 24px;}/*!sc*/
+data-styled.g650[id="sc-cekqrw-2"]{content:"cjhUuP,"}/*!sc*/
+@media all and (min-width:992px){.fNGTsz{display:none;}}/*!sc*/
+data-styled.g652[id="sc-cekqrw-4"]{content:"fNGTsz,"}/*!sc*/
+.jiOCot{margin-bottom:12px;line-height:1;display:flex;align-items:center;gap:16px;flex-wrap:wrap;}/*!sc*/
+@media all and (min-width:992px){.jiOCot{margin-bottom:24px;}}/*!sc*/
+data-styled.g653[id="sc-cekqrw-5"]{content:"jiOCot,"}/*!sc*/
+.cOGtsi{display:none;}/*!sc*/
+@media all and (min-width:992px){.cOGtsi{display:block;}}/*!sc*/
+data-styled.g655[id="sc-cekqrw-7"]{content:"cOGtsi,"}/*!sc*/
+.fGcbwZ{flex-wrap:wrap;list-style-type:none;padding-left:0;color:var(--color-mediumContentGrey);}/*!sc*/
+.fGcbwZ li::before{content:'•';color:var(--color-brandBlue);display:inline-block;width:1em;}/*!sc*/
+data-styled.g658[id="sc-hdn4j9-0"]{content:"fGcbwZ,"}/*!sc*/
+.dzfvsI{width:100%;}/*!sc*/
+@media all and (min-width:992px){.dzfvsI{width:var(--w-md);}}/*!sc*/
+data-styled.g659[id="sc-hdn4j9-1"]{content:"dzfvsI,"}/*!sc*/
+.kwA-dAu{max-width:600px;margin-top:1.125em;padding:0;list-style-type:none;}/*!sc*/
+.kwA-dAu li{display:flex;align-items:flex-start;margin:0;overflow-wrap:break-word;}/*!sc*/
+.kwA-dAu li:not(:last-child){margin-bottom:12px;}/*!sc*/
+.kwA-dAu li::before{content:none;}/*!sc*/
+@media all and (min-width:576px){.kwA-dAu li{display:inline-flex;vertical-align:top;width:100%;padding-right:20px;}}/*!sc*/
+data-styled.g660[id="sc-iqfktu-0"]{content:"kwA-dAu,"}/*!sc*/
+.jFyJNT{display:flex;overflow:hidden;position:relative;}/*!sc*/
+data-styled.g661[id="sc-amlk6v-0"]{content:"jFyJNT,"}/*!sc*/
+.ia-DyQO{display:flex;flex-direction:row;overflow:auto;padding:0;margin:0;scrollbar-width:none;gap:20px;}/*!sc*/
+.ia-DyQO::-webkit-scrollbar{display:none;}/*!sc*/
+data-styled.g662[id="sc-amlk6v-1"]{content:"ia-DyQO,"}/*!sc*/
+.cTotdF{position:absolute;overflow:hidden;height:2px;transform:translateY(-100%);background:var(--color-brandBlue);transition:var(--transition);z-index:2;}/*!sc*/
+data-styled.g663[id="sc-amlk6v-2"]{content:"cTotdF,"}/*!sc*/
+.nPkRm{list-style:none;user-select:none;display:inline-block;margin:0;padding:0;}/*!sc*/
+data-styled.g664[id="sc-amlk6v-3"]{content:"nPkRm,"}/*!sc*/
+.gZeaXh{display:flex;align-items:center;width:100%;background:none;cursor:pointer;white-space:nowrap;position:relative;color:var(--color-lightContentGrey);transition:var(--transition);border-bottom:2px solid transparent;text-decoration:none;}/*!sc*/
+.gZeaXh:hover{border-bottom:2px solid var(--color-lightContentGrey);}/*!sc*/
+.gZeaXh[aria-selected='true']{color:var(--color-brandBlue);}/*!sc*/
+.gZeaXh:not([data-compact]){height:47px;padding-bottom:16px;padding-left:16px;padding-right:16px;font-size:20px;}/*!sc*/
+.gZeaXh[data-compact]{padding-bottom:8px;font-size:18px;}/*!sc*/
+data-styled.g665[id="sc-amlk6v-4"]{content:"gZeaXh,"}/*!sc*/
+@media all and (min-width:992px){.iTVZfJ{display:none;}}/*!sc*/
+data-styled.g666[id="sc-ornlq5-0"]{content:"iTVZfJ,"}/*!sc*/
+.eTdROq{display:flex;flex-direction:column;border-bottom:1px solid var(--color-calloutGrey);--details-one-closed-minus-one-open:1;}/*!sc*/
+.eTdROq[open]{--details-one-closed-minus-one-open:-1;}/*!sc*/
+.eTdROq[open] >summary{color:var(--color-brandBlue);}/*!sc*/
+.eTdROq[open] .tab-icon{background-color:var(--color-brandBlue);}/*!sc*/
+data-styled.g667[id="sc-ornlq5-1"]{content:"eTdROq,"}/*!sc*/
+.KzZwu{list-style:'';position:relative;display:flex;align-items:center;justify-content:space-between;padding-right:24px;padding-top:8px;padding-bottom:8px;}/*!sc*/
+.KzZwu::-webkit-details-marker{display:none;}/*!sc*/
+data-styled.g668[id="sc-ornlq5-2"]{content:"KzZwu,"}/*!sc*/
+.fElhUT{display:flex;flex-direction:column;gap:16px;}/*!sc*/
+@media all and (max-width:991px){.fElhUT{display:none;}}/*!sc*/
+data-styled.g669[id="sc-ornlq5-3"]{content:"fElhUT,"}/*!sc*/
+@media all and (max-width:767px){.knTGIy tbody>tr:nth-of-type(odd){background-color:var(--color-backgroundGrey);}.knTGIy tr>td{display:flex;padding:0 8px;}}/*!sc*/
+data-styled.g670[id="sc-voj2qd-0"]{content:"knTGIy,"}/*!sc*/
+.jtbPkT{display:flex;align-items:center;padding-left:12px;padding-right:12px;}/*!sc*/
+.jtbPkT .tab-label{display:flex;flex-direction:column;font-size:20px;transition:var(--transition);transition-property:color;}/*!sc*/
+.jtbPkT .tab-count{font-size:16px;}/*!sc*/
+.jtbPkT .tab-icon{display:flex;align-items:center;justify-content:center;width:40px;height:40px;background-color:var(--color-elementGrey);border-radius:50%;margin-right:16px;transition:var(--transition);transition-property:background-color;}/*!sc*/
+.jtbPkT .tab-icon[data-selected]{background-color:var(--color-brandBlue);}/*!sc*/
+data-styled.g671[id="sc-6bab5k-0"]{content:"jtbPkT,"}/*!sc*/
+.hIEcoZ{display:none;}/*!sc*/
+@media all and (min-width:768px){.hIEcoZ{display:block;}}/*!sc*/
+data-styled.g672[id="sc-4k84jg-0"]{content:"hIEcoZ,"}/*!sc*/
+</style><!-- --><script>if (typeof globalThis === 'undefined') {
+  window.globalThis = window;
+}
+
+if (typeof TextEncoderStream === 'undefined') {
+  window.TextEncoderStream = function () {
+    var encoder = new TextEncoder();
+    var controller;
+
+    this.readable = new ReadableStream({
+      start: function (ctrl) {
+        controller = ctrl;
+      },
+    });
+
+    this.writable = new WritableStream({
+      write: function (chunk) {
+        var str = typeof chunk === 'string' ? chunk : String(chunk);
+        controller.enqueue(encoder.encode(str));
+      },
+      close: function () {
+        controller.close();
+      },
+      abort: function (err) {
+        controller.error(err);
+      },
+    });
+  };
+}
+
+if (!Object.hasOwn) {
+  Object.hasOwn = function (obj, prop) {
+    return Object.prototype.hasOwnProperty.call(obj, prop);
+  };
+}
+
+if (!Object.entries) {
+  Object.entries = function (obj) {
+    var ownProps = Object.keys(obj);
+    var resArray = new Array(ownProps.length);
+
+    for (var i = 0; i < ownProps.length; i++) {
+      resArray[i] = [ownProps[i], obj[ownProps[i]]];
+    }
+
+    return resArray;
+  };
+}
+
+if (!Object.fromEntries) {
+  Object.fromEntries = function (arr) {
+    var obj = {};
+    for (var i = 0; i < arr.length; i++) {
+      obj[arr[i][0]] = arr[i][1];
+    }
+    return obj;
+  };
+}
+
+if (!String.prototype.replaceAll) {
+  String.prototype.replaceAll = function (search, replace) {
+    if (search instanceof RegExp) {
+      return this.replace(search, replace);
+    }
+    return this.split(search).join(replace);
+  };
+}
+
+if (!String.prototype.matchAll) {
+  String.prototype.matchAll = function (regexp) {
+    var str = this;
+    var matches = [];
+    var match;
+
+    while ((match = regexp.exec(str)) !== null) {
+      matches.push(match);
+    }
+
+    return matches;
+  };
+}
+
+if (!Array.prototype.flat) {
+  Array.prototype.flat = function (depthArg) {
+    var depth = typeof depthArg === 'undefined' ? 1 : depthArg;
+    var result = [];
+
+    (function flat(arr, d) {
+      for (var i = 0; i < arr.length; i++) {
+        var val = arr[i];
+        if (Array.isArray(val) && d > 0) {
+          flat(val, d - 1);
+        } else {
+          result.push(val);
+        }
+      }
+    })(this, depth);
+
+    return result;
+  };
+}
+
+if (!Array.prototype.flatMap) {
+  Array.prototype.flatMap = function (fn, thisArg) {
+    return this.map(fn, thisArg).flat();
+  };
+}
+
+if (!Array.prototype.toSorted) {
+  Array.prototype.toSorted = function (compareFn) {
+    return this.slice().sort(compareFn);
+  };
+}
+
+if (!Array.prototype.toReversed) {
+  Array.prototype.toReversed = function () {
+    return this.slice().reverse();
+  };
+}
+
+if (!Array.prototype.toSpliced) {
+  Array.prototype.toSpliced = function () {
+    var copy = this.slice();
+    copy.splice.apply(copy, arguments);
+    return copy;
+  };
+}
+
+if (!Array.prototype.at) {
+  Array.prototype.at = function (i) {
+    var j = i < 0 ? i + this.length : i;
+    return j >= 0 && j < this.length ? this[j] : undefined;
+  };
+}
+
+if (!Set.prototype.difference) {
+  Set.prototype.difference = function (other) {
+    var out = new Set(this);
+    other.forEach((v) => out.delete(v));
+    return out;
+  };
+}
+
+if (!Promise.withResolvers) {
+  Promise.withResolvers = function () {
+    let resolve;
+    let reject;
+
+    const promise = new Promise((res, rej) => {
+      resolve = res;
+      reject = rej;
+    });
+
+    return { promise, resolve, reject };
+  };
+}
+
+if (!URL.parse) {
+  URL.parse = function (url, base) {
+    try {
+      return new URL(url, base);
+    } catch {
+      return null;
+    }
+  };
+}
+</script><script>window.Idealist = {"locale":"en","initUserEnvironment":{"user":null,"clientEnvironment":null,"isomorphicEnvironment":{"isUS":true,"isEU":false}},"config":{"idealist":{"corsOrigins":"https://info.idealist.org,http://info.idealist.org,https://help.idealist.org,http://help.idealist.org,https://www.idealistvolunteering.org,http://www.idealistvolunteering.org,https://idealistgradschool.org,http://idealistgradschool.org,https://act.idealist.org,https://idealist7.staging.wpengine.com","dtOverride":null,"abExperiments":[{"id":"JOB_PASTE_PREFILL_2026_08","buckets":[{"id":"DISABLED","probability":0.95},{"id":"ENABLED","probability":0.05}]},{"id":"GROUPS_SEARCH_2026_08","buckets":[{"id":"DISABLED","probability":1},{"id":"ENABLED","probability":0}]}],"fairs":{"adsEnabled":false}},"algolia":{"mock":false,"appId":"NSV3AUESS7","analyticsApiKey":"eeced4843d91d85edfa57970161c97cc","searchApiKey":"c2730ea10ab82787f2f3cc961e8c1e06","siteIndexName":"idealist7-production","sitePublishedDescIndexName":"idealist7-production-published-desc","siteRecommendationsIndexName":"idealist7-production-recommendations","staffIndexName":"idealist7-staff-production","orgIndexName":"idealist7-org-production","compDbStaffIndexName":"idealist7-production-compdb-staff","contentIndexName":"idealist7-production-content","contentStaffIndexName":"idealist7-production-content-staff","volopsIndexName":"idealist7-production-action-opps","compdbIndexName":"idealist7-production-compdb","emailPromosStaffIndexName":"idealist7-production-email-promos-staff","ideasStaffIndexName":"idealist7-production-ideas-staff","ideasIndexName":"idealist7-production-ideas"},"google":{"recaptcha":{"siteKey":"6Le7YCUUAAAAAAoCXcB3mDzKc8O3jVmGknHGyoj1","enabled":true}},"filestack":{"apiKey":"A5mVuxqDpQuKjxrMhYr8Az"},"stripe":{"publishableKey":"pk_live_e5VVGteWAzN2ZPlB4cEWt915"},"openwebSpotId":"sp_HfwSrl8o"},"appConstants":{"appUrl":"https://www.idealist.org","devStackTrace":false,"onHydrationError":"log-error","debugXhr":false,"allowRobots":true,"filestackMockEnabled":false,"groupsEnabled":true,"storybook":false}};window.dataLayer = window.dataLayer || [];</script><script>
+var isIE11 = typeof window !== 'undefined' && !!window.MSInputMethodContext && !!document.documentMode;
+
+if (isIE11) alert("Idealist has stopped supporting Internet Explorer as of Jan 1, 2021. Please use a different browser (Chrome, Firefox, Microsoft Edge, etc.).\n\nContact us at support@idealist.org if you have any questions.");</script><script>
+(function() {
+  window._trackJs = {
+    token: "fa14a315de3b412494c88f1d3a5803a3",
+    enabled: true,
+    application: "idealist7-production",
+    version: "28a9249e33c80b8db382c7f617e574510fdaae85",
+    network: {
+      enabled: true,
+      // Stop automatically tracking 400 or greater network errors
+      error: false
+    },
+    onError: function(payload, error) {
+      if (
+        payload.environment.userAgent.indexOf('SamsungBrowser/7.2') !== -1 &&
+        error.message === 'document.getElementsByClassName.ToString is not a function'
+      ) {
+        // Ignore misbehaving browser
+        // See: https://github.com/SamsungInternet/support/issues/56#issuecomment-402423676
+        return false
+      }
+
+      if (
+        error.message === 'window.dor.by is not a function' &&
+        payload.environment.userAgent.indexOf('Android') !== -1 &&
+        payload.environment.userAgent.indexOf('Chrome/') !== -1
+      ) {
+        return false
+      }
+
+      payload.console.push({
+        severity: 'log',
+        timestamp: new Date().toISOString(),
+        message: window._trackJs.user
+      });
+
+      payload.console.push({
+        severity: 'log',
+        timestamp: new Date().toISOString(),
+        message: document.cookie
+      });
+
+      return true;
+    }
+  };
+
+  window.Idealist.beforeTrackJsErrors = []
+  window.Idealist.trackErrorBeforeTrackJs = function(event) {
+    window.Idealist.beforeTrackJsErrors.push(event.error)
+  }
+
+  window.addEventListener('error', window.Idealist.trackErrorBeforeTrackJs)
+})();
+      </script><script type="text/javascript">window.MIXPANEL_CUSTOM_LIB_URL="/m6l/lib.min.js";(function(e,a){if(!a.__SV){var b=window;try{var c,l,i,j=b.location,g=j.hash;c=function(a,b){return(l=a.match(RegExp(b+"=([^&]*)")))?l[1]:null};g&&c(g,"state")&&(i=JSON.parse(decodeURIComponent(c(g,"state"))),"mpeditor"===i.action&&(b.sessionStorage.setItem("_mpcehash",g),history.replaceState(i.desiredHash||"",e.title,j.pathname+j.search)))}catch(m){}var k,h;window.mixpanel=a;a._i=[];a.init=function(b,c,f){function e(b,a){var c=a.split(".");2==c.length&&(b=b[c[0]],a=c[1]);b[a]=function(){b.push([a].concat(Array.prototype.slice.call(arguments, 0)))}}var d=a;"undefined"!==typeof f?d=a[f]=[]:f="mixpanel";d.people=d.people||[];d.toString=function(b){var a="mixpanel";"mixpanel"!==f&&(a+="."+f);b||(a+=" (stub)");return a};d.people.toString=function(){return d.toString(1)+".people (stub)"};k="disable time_event track track_pageview track_links track_forms register register_once alias unregister identify name_tag set_config reset people.set people.set_once people.increment people.append people.union people.track_charge people.clear_charges people.delete_user".split(" "); for(h=0;h<k.length;h++)e(d,k[h]);a._i.push([b,c,f])};a.__SV=1.2;b=e.createElement("script");b.type="text/javascript";b.async=!0;b.crossorigin="anonymous";b.src="undefined"!==typeof MIXPANEL_CUSTOM_LIB_URL?MIXPANEL_CUSTOM_LIB_URL:"file:"===e.location.protocol&&"//cdn.mxpnl.com/libs/mixpanel-2-latest.min.js".match(/^\/\//)?"https://cdn.mxpnl.com/libs/mixpanel-2-latest.min.js":"//cdn.mxpnl.com/libs/mixpanel-2-latest.min.js";c=e.getElementsByTagName("script")[0];c.parentNode.insertBefore(b,c)}})(document,window.mixpanel||[]); mixpanel.init("bd316441f4a7db36004205fe4db3d15b", { debug: false, ignore_dnt: true, api_host: "/m6l", api_payload_format: "json" });</script><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TMDWTM2');</script><script>window.Idealist.setGMapsError = function(errorType) { window.Idealist.gmapsErrors = window.Idealist.gmapsErrors || []; window.Idealist.gmapsErrors.push(errorType); }
+function gm_authFailure() { window.Idealist.setGMapsError('AUTH_FAILURE'); }</script><script>(g=>{var h,a,k,p="The Google Maps JavaScript API",c="google",l="importLibrary",q="__ib__",m=document,b=window;b=b[c]||(b[c]={});var d=b.maps||(b.maps={}),r=new Set,e=new URLSearchParams,u=()=>h||(h=new Promise(async(f,n)=>{await (a=m.createElement("script"));e.set("libraries",[...r]+"");for(k in g)e.set(k.replace(/[A-Z]/g,t=>"_"+t[0].toLowerCase()),g[k]);e.set("callback",c+".maps."+q);a.src=`https://maps.${c}apis.com/maps/api/js?`+e;d[q]=f;a.onerror=()=>h=n(Error(p+" could not load."));a.nonce=(m.querySelector("script[nonce]")||{}).nonce||"";m.head.append(a)}));d[l]?console.warn(p+" only loads once. Ignoring:",g):d[l]=(f,...n)=>r.add(f)&&u().then(()=>d[l](f,...n))})({key: "AIzaSyAaja0AuO1S6nNSSWVkPfIGNCQwjhm4khs",v: "weekly"});</script></head><body><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TMDWTM2" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><div id="loadingRoute"></div><div data-qa-id="toast-list" class="sc-1wxeix-0 fvMTu"></div><div class="sc-dynjf6-0 dDkjib"><div id="layout-header" data-qa-id="page-header" class="sc-evkje2-0 fMcQZv"><div class="sc-evkje2-1 ithele"><div data-collapsible="true" class="sc-evkje2-2 cssovx"><div class="sc-evkje2-3 hLgBaT"><a data-clk="" data-trk="Idealist Logo Header" class="sc-evkje2-9 jOXYTP" title="Idealist" data-qa-id="header-logo-link" href="/en"><div class="sc-mitz6h-0 kvFAtW"><img src="/static/images/logos/logo-mark.webp" alt="Idealist logo" width="167" height="168" class="sc-mitz6h-1 jTxIDp"/><img src="/static/images/logos/logo-idealist.svg" alt="idealist" width="348" height="168" class="sc-mitz6h-2 edqGga"/></div></a></div><div data-qa-id="page-header-links" class="sc-evkje2-5 kHmrtW"><a data-variant="grey" data-clk="" data-trk="Idealist Days" data-trk-context="Header" class="sc-1bxhg2-0 hZEDqy" href="/en/days/get-involved">Get Involved</a><details class="sc-vw19sm-0 ehIgqR" data-rd="" data-rd-sngl="" data-rd-dsktp-hvr=""><summary class="sc-vw19sm-1 KgjmS"><div class="sc-1bxhg2-0 hZEDqy" data-variant="grey" data-breakpoint="mobile" data-qa-id="page-header-find-a-job-dropdown-trigger">Find a Job<!-- --> <div class="sc-31knru-0 cDLzQg"><div role="img" aria-label="chevron-down icon" style="width:9px;height:9px;--src:url(/static/images/icons/normalized/chevron-down.svg)" class="sc-250eiy-0 jdjhzk"></div></div></div><a data-variant="grey" data-breakpoint="desktop" data-clk="" data-trk="Find a Job" data-trk-context="Header" class="sc-1bxhg2-0 hZEDqy" data-qa-id="page-header-find-a-job-dropdown-trigger" href="/en/jobs">Find a Job<!-- --> <div class="sc-31knru-0 cDLzQg"><div role="img" aria-label="chevron-down icon" style="width:9px;height:9px;--src:url(/static/images/icons/normalized/chevron-down.svg)" class="sc-250eiy-0 jdjhzk"></div></div></a></summary><menu style="--dropdown-fold-menu-desk-left:-92px" class="sc-rgkq2s-0 eRVhCx"><div class="sc-rgkq2s-10 dXAXga"><div class="sc-rgkq2s-2 kIcVrH"><header class="sc-rgkq2s-3 iYBIAI">Search</header><div style="--dropdown-fold-menu-columns-count:1" class="sc-rgkq2s-5 dvoSFQ"><a data-variant="left" data-clk="" data-rd-clse-wthn="true" data-trk="Jobs" data-trk-context="Header Dropdown &gt; Find a Job" class="sc-rgkq2s-6 cHaJlj" data-qa-id="nav-job-link" href="/en/jobs"><div role="img" aria-label="briefcase icon" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/briefcase.svg)" class="sc-250eiy-0 jdjhzk"></div><span>Jobs</span></a><a data-variant="left" data-clk="" data-rd-clse-wthn="true" data-trk="Internships" data-trk-context="Header Dropdown &gt; Find a Job" class="sc-rgkq2s-6 cHaJlj" data-qa-id="nav-internship-link" href="/en/internships"><div role="img" aria-label="sign-path icon" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/sign-path.svg)" class="sc-250eiy-0 jdjhzk"></div><span>Internships</span></a><a data-variant="left" data-clk="" data-rd-clse-wthn="true" data-trk="Organizations" data-trk-context="Header Dropdown &gt; Find a Job" class="sc-rgkq2s-6 cHaJlj" data-qa-id="nav-org-link" href="/en/organizations"><div role="img" aria-label="building icon" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/building.svg)" class="sc-250eiy-0 jdjhzk"></div><span>Organizations</span></a></div></div><div class="sc-rgkq2s-2 kIcVrH"><header class="sc-rgkq2s-3 iYBIAI">Resources</header><div class="sc-rgkq2s-7 bwdkJV"><a data-variant="right" data-clk="" data-rd-clse-wthn="true" data-trk="Salary Explorer" data-trk-context="Header Dropdown &gt; Find a Job" class="sc-rgkq2s-6 cHaJlj" data-qa-id="nav-salary-explorer-link" href="/nonprofit-salary-explorer"><div class="image-holder"><img src="/static/images/illustrations/salary-illustration.svg" alt="" loading="lazy"/><img src="/static/images/illustrations/salary-illustration-hover.svg" alt="" loading="lazy"/></div><div class="sc-rgkq2s-8 eNhuXh">Nonprofit Salary Explorer</div><div class="sc-rgkq2s-9 itAXBS">Crowdsourced compensation data in the nonprofit sector. Insights for job seekers and employers.</div></a><a data-variant="right" data-clk="" data-rd-clse-wthn="true" data-trk="Career Advice" data-trk-context="Header Dropdown &gt; Find a Job" class="sc-rgkq2s-6 cHaJlj" data-qa-id="nav-career-advice-link" href="/en/careers"><div class="image-holder"><img src="/static/images/illustrations/article-illustration.svg" alt="" loading="lazy"/><img src="/static/images/illustrations/article-illustration-hover.svg" alt="" loading="lazy"/></div><div class="sc-rgkq2s-8 eNhuXh">Career Advice</div><div class="sc-rgkq2s-9 itAXBS">Informative and practical resources to help guide you throughout your social-impact career.</div></a></div></div></div><div data-clk="" data-rd-clse-wthn="true" class="sc-rgkq2s-1 iAnyHQ"></div></menu></details><details class="sc-vw19sm-0 ehIgqR" data-rd="" data-rd-sngl="" data-rd-dsktp-hvr=""><summary class="sc-vw19sm-1 KgjmS"><div class="sc-1bxhg2-0 hZEDqy" data-variant="grey" data-breakpoint="mobile" data-qa-id="page-header-volunteer-dropdown-trigger">Volunteer<!-- --> <div class="sc-31knru-0 cDLzQg"><div role="img" aria-label="chevron-down icon" style="width:9px;height:9px;--src:url(/static/images/icons/normalized/chevron-down.svg)" class="sc-250eiy-0 jdjhzk"></div></div></div><a data-variant="grey" data-breakpoint="desktop" data-clk="" data-trk="Volunteer" data-trk-context="Header" class="sc-1bxhg2-0 hZEDqy" data-qa-id="page-header-volunteer-dropdown-trigger" href="/en/volunteer">Volunteer<!-- --> <div class="sc-31knru-0 cDLzQg"><div role="img" aria-label="chevron-down icon" style="width:9px;height:9px;--src:url(/static/images/icons/normalized/chevron-down.svg)" class="sc-250eiy-0 jdjhzk"></div></div></a></summary><menu style="--dropdown-fold-menu-desk-left:-92px;--dropdown-fold-menu-item-width:260px" class="sc-rgkq2s-0 eRVhCx"><div class="sc-rgkq2s-10 dXAXga"><div class="sc-rgkq2s-2 kIcVrH"><header class="sc-rgkq2s-3 iYBIAI">Volunteer</header><div style="--dropdown-fold-menu-columns-count:1" class="sc-rgkq2s-5 dvoSFQ"><a data-variant="left" data-clk="" data-rd-clse-wthn="true" data-trk="Volunteer" data-trk-context="Header Dropdown &gt; Volunteer" class="sc-rgkq2s-6 cHaJlj" data-qa-id="nav-volop-link" href="/en/volunteer"><div role="img" aria-label="hand icon" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/hand.svg)" class="sc-250eiy-0 jdjhzk"></div><span>Find Volunteer Opportunities</span></a><a data-variant="left" data-clk="" data-rd-clse-wthn="true" data-trk="Organizations" data-trk-context="Header Dropdown &gt; Volunteer" class="sc-rgkq2s-6 cHaJlj" data-qa-id="nav-organizations-link" href="/en/organizations"><div role="img" aria-label="building icon" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/building.svg)" class="sc-250eiy-0 jdjhzk"></div><span>Search Organizations</span></a></div></div><div class="sc-rgkq2s-2 kIcVrH"><header class="sc-rgkq2s-3 iYBIAI">Resources</header><div class="sc-rgkq2s-7 bwdkJV"><a data-variant="right" data-clk="" data-rd-clse-wthn="true" data-trk="Volunteer Resources" data-trk-context="Header Dropdown &gt; Volunteer" class="sc-rgkq2s-6 cHaJlj" data-qa-id="nav-volunteer-resources-link" href="/en/volunteering-resources?pq="><div class="image-holder"><img src="/static/images/illustrations/article-illustration.svg" alt="" loading="lazy"/><img src="/static/images/illustrations/article-illustration-hover.svg" alt="" loading="lazy"/></div><div class="sc-rgkq2s-8 eNhuXh">Volunteer Resources</div><div class="sc-rgkq2s-9 itAXBS">Tips and inspiration for finding the perfect volunteer opportunities.</div></a><a data-variant="right" data-clk="" data-rd-clse-wthn="true" data-trk="Recipes For Action" data-trk-context="Header Dropdown &gt; Volunteer" class="sc-rgkq2s-6 cHaJlj" data-qa-id="nav-recipes-for-action-link" href="/en/recipes-for-action?pq="><div class="image-holder"><img src="/static/images/illustrations/star-illustration.svg" alt="" loading="lazy"/><img src="/static/images/illustrations/star-illustration-hover.svg" alt="" loading="lazy"/></div><div class="sc-rgkq2s-8 eNhuXh">Recipes for Action</div><div class="sc-rgkq2s-9 itAXBS">A collection of actionable ideas to make a positive impact in your community.</div></a></div></div></div><div data-clk="" data-rd-clse-wthn="true" class="sc-rgkq2s-1 iAnyHQ"></div></menu></details><details class="sc-vw19sm-0 ehIgqR" data-rd="" data-rd-sngl="" data-rd-dsktp-hvr=""><summary class="sc-vw19sm-1 KgjmS"><div class="sc-1bxhg2-0 hZEDqy" data-variant="grey" data-breakpoint="mobile" data-qa-id="page-header-post-on-idealist-dropdown-trigger"><span class="sc-ic8mls-1 dQXveq">Post on Idealist</span><span class="sc-ic8mls-0 bjPSgu">Post</span> <div class="sc-31knru-0 cDLzQg"><div role="img" aria-label="chevron-down icon" style="width:9px;height:9px;--src:url(/static/images/icons/normalized/chevron-down.svg)" class="sc-250eiy-0 jdjhzk"></div></div></div><a data-variant="grey" data-breakpoint="desktop" data-clk="" data-trk="Post a Listing" data-trk-context="Header" class="sc-1bxhg2-0 hZEDqy" data-qa-id="page-header-post-on-idealist-dropdown-trigger" href="/sign-up-to-post"><span class="sc-ic8mls-1 dQXveq">Post on Idealist</span><span class="sc-ic8mls-0 bjPSgu">Post</span> <div class="sc-31knru-0 cDLzQg"><div role="img" aria-label="chevron-down icon" style="width:9px;height:9px;--src:url(/static/images/icons/normalized/chevron-down.svg)" class="sc-250eiy-0 jdjhzk"></div></div></a></summary><menu style="--dropdown-fold-menu-desk-left:-92px" class="sc-rgkq2s-0 eRVhCx"><div class="sc-rgkq2s-10 dXAXga"><div class="sc-rgkq2s-2 kIcVrH"><header class="sc-rgkq2s-3 iYBIAI">Post</header><div style="--dropdown-fold-menu-columns-count:1" class="sc-rgkq2s-5 dvoSFQ"><a data-variant="left" data-clk="" data-rd-clse-wthn="true" data-trk="Post a Listing" data-trk-context="Header Dropdown &gt; Post on Idealist" class="sc-rgkq2s-6 cHaJlj" data-qa-id="nav-post-a-listing-link" href="/sign-up-to-post"><div role="img" aria-label="pin icon" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/pin.svg)" class="sc-250eiy-0 jdjhzk"></div><span>Post a Listing</span></a><a data-variant="left" data-clk="" data-rd-clse-wthn="true" data-trk="Add your Organization" data-trk-context="Header Dropdown &gt; Post on Idealist" class="sc-rgkq2s-6 cHaJlj" data-qa-id="nav-create-org-link" href="/sign-up-to-post"><div role="img" aria-label="plus icon" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/plus.svg)" class="sc-250eiy-0 jdjhzk"></div><span>Add your Organization</span></a></div></div><div class="sc-rgkq2s-2 kIcVrH"><header class="sc-rgkq2s-3 iYBIAI">Resources</header><div class="sc-rgkq2s-7 bwdkJV"><a data-variant="right" data-clk="" data-rd-clse-wthn="true" data-trk="Employer Resources" data-trk-context="Header Dropdown &gt; Post on Idealist" class="sc-rgkq2s-6 cHaJlj" data-qa-id="nav-employer-resources-link" href="/en/orgs/resources"><div class="image-holder"><img src="/static/images/illustrations/gear-illustration.svg" alt="" loading="lazy"/><img src="/static/images/illustrations/gear-illustration-hover.svg" alt="" loading="lazy"/></div><div class="sc-rgkq2s-8 eNhuXh">Employer Resources</div><div class="sc-rgkq2s-9 itAXBS">Tools and advice to help you achieve your hiring and retention goals.</div></a><a data-variant="right" data-clk="" data-rd-clse-wthn="true" data-trk="Volunteer Resources" data-trk-context="Header Dropdown &gt; Post on Idealist" class="sc-rgkq2s-6 cHaJlj" data-qa-id="nav-volunteer-engagement-resources-link" href="/en/orgs/volunteer-engagement-resources"><div class="image-holder"><img src="/static/images/illustrations/article-illustration.svg" alt="" loading="lazy"/><img src="/static/images/illustrations/article-illustration-hover.svg" alt="" loading="lazy"/></div><div class="sc-rgkq2s-8 eNhuXh">Volunteer Engagement Resources</div><div class="sc-rgkq2s-9 itAXBS">Trainings and proven practices to help you successfully recruit and engage volunteers.</div></a></div></div></div><div data-clk="" data-rd-clse-wthn="true" class="sc-rgkq2s-1 iAnyHQ"></div></menu></details><div class="sc-evkje2-6 iPgTCn"><details class="sc-vw19sm-0 ehIgqR" data-rd="" data-rd-sngl="" data-rd-dsktp-hvr=""><summary class="sc-vw19sm-1 KgjmS"><div class="sc-1bxhg2-0 hZEDqy" data-variant="grey" data-breakpoint="mobile" data-qa-id="page-header-api-and-integrations-dropdown-trigger">API &amp; Integrations <div class="sc-31knru-0 cDLzQg"><div role="img" aria-label="chevron-down icon" style="width:9px;height:9px;--src:url(/static/images/icons/normalized/chevron-down.svg)" class="sc-250eiy-0 jdjhzk"></div></div></div><a class="sc-1bxhg2-0 hZEDqy" data-variant="grey" data-breakpoint="desktop" data-clk="" data-trk="API &amp; Integrations" data-trk-context="Header" href="/volunteersolutions" data-qa-id="page-header-api-and-integrations-dropdown-trigger">API &amp; Integrations <div class="sc-31knru-0 cDLzQg"><div role="img" aria-label="chevron-down icon" style="width:9px;height:9px;--src:url(/static/images/icons/normalized/chevron-down.svg)" class="sc-250eiy-0 jdjhzk"></div></div></a></summary><menu style="--dropdown-fold-menu-desk-left:0" class="sc-rgkq2s-0 eRVhCx"><div class="sc-rgkq2s-10 dXAXga"><div class="sc-rgkq2s-2 kIcVrH"><header class="sc-rgkq2s-3 iYBIAI">Business Solutions</header><div style="--dropdown-fold-menu-columns-count:1" class="sc-rgkq2s-5 dvoSFQ"><a class="sc-rgkq2s-6 cHaJlj" data-variant="left" data-clk="" data-rd-clse-wthn="true" data-trk="API" data-trk-context="Header Dropdown &gt; API &amp; Integrations" href="/en/open-network-api" data-qa-id="nav-api-link"><div role="img" aria-label="cogs icon" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/cogs.svg)" class="sc-250eiy-0 jdjhzk"></div><span>API</span></a><a class="sc-rgkq2s-6 cHaJlj" data-variant="left" data-clk="" data-rd-clse-wthn="true" data-trk="Search Module" data-trk-context="Header Dropdown &gt; API &amp; Integrations" href="/volunteer-search-widget" data-qa-id="nav-search-module-link"><div role="img" aria-label="puzzle-piece icon" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/puzzle-piece.svg)" class="sc-250eiy-0 jdjhzk"></div><span>Search Module</span></a><a class="sc-rgkq2s-6 cHaJlj" data-variant="left" data-clk="" data-rd-clse-wthn="true" data-trk="Volunteer Engagement Pages" data-trk-context="Header Dropdown &gt; API &amp; Integrations" href="/en/volunteer-engagement-pages" data-qa-id="nav-volunteer-engagement-pages-link"><div role="img" aria-label="browser icon" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/browser.svg)" class="sc-250eiy-0 jdjhzk"></div><span>Volunteer Engagement Pages</span></a><a class="sc-rgkq2s-6 cHaJlj" data-variant="left" data-clk="" data-rd-clse-wthn="true" data-trk="Partners" data-trk-context="Header Dropdown &gt; API &amp; Integrations" href="/csr-services" data-qa-id="nav-csr-partners-link"><div role="img" aria-label="building icon" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/building.svg)" class="sc-250eiy-0 jdjhzk"></div><span>CSR Partners</span></a></div></div></div><div data-clk="" data-rd-clse-wthn="true" class="sc-rgkq2s-1 iAnyHQ"></div></menu></details></div></div></div><div class="sc-evkje2-8 jMoZhK"><div class="sc-xq2mo3-1 ejxTlB"><button class="sc-1bxhg2-0 hZEDqy" data-variant="grey" data-small-horizontal-padding-mobile="true" aria-label="Search" type="button" data-qa-id="mobile-search-magnifier"><div role="img" aria-label="search icon" style="width:24px;height:24px;--src:url(/static/images/icons/normalized/search.svg)" class="sc-250eiy-0 jdjhzk"></div></button></div><div class="sc-evkje2-11 hBMaoL"><button class="sc-evkje2-10 hoDpib" type="button" data-qa-id="login-link" data-clk="" data-trk="Log In Header" data-modal="LOGIN" data-modal-props="{&quot;redirectTo&quot;:&quot;/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami&quot;,&quot;manualLogin&quot;:true}">Log In</button><div class="sc-evkje2-12 bjyNFR"><button class="sc-evkje2-10 hoDpib" type="button" data-qa-id="signup-link" data-clk="" data-trk="Signup Header" data-modal="SIGNUP" data-modal-props="{}">Sign Up</button></div></div><div data-qa-id="hamburger-menu" class="sc-nv5txb-0 flvoLl"><details class="sc-vw19sm-0 ehIgqR" data-rd="" data-rd-sngl="" data-trk="Hamburger Menu"><summary class="sc-vw19sm-1 KgjmS"><div class="sc-1bxhg2-0 hZEDqy" data-variant="grey" data-small-horizontal-padding-mobile="true" aria-label="Menu" data-qa-id="hamburger-menu-toggle"><div role="img" aria-label="hamburger icon" style="width:24px;height:24px;--src:url(/static/images/icons/normalized/hamburger.svg)" class="sc-250eiy-0 jdjhzk"></div></div></summary><div data-qa-id="hamburger-menu-panel" class="sc-nrpevr-0 gwFATa"><header class="sc-nrpevr-1 egUdcF"><button class="sc-94nvzk-0 hcPyhb tertiary-grey medium" aria-label="Close menu" type="button" data-qa-id="hamburger-menu-close" data-clk="" data-rd-clse-wthn="true"><div class="sc-94nvzk-1 bpcHkZ"><div role="img" aria-hidden="true" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/close.svg)" class="sc-250eiy-0 jdjhzk"></div></div></button></header><div class="sc-nrpevr-2 dZiJZw"><section data-qa-id="hamburger-menu-section-explore" class="sc-nv5txb-1 eCJCsa"><h2 class="sc-nrpevr-3 fcvcvN">Explore</h2><ul class="sc-nrpevr-4 sc-nv5txb-2 kSsVFe cSxwWP"><li><a data-clk="" data-rd-clse-wthn="true" data-trk="Idealist Days" data-trk-context="Hamburger Menu" class="sc-nrpevr-5 icfzrd" data-qa-id="hamburger-menu-get-involved-link" href="/en/days/get-involved"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><div role="img" aria-label="heart icon" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/heart.svg)" class="sc-250eiy-0 jdjhzk"></div></span><span class="sc-iwcqa0-1 dGnMfQ">Get Involved</span></a></li><li><a data-clk="" data-rd-clse-wthn="true" data-trk="Find a Job" data-trk-context="Hamburger Menu" class="sc-nrpevr-5 icfzrd" data-qa-id="hamburger-menu-job-link" href="/en/jobs"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><div role="img" aria-label="briefcase icon" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/briefcase.svg)" class="sc-250eiy-0 jdjhzk"></div></span><span class="sc-iwcqa0-1 dGnMfQ">Find a Job</span></a></li><li><a data-clk="" data-rd-clse-wthn="true" data-trk="Volunteer" data-trk-context="Hamburger Menu" class="sc-nrpevr-5 icfzrd" data-qa-id="hamburger-menu-volop-link" href="/en/volunteer"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><div role="img" aria-label="hand icon" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/hand.svg)" class="sc-250eiy-0 jdjhzk"></div></span><span class="sc-iwcqa0-1 dGnMfQ">Find Volunteer Opportunities</span></a></li><li><a data-clk="" data-rd-clse-wthn="true" data-trk="Internships" data-trk-context="Hamburger Menu" class="sc-nrpevr-5 icfzrd" data-qa-id="hamburger-menu-internship-link" href="/en/internships"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><div role="img" aria-label="sign-path icon" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/sign-path.svg)" class="sc-250eiy-0 jdjhzk"></div></span><span class="sc-iwcqa0-1 dGnMfQ">Find an Internship</span></a></li><li><a data-clk="" data-rd-clse-wthn="true" data-trk="Organizations" data-trk-context="Hamburger Menu" class="sc-nrpevr-5 icfzrd" data-qa-id="hamburger-menu-org-link" href="/en/organizations"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><div role="img" aria-label="building icon" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/building.svg)" class="sc-250eiy-0 jdjhzk"></div></span><span class="sc-iwcqa0-1 dGnMfQ">Search Organizations</span></a></li><li><button type="button" aria-expanded="false" aria-controls="hamburger-menu-resources-rows" data-qa-id="hamburger-menu-resources-toggle" class="sc-nv5txb-3 oWjNE"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><div role="img" aria-label="hammer icon" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/hammer.svg)" class="sc-250eiy-0 jdjhzk"></div></span><span class="sc-iwcqa0-1 dGnMfQ">Resources</span><span aria-hidden="true" class="sc-nv5txb-4 ybiXE"><div role="img" aria-label="chevron-down icon" style="width:12px;height:12px;--src:url(/static/images/icons/normalized/chevron-down.svg)" class="sc-250eiy-0 jdjhzk"></div></span></button><ul id="hamburger-menu-resources-rows" data-nested="true" hidden="" data-qa-id="hamburger-menu-resources-rows" class="sc-nrpevr-4 sc-nv5txb-2 kSsVFe cSxwWP"><li><a data-clk="" data-rd-clse-wthn="true" data-trk="Career Advice" data-trk-context="Hamburger Menu &gt; Resources" class="sc-nrpevr-5 icfzrd" data-qa-id="hamburger-menu-career-advice-link" href="/en/careers"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><img src="/static/images/illustrations/article-illustration.svg" alt="" loading="lazy"/></span><span class="sc-iwcqa0-1 dGnMfQ">Career Advice</span></a></li><li><a data-clk="" data-rd-clse-wthn="true" data-trk="Volunteer Resources" data-trk-context="Hamburger Menu &gt; Resources" class="sc-nrpevr-5 icfzrd" data-qa-id="hamburger-menu-volunteer-resources-link" href="/en/volunteering-resources?pq="><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><img src="/static/images/illustrations/article-illustration.svg" alt="" loading="lazy"/></span><span class="sc-iwcqa0-1 dGnMfQ">Volunteer Resources</span></a></li><li><a data-clk="" data-rd-clse-wthn="true" data-trk="Salary Explorer" data-trk-context="Hamburger Menu &gt; Resources" class="sc-nrpevr-5 icfzrd" data-qa-id="hamburger-menu-salary-explorer-link" href="/nonprofit-salary-explorer"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><img src="/static/images/illustrations/salary-illustration.svg" alt="" loading="lazy"/></span><span class="sc-iwcqa0-1 dGnMfQ">Nonprofit Salary Explorer</span></a></li><li><a data-clk="" data-rd-clse-wthn="true" data-trk="Recipes For Action" data-trk-context="Hamburger Menu &gt; Resources" class="sc-nrpevr-5 icfzrd" data-qa-id="hamburger-menu-recipes-for-action-link" href="/en/recipes-for-action?pq="><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><img src="/static/images/illustrations/star-illustration.svg" alt="" loading="lazy"/></span><span class="sc-iwcqa0-1 dGnMfQ">Recipes for Action</span></a></li><li><a data-clk="" data-rd-clse-wthn="true" data-trk="Employer Resources" data-trk-context="Hamburger Menu &gt; Resources" class="sc-nrpevr-5 icfzrd" data-qa-id="hamburger-menu-employer-resources-link" href="/en/orgs/resources"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><img src="/static/images/illustrations/gear-illustration.svg" alt="" loading="lazy"/></span><span class="sc-iwcqa0-1 dGnMfQ">Employer Resources</span></a></li><li><a data-clk="" data-rd-clse-wthn="true" data-trk="Volunteer Engagement Resources" data-trk-context="Hamburger Menu &gt; Resources" class="sc-nrpevr-5 icfzrd" data-qa-id="hamburger-menu-volunteer-engagement-resources-link" href="/en/orgs/volunteer-engagement-resources"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><img src="/static/images/illustrations/gear-illustration.svg" alt="" loading="lazy"/></span><span class="sc-iwcqa0-1 dGnMfQ">Volunteer Engagement Resources</span></a></li></ul></li><li><button type="button" aria-expanded="false" aria-controls="hamburger-menu-business-solutions-rows" data-qa-id="hamburger-menu-business-solutions-toggle" class="sc-nv5txb-3 oWjNE"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><div role="img" aria-label="star-outline icon" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/star-outline.svg)" class="sc-250eiy-0 jdjhzk"></div></span><span class="sc-iwcqa0-1 dGnMfQ">Business Solutions</span><span aria-hidden="true" class="sc-nv5txb-4 ybiXE"><div role="img" aria-label="chevron-down icon" style="width:12px;height:12px;--src:url(/static/images/icons/normalized/chevron-down.svg)" class="sc-250eiy-0 jdjhzk"></div></span></button><ul id="hamburger-menu-business-solutions-rows" data-nested="true" hidden="" data-qa-id="hamburger-menu-business-solutions-rows" class="sc-nrpevr-4 sc-nv5txb-2 kSsVFe cSxwWP"><li><a class="sc-nrpevr-5 icfzrd" data-clk="" data-rd-clse-wthn="true" data-trk="API" data-trk-context="Hamburger Menu &gt; Business Solutions" href="/en/open-network-api" data-qa-id="hamburger-menu-api-link"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><div role="img" aria-label="cogs icon" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/cogs.svg)" class="sc-250eiy-0 jdjhzk"></div></span><span class="sc-iwcqa0-1 dGnMfQ">API</span></a></li><li><a class="sc-nrpevr-5 icfzrd" data-clk="" data-rd-clse-wthn="true" data-trk="Search Module" data-trk-context="Hamburger Menu &gt; Business Solutions" href="/volunteer-search-widget" data-qa-id="hamburger-menu-search-module-link"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><div role="img" aria-label="puzzle-piece icon" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/puzzle-piece.svg)" class="sc-250eiy-0 jdjhzk"></div></span><span class="sc-iwcqa0-1 dGnMfQ">Search Module</span></a></li><li><a class="sc-nrpevr-5 icfzrd" data-clk="" data-rd-clse-wthn="true" data-trk="Volunteer Engagement Pages" data-trk-context="Hamburger Menu &gt; Business Solutions" href="/en/volunteer-engagement-pages" data-qa-id="hamburger-menu-volunteer-engagement-pages-link"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><div role="img" aria-label="document icon" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/document.svg)" class="sc-250eiy-0 jdjhzk"></div></span><span class="sc-iwcqa0-1 dGnMfQ">Volunteer Engagement Pages</span></a></li><li><a class="sc-nrpevr-5 icfzrd" data-clk="" data-rd-clse-wthn="true" data-trk="Partners" data-trk-context="Hamburger Menu &gt; Business Solutions" href="/csr-services" data-qa-id="hamburger-menu-csr-partners-link"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><div role="img" aria-label="building icon" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/building.svg)" class="sc-250eiy-0 jdjhzk"></div></span><span class="sc-iwcqa0-1 dGnMfQ">CSR Partners</span></a></li></ul></li></ul></section><section data-qa-id="hamburger-menu-section-create" class="sc-nv5txb-1 eCJCsa"><h2 class="sc-nrpevr-3 fcvcvN">Create</h2><ul class="sc-nrpevr-4 sc-nv5txb-2 kSsVFe cSxwWP"><li><a data-clk="" data-rd-clse-wthn="true" data-trk="Post a Listing" data-trk-context="Hamburger Menu" class="sc-nrpevr-5 icfzrd" data-qa-id="hamburger-menu-post-a-listing-link" href="/sign-up-to-post"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><div role="img" aria-label="pin icon" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/pin.svg)" class="sc-250eiy-0 jdjhzk"></div></span><span class="sc-iwcqa0-1 dGnMfQ">Post a Listing</span></a></li><li><a data-clk="" data-rd-clse-wthn="true" data-trk="Add your Organization" data-trk-context="Hamburger Menu" class="sc-nrpevr-5 icfzrd" data-qa-id="hamburger-menu-create-org-link" href="/sign-up-to-post"><span aria-hidden="true" class="sc-iwcqa0-0 fyHnVl"><div role="img" aria-label="plus icon" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/plus.svg)" class="sc-250eiy-0 jdjhzk"></div></span><span class="sc-iwcqa0-1 dGnMfQ">Create an Organization</span></a></li></ul></section></div></div></details></div></div></div><div class="sc-vq1x5s-0 bxlbTf"><div data-qa-id="page-header-search-menu" class="sc-vq1x5s-1 gexatB"><form id="layout-desktop-search-bar" data-qa-id="search-inputs" class="sc-y0sho2-0 jXZLZr"><div class="sc-y0sho2-1 fywYWq"><div class="sc-dun379-0 ciBtWa"><div style="position:relative"><select name="listing-type" data-qa-id="listing-type-select" aria-label="Select listing type" height="48" class="sc-9qwlxd-0 jexOxn sc-lmi8sj-0 PHhZd"><option value="JOB">Jobs</option><option value="INTERNSHIP">Internships</option><option value="VOLOP">Volunteer Opportunities</option><option value="EVENT">Events</option><option value="ORG" selected="">Organizations</option></select><div style="pointer-events:none;position:absolute;top:50%;right:19px;transform:translateY(-50%)"><div role="img" aria-label="chevron-down icon" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/chevron-down.svg)" class="sc-250eiy-0 jdjhzk"></div></div></div></div><div class="sc-j7hitb-0 gvFlpF"><div class="sc-k9u70x-0 eSJPuM"><label for="search-query">Search by keyword, skill, or interest</label></div><div><div class="sc-c3wapk-1 kNEUOf"><div class="sc-xv7phh-0 ghDOTq"><input aria-expanded="false" autoComplete="off" data-qa-id="search-input" id="search-query" placeholder="Search by keyword, skill, or interest" role="combobox" class="sc-xv7phh-2 fFheCh" name="q" value=""/><label for="search-query" class="sc-xv7phh-1 gmpalb"><div style="display:inline-flex;padding-right:20px"><button class="sc-94nvzk-0 hcPyhb tertiary-grey tiny no-padding" aria-label="Clear search input" type="button" data-qa-id="search-input-clear"><div class="sc-94nvzk-1 bpcHkZ"><div role="img" aria-hidden="true" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/close.svg)" class="sc-250eiy-0 jdjhzk"></div></div></button></div></label></div></div></div></div><div style="display:contents"><div class="sc-c7ihpu-0 gteMwt"><div class="sc-c3wapk-0 kQYqCj"></div></div><div class="sc-2iwkvu-0 cYEjwH"><div class="sc-2iwkvu-2 fmvTYk"><div role="img" aria-hidden="true" style="width:24px;height:24px;--src:url(/static/images/icons/normalized/bulls-eye.svg)" class="sc-250eiy-0 jdjhzk"></div></div><select name="radius" disabled="" aria-label="Search radius" data-qa-id="page-header-desktop-location-radius" class="sc-2iwkvu-1 fMxlML"><option value="" selected="">Default Radius</option><option value="8000">5 miles</option><option value="16000">10 miles</option><option value="24000">15 miles</option><option value="40000">25 miles</option><option value="100000">60 miles</option><option value="160000">100 miles</option><option value="country">Entire Country</option></select><div class="sc-2iwkvu-3 dGTOZL"><div role="img" aria-hidden="true" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/chevron-down.svg)" class="sc-250eiy-0 jdjhzk"></div></div></div></div></div><footer class="sc-6b1ueb-0 kTFaRD"><button class="sc-94nvzk-0 hcPyhb primary medium full-width" style="height:48px" type="submit" data-qa-id="search-button"><div class="sc-94nvzk-1 bpcHkZ"><div role="img" aria-hidden="true" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/search.svg)" class="sc-250eiy-0 jdjhzk"></div></div><div style="display:inline-flex">Search</div></button></footer></form></div></div><div class="sc-evkje2-15 laAEKH"><div class="sc-vr3v3b-0 kTfoVV"></div></div></div><div data-qa-id="layout-content" class="sc-dynjf6-1 fTfgaS"><script type="application/ld+json">{"@context": "https://schema.org/", "@type": "Organization", "name": "Americans for Immigrant Justice", "url": "https://www.idealist.org/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami", "description": "<p>Americans for Immigrant Justice (AI Justice \u2013 formerly FIAC), a not-for-profit law firm founded in 1996 to protect and promote the basic human rights of immigrants, has a multicultural and a multilingual staff. AI Justice has represented clients from around the world and is recognized as a powerful advocate and national leader for immigrants' rights. AI Justice works closely with traditional civil rights organizations as well as with grassroots organizations and local, state and national government officials to effect positive change in immigration policies.</p>", "address": {"@type": "PostalAddress", "addressLocality": "Miami", "addressRegion": "FL", "addressCountry": "US", "streetAddress": "6355 NW 36 Street", "postalCode": "33166"}, "areaServed": {"@type": "Country", "name": "US"}, "logo": "https://cdn.filestackcontent.com/resize=width:1200,height:1200,fit:max/quality=value:90/UqTlo6lNTLi3daoDQBAO", "knowsAbout": ["Children & Youth", "Family", "Immigrants or Refugees", "Volunteering", "Women"], "seeks": {"@type": "Demand", "name": "Person"}}</script><script type="application/ld+json">{"@context": "http://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@id": "https://www.idealist.org/en/?type=ORG&orgType=NONPROFIT", "name": "Nonprofits"}}, {"@type": "ListItem", "position": 2, "item": {"@id": "https://www.idealist.org/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami", "name": "Americans for Immigrant Justice"}}]}</script><div class="sc-x4eeb4-0 hNnMSf"><main class="sc-zyk6zo-0 fuRhbY"><header class="sc-cekqrw-0 ejUeKV"><div style="margin-bottom:24px"><div style="display:flex;align-items:center"><div style="margin-right:8px;color:var(--color-lightContentGrey);display:inline-flex"><div role="img" aria-label="hand icon" style="width:19px;height:19px;--src:url(/static/images/icons/normalized/hand.svg)" class="sc-250eiy-0 jdjhzk"></div></div><h5 data-qa-id="listing-type" style="margin-block:0;color:var(--color-lightContentGrey)" class="sc-lz777p-0 gJWmXJ">Nonprofit</h5></div></div><h1 data-qa-id="listing-name" style="color:var(--color-mediumContentGrey);line-height:1;margin-bottom:24px" class="sc-lz777p-0 jLsZii">Americans for Immigrant Justice</h1><div class="sc-cekqrw-5 jiOCot"><div>Miami, FL</div><div> | </div><a href="http://www.aijustice.org?utm_medium=referral&amp;utm_source=idealist" rel="noopener noreferrer" target="_blank" class="sc-sy6iuz-0 kEGDxt">www.aijustice.org</a></div><div class="sc-cekqrw-4 fNGTsz"><ul data-qa-id="org-social-links-header" class="sc-4e2l3v-0 bngxjz"><li class="sc-4e2l3v-1 dHiLoJ"><a class="sc-4e2l3v-2 sc-4e2l3v-3 dbLviQ kJJnuS" title="Candid" aria-label="Candid" href="https://app.candid.org/profile/8046081?utm_medium=referral&amp;utm_source=idealist" target="_blank" rel="noopener noreferrer"><div role="img" aria-label="social/candid icon" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/social/candid.svg)" class="sc-250eiy-0 jdjhzk"></div></a></li></ul></div><div class="sc-cekqrw-7 cOGtsi"><div><div style="display:flex;gap:8px;align-items:center"><a class="sc-94nvzk-0 hcPyhb primary medium" href="#opportunities"><div style="display:inline-flex">See opportunities</div></a><div class="sc-l0ol7f-0 heVop"><div aria-label="More info" aria-describedby="_R_3pcmn55_" tabindex="0"><div><button class="sc-94nvzk-0 hcPyhb secondary medium" title="Save" aria-label="Save" type="button" data-qa-id="save-listing"><div class="sc-94nvzk-1 bpcHkZ"><div role="img" aria-hidden="true" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/bookmark.svg)" class="sc-250eiy-0 jdjhzk"></div></div><div style="display:inline-flex">Save</div></button></div></div></div><button class="sc-94nvzk-0 hcPyhb secondary medium" aria-label="Share" type="button" data-qa-id="share-button"><div class="sc-94nvzk-1 bpcHkZ"><div role="img" aria-hidden="true" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/share.svg)" class="sc-250eiy-0 jdjhzk"></div></div><div style="display:inline-flex">Share</div></button><details class="sc-vw19sm-0 ehIgqR" data-rd="" data-rd-sngl="" data-qa-id="listings-more-actions"><summary class="sc-vw19sm-1 KgjmS"><div class="sc-94nvzk-0 hcPyhb secondary medium" data-qa-id="listings-more-actions-toggle"><div class="sc-94nvzk-1 bpcHkZ"><div role="img" aria-label="3-dots icon" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/3-dots.svg)" class="sc-250eiy-0 jdjhzk"></div></div></div></summary><menu style="--dropdown-menu-width:180px" class="sc-5x1fcv-0 gOKWBS placement-bottom-left mobile-placement-top-left"><div class="sc-9zflhk-0 dBaBDr"><li data-clk="" data-rd-clse-wthn="true" class="sc-5cnog2-0 Zmhqc"><button class="sc-94nvzk-0 hcPyhb tertiary-grey small" type="button" data-qa-id="share-button"><div class="sc-94nvzk-1 bpcHkZ"><div role="img" aria-hidden="true" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/share.svg)" class="sc-250eiy-0 jdjhzk"></div></div><div style="display:inline-flex">Share</div></button></li><hr style="margin-top:0;margin-bottom:0" class="sc-p125hp-0 XDdns"/><li data-clk="" data-rd-clse-wthn="true" class="sc-5cnog2-0 gSHfKJ"><button class="sc-94nvzk-0 hcPyhb tertiary-grey small" type="button" data-qa-id="flag-content"><div class="sc-94nvzk-1 bpcHkZ"><div role="img" aria-hidden="true" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/flag.svg)" class="sc-250eiy-0 jdjhzk"></div></div><div style="display:inline-flex">Report This Listing</div></button></li></div></menu></details></div></div></div></header><div style="padding-inline:0;margin-bottom:8px"><div id="about" class="sc-99uqi7-0 kBmDUb"><h2 class="sc-99uqi7-1 iPrrZg">About Us</h2><div><div style="--local-rich-text-height:nullpx" class="sc-l6rfb2-0 cCfvFH"><div class="sc-w889qy-0 hRpWlt"><p>Americans for Immigrant Justice (AI Justice – formerly FIAC), a not-for-profit law firm founded in 1996 to protect and promote the basic human rights of immigrants, has a multicultural and a multilingual staff. AI Justice has represented clients from around the world and is recognized as a powerful advocate and national leader for immigrants' rights. AI Justice works closely with traditional civil rights organizations as well as with grassroots organizations and local, state and national government officials to effect positive change in immigration policies.</p></div></div></div></div><div class="sc-99uqi7-0 kBmDUb"><h2 class="sc-99uqi7-1 iPrrZg">Cause Areas Include</h2><ul style="display:flex;margin-bottom:-32px" class="sc-hdn4j9-0 fGcbwZ"><li style="margin-bottom:32px;--w-md:50.00%" class="sc-hdn4j9-1 dzfvsI">Children &amp; Youth</li><li style="margin-bottom:32px;--w-md:50.00%" class="sc-hdn4j9-1 dzfvsI">Family</li><li style="margin-bottom:32px;--w-md:50.00%" class="sc-hdn4j9-1 dzfvsI">Immigrants or Refugees</li><li style="margin-bottom:32px;--w-md:50.00%" class="sc-hdn4j9-1 dzfvsI">Volunteering</li><li style="margin-bottom:32px;--w-md:50.00%" class="sc-hdn4j9-1 dzfvsI">Women</li></ul></div><div class="sc-99uqi7-0 kBmDUb"><h2 class="sc-99uqi7-1 iPrrZg">Location</h2><ul class="sc-iqfktu-0 kwA-dAu"><li><div style="display:inline-flex;margin-right:6px"><div role="img" aria-label="location icon" style="width:24px;height:24px;--src:url(/static/images/icons/normalized/location.svg)" class="sc-250eiy-0 jdjhzk"></div></div><div>6355 NW 36 Street, Miami, FL 33166, United States<br/>Suite 2201</div></li></ul></div><div id="opportunities" data-qa-id="opportunities"><div class="sc-99uqi7-0 kBmDUb"><h2 class="sc-99uqi7-1 iPrrZg">Current listings</h2><div class="sc-ornlq5-3 fElhUT"><div data-qa-id="tabs" class="sc-amlk6v-0 jFyJNT"><ul data-compact="true" class="sc-amlk6v-1 ia-DyQO"><li data-qa-id="tabs-item" class="sc-amlk6v-3 nPkRm"><a aria-selected="true" data-compact="true" id="org-listings-JOB-tab-button" class="sc-amlk6v-4 gZeaXh" href="/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami?tab=JOB"><div class="sc-6bab5k-0 jtbPkT"><div class="tab-icon" data-selected="true"><div role="img" aria-label="briefcase icon" style="width:24px;height:24px;color:var(--color-white);--src:url(/static/images/icons/normalized/briefcase.svg)" class="sc-250eiy-0 jdjhzk"></div></div><div class="tab-label">Jobs<div class="tab-count">5 listings</div></div></div></a></li></ul><div class="sc-amlk6v-2 cTotdF"></div></div><div data-qa-id="view-org-page-listings"><table class="sc-jq24xr-0 jRYIPE sc-voj2qd-0 knTGIy"><thead><tr></tr></thead><tbody><tr data-row-index="0"><td><a class="sc-m6gz00-0 ncIVN" href="/en/nonprofit-job/f748985bc35848f784869ae60d885344-development-associate-americans-for-immigrant-justice-miami">Development Associate</a></td><td>Miami, FL</td><td>Posted 8 days ago</td></tr><tr data-row-index="1"><td><a class="sc-m6gz00-0 ncIVN" href="/en/nonprofit-job/2ae47c725ce7434399d8b72981f00d4c-litigation-attorney-or-senior-litigation-attorney-americans-for-immigrant-justice-miami">Litigation Attorney or Senior Litigation Attorney </a></td><td>Florida, US</td><td>Posted 11 days ago</td></tr><tr data-row-index="2"><td><a class="sc-m6gz00-0 ncIVN" href="/en/nonprofit-job/e2860ee7fc1848daa985188046106c48-supervising-attorney-americans-for-immigrant-justice-miami">Supervising Attorney</a></td><td>Florida, US</td><td>Posted 29 days ago</td></tr><tr data-row-index="3"><td><a class="sc-m6gz00-0 ncIVN" href="/en/nonprofit-job/9f38ed261d1f440e974406ea7ae8c042-staff-attorney-americans-for-immigrant-justice-miami">Staff Attorney</a></td><td>Florida, US</td><td>Posted 29 days ago</td></tr><tr data-row-index="4"><td><a class="sc-m6gz00-0 ncIVN" href="/en/nonprofit-job/496db908bff248dda69707d60035bb3a-paralegal-americans-for-immigrant-justice-miami">Paralegal</a></td><td>Florida, US</td><td>Posted 29 days ago</td></tr></tbody></table></div></div><div class="sc-ornlq5-0 iTVZfJ"><details class="sc-ornlq5-1 eTdROq" data-rd="" data-trk="Listing Type Tab on Org Page" data-trk-listing_type="JOB" open=""><summary class="sc-ornlq5-2 KzZwu"><div class="sc-6bab5k-0 jtbPkT"><div class="tab-icon"><div role="img" aria-label="briefcase icon" style="width:24px;height:24px;color:var(--color-white);--src:url(/static/images/icons/normalized/briefcase.svg)" class="sc-250eiy-0 jdjhzk"></div></div><div class="tab-label">Jobs<div class="tab-count">5 listings</div></div></div><div class="sc-31knru-0 cDLzQg"><div role="img" aria-label="chevron-down icon" style="width:24px;height:24px;--src:url(/static/images/icons/normalized/chevron-down.svg)" class="sc-250eiy-0 jdjhzk"></div></div></summary><div data-qa-id="view-org-page-listings"><table class="sc-jq24xr-0 jRYIPE sc-voj2qd-0 knTGIy"><thead><tr></tr></thead><tbody><tr data-row-index="0"><td><a class="sc-m6gz00-0 ncIVN" href="/en/nonprofit-job/f748985bc35848f784869ae60d885344-development-associate-americans-for-immigrant-justice-miami">Development Associate</a></td><td>Miami, FL</td><td>Posted 8 days ago</td></tr><tr data-row-index="1"><td><a class="sc-m6gz00-0 ncIVN" href="/en/nonprofit-job/2ae47c725ce7434399d8b72981f00d4c-litigation-attorney-or-senior-litigation-attorney-americans-for-immigrant-justice-miami">Litigation Attorney or Senior Litigation Attorney </a></td><td>Florida, US</td><td>Posted 11 days ago</td></tr><tr data-row-index="2"><td><a class="sc-m6gz00-0 ncIVN" href="/en/nonprofit-job/e2860ee7fc1848daa985188046106c48-supervising-attorney-americans-for-immigrant-justice-miami">Supervising Attorney</a></td><td>Florida, US</td><td>Posted 29 days ago</td></tr><tr data-row-index="3"><td><a class="sc-m6gz00-0 ncIVN" href="/en/nonprofit-job/9f38ed261d1f440e974406ea7ae8c042-staff-attorney-americans-for-immigrant-justice-miami">Staff Attorney</a></td><td>Florida, US</td><td>Posted 29 days ago</td></tr><tr data-row-index="4"><td><a class="sc-m6gz00-0 ncIVN" href="/en/nonprofit-job/496db908bff248dda69707d60035bb3a-paralegal-americans-for-immigrant-justice-miami">Paralegal</a></td><td>Florida, US</td><td>Posted 29 days ago</td></tr></tbody></table></div></details></div></div></div></div></main><aside data-qa-id="org-page-sidebar" style="max-width:288px" class="sc-0unx6n-0 dhbrVa"><div style="line-height:normal" class="sc-lz777p-0 ikwXjT"><div class="sc-cekqrw-7 cOGtsi"><div style="margin-bottom:16px"><img src="/images/no_metadata/output=format:webp/resize=w:180,h:128,fit:max/quality=value:70/compress/cache=expiry:max/UqTlo6lNTLi3daoDQBAO" srcSet="/images/no_metadata/output=format:webp/resize=w:180,h:128,fit:max/quality=value:70/compress/cache=expiry:max/UqTlo6lNTLi3daoDQBAO 1x, /images/no_metadata/output=format:webp/resize=w:360,h:256,fit:max/quality=value:70/compress/cache=expiry:max/UqTlo6lNTLi3daoDQBAO 2x" alt="Logo of Americans for Immigrant Justice" width="180" height="128" data-qa-id="org-logo" style="max-width:100%;max-height:100%;object-fit:contain;aspect-ratio:282 / 246;height:auto" loading="lazy" class="sc-egxgr2-0 jtxRmG"/></div></div><div style="margin-bottom:24px"><div class="sc-ngkmlw-0 hbdnyI"><div style="display:flex"><div style="padding-right:6px;display:inline"><div role="img" aria-label="star-check icon" style="width:12px;height:12px;color:var(--color-mediumContentGrey);--src:url(/static/images/icons/normalized/star-check.svg)" class="sc-250eiy-0 jdjhzk"></div></div><span>Actively Hiring</span></div></div></div><div aria-hidden="true" class="sc-cekqrw-3"><div class="sc-cekqrw-7 cOGtsi"><div style="display:flex;flex-direction:column"><h2 style="margin:0" class="sc-lz777p-0 cXdNcy">Americans for Immigrant Justice</h2><div style="margin-block:4px">Miami, FL</div><div style="color:var(--color-lightContentGrey)" class="sc-lz777p-0 fppNYm">Joined in October 2004</div></div></div></div><ul data-qa-id="org-social-links-sidebar" class="sc-4e2l3v-0 bngxjz"><li class="sc-4e2l3v-1 dHiLoJ"><a class="sc-4e2l3v-2 sc-4e2l3v-3 dbLviQ kJJnuS" title="Candid" aria-label="Candid" href="https://app.candid.org/profile/8046081?utm_medium=referral&amp;utm_source=idealist" target="_blank" rel="noopener noreferrer"><div role="img" aria-label="social/candid icon" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/social/candid.svg)" class="sc-250eiy-0 jdjhzk"></div></a></li></ul><hr style="margin-top:24px;margin-bottom:24px" class="sc-p125hp-0 XDdns"/><a class="sc-94nvzk-0 hcPyhb tertiary medium" href="/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami?tab=JOB#opportunities"><div style="display:inline-flex">5 current jobs</div></a><div class="sc-4k84jg-0 hIEcoZ"><div style="margin-top:16px"><a class="sc-94nvzk-0 hcPyhb primary medium" href="#opportunities"><div style="display:inline-flex">See opportunities</div></a></div></div><hr style="margin-top:24px;margin-bottom:24px" class="sc-p125hp-0 XDdns"/></div></aside></div><div class="sc-vr427o-0 bjQvIE"><div class="sc-cekqrw-1 sftRZ"><div class="sc-cekqrw-2 cjhUuP"><div data-qa-id="job-listing-signup-promo"><div class="sc-s9wedf-0 fdRhHh"><div class="sc-v4k0ly-1 CkbMi"><div class="sc-v4k0ly-2 fjNndV"><img src="/static/images/planning.svg" alt="Illustration" width="100%" height="auto" style="max-width:100%;max-height:100%;object-fit:contain;height:auto" loading="lazy" class="sc-egxgr2-0 jtxRmG"/></div></div><div class="sc-v4k0ly-0 iwMyPk"><h2 style="margin-bottom:3px" class="sc-lz777p-0 jLsZii">Discover Your Calling</h2><div style="margin-bottom:3px" class="sc-lz777p-0 jeEuRO">Find opportunities to change the world with the latest social-impact job, internship, and volunteer listings. Plus, explore resources for taking action in your community.</div><div style="margin-bottom:16px"><button class="sc-94nvzk-0 hcPyhb primary medium" type="button" data-qa-id="listing-promo-signup-link" data-clk="" data-trk="Organization Listing CTA: Sign Up" data-modal="SIGNUP" data-modal-props="{&quot;redirectTo&quot;:&quot;/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami&quot;}"><div style="display:inline-flex">Sign Up Now</div></button></div><button class="sc-94nvzk-0 hcPyhb link small no-padding" type="button" data-qa-id="listing-promo-login-link" data-clk="" data-trk="Organization Listing CTA: Log In" data-modal="LOGIN" data-modal-props="{&quot;redirectTo&quot;:&quot;/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami&quot;}"><div style="display:inline-flex">Already a user? Log in</div></button></div></div></div></div></div></div><div id="button-bar-container" class="sc-w13z7r-0 kSXWLc"><div class="sc-w13z7r-1 ytvaX"><div style="display:flex;gap:8px;align-items:center"><a class="sc-94nvzk-0 hcPyhb primary medium" href="#opportunities"><div style="display:inline-flex">See opportunities</div></a><div class="sc-l0ol7f-0 heVop"><div aria-label="More info" aria-describedby="_R_umn55_" tabindex="0"><div><button class="sc-94nvzk-0 hcPyhb secondary medium" title="Save" aria-label="Save" type="button" data-qa-id="save-listing"><div class="sc-94nvzk-1 bpcHkZ"><div role="img" aria-hidden="true" style="width:16px;height:16px;--src:url(/static/images/icons/normalized/bookmark.svg)" class="sc-250eiy-0 jdjhzk"></div></div><div style="display:inline-flex">Save</div></button></div></div></div><details class="sc-vw19sm-0 ehIgqR" data-rd="" data-rd-sngl="" data-qa-id="listings-more-actions"><summary class="sc-vw19sm-1 KgjmS"><div class="sc-94nvzk-0 hcPyhb secondary medium" data-qa-id="listings-more-actions-toggle"><div class="sc-94nvzk-1 bpcHkZ"><div role="img" aria-label="3-dots icon" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/3-dots.svg)" class="sc-250eiy-0 jdjhzk"></div></div></div></summary><menu style="--dropdown-menu-width:180px" class="sc-5x1fcv-0 gOKWBS placement-bottom-left mobile-placement-top-left"><div class="sc-9zflhk-0 dBaBDr"><li data-clk="" data-rd-clse-wthn="true" class="sc-5cnog2-0 Zmhqc"><button class="sc-94nvzk-0 hcPyhb tertiary-grey small" type="button" data-qa-id="share-button"><div class="sc-94nvzk-1 bpcHkZ"><div role="img" aria-hidden="true" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/share.svg)" class="sc-250eiy-0 jdjhzk"></div></div><div style="display:inline-flex">Share</div></button></li><hr style="margin-top:0;margin-bottom:0" class="sc-p125hp-0 XDdns"/><li data-clk="" data-rd-clse-wthn="true" class="sc-5cnog2-0 gSHfKJ"><button class="sc-94nvzk-0 hcPyhb tertiary-grey small" type="button" data-qa-id="flag-content"><div class="sc-94nvzk-1 bpcHkZ"><div role="img" aria-hidden="true" style="width:20px;height:20px;--src:url(/static/images/icons/normalized/flag.svg)" class="sc-250eiy-0 jdjhzk"></div></div><div style="display:inline-flex">Report This Listing</div></button></li></div></menu></details></div></div></div></div><footer data-qa-id="footer" class="sc-my6vxl-0 fCaxFy"><div class="sc-my6vxl-2 hRiUNS"><div class="sc-my6vxl-3 iTchcz"><div class="sc-my6vxl-4 fVMEYn"><div class="sc-my6vxl-5 knxpig">Volunteer</div><div class="sc-my6vxl-6 hbhLlF"><a data-clk="" data-trk="Volunteer" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/en/volunteer">Volunteer Opportunities</a><a data-clk="" data-trk="Done in a Day Opportunities" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/en/volunteer?canBeDoneInADay=true">Done in a Day Opportunities</a><a data-clk="" data-trk="Organizations" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/en/organizations">Organizations</a><a data-clk="" data-trk="Volunteer Resources" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/en/volunteering-resources?pq=">Volunteer Resources</a><a data-clk="" data-trk="Idealist Days" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/en/days/get-involved">Idealist Days</a></div></div><div class="sc-my6vxl-4 fVMEYn"><div class="sc-my6vxl-5 knxpig">Find a Job</div><div class="sc-my6vxl-6 hbhLlF"><a data-clk="" data-trk="Jobs" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/en/jobs">Jobs</a><a data-clk="" data-trk="Internships" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/en/internships">Internships</a><a data-clk="" data-trk="Organizations" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/en/organizations">Organizations</a><a data-clk="" data-trk="Salary Explorer" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/nonprofit-salary-explorer">Salary Explorer</a><a data-clk="" data-trk="Career Advice" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/en/careers">Career Advice</a></div></div><div class="sc-my6vxl-4 fVMEYn"><div class="sc-my6vxl-5 knxpig">Post on Idealist</div><div class="sc-my6vxl-6 hbhLlF"><a data-clk="" data-trk="Post a Job Listing" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/organization">Post a Job Listing</a><a data-clk="" data-trk="Post a Volunteer Listing" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/en/orgs/post-free-volunteer-listings">Post a Volunteer Opportunity</a><a data-clk="" data-trk="Create Org" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/sign-up-to-post">Add your Organization</a><a data-clk="" data-trk="Volunteer Engagement Resources" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/en/orgs/volunteer-engagement-resources">Volunteer Engagement Resources</a><a data-clk="" data-trk="Recruit Graduate Students" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/grad-schools/exhibit">Recruit Graduate Students</a></div></div><div class="sc-my6vxl-4 fVMEYn"><div class="sc-my6vxl-5 knxpig">About Us</div><div class="sc-my6vxl-6 hbhLlF"><a data-clk="" data-trk="Our Story" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/en/about">Our Story</a><a data-clk="" data-trk="Our Team" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/en/about/our-team">Our Team</a><a data-clk="" data-trk="Contact Us" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/en/about/contact">Contact Us</a><a data-clk="" data-trk="Help Center" data-trk-context="Footer" class="sc-my6vxl-7 igaMIY" href="/en/help">Help Desk</a><a class="sc-my6vxl-7 igaMIY" data-clk="" data-trk="Donate to Idealist" data-trk-context="Footer" href="https://giving.classy.org/campaign/673245/donate?utm_medium=referral&amp;utm_source=idealist" target="_blank" rel="noopener noreferrer">Donate to Idealist</a></div></div></div><div class="sc-my6vxl-8 hhnVQX"><a data-clk="" data-trk="Footer Logo" class="sc-my6vxl-9 hgwmFl" href="/en"><div class="sc-mitz6h-0 kDlDMB"><img src="/static/images/logos/logo-mark.webp" alt="Idealist logo" width="167" height="168" class="sc-mitz6h-1 jTxIDp"/><img src="/static/images/logos/logo-idealist.svg" alt="idealist" width="348" height="168" class="sc-mitz6h-2 edqGga"/></div></a><p class="sc-my6vxl-10 glFTzD">Connecting more than 200,000 organizations with millions of people looking for social-impact jobs and volunteer opportunities.</p><div class="sc-my6vxl-11 jorjcn"><a class="sc-my6vxl-1 lhvvHv" aria-label="Follow Idealist" data-clk="" data-trk="Follow Idealist" href="https://www.tiktok.com/@joinidealist?utm_medium=referral&amp;utm_source=idealist" target="_blank" rel="noopener noreferrer"><div role="img" aria-label="social/tiktok icon" style="width:20px;height:20px;color:var(--color-white);--src:url(/static/images/icons/normalized/social/tiktok.svg)" class="sc-250eiy-0 jdjhzk"></div></a><a class="sc-my6vxl-1 lhvvHv" aria-label="Follow Idealist" data-clk="" data-trk="Follow Idealist" href="https://www.linkedin.com/company/idealist.org?utm_medium=referral&amp;utm_source=idealist" target="_blank" rel="noopener noreferrer"><div role="img" aria-label="social/linkedin icon" style="width:20px;height:20px;color:var(--color-white);--src:url(/static/images/icons/normalized/social/linkedin.svg)" class="sc-250eiy-0 jdjhzk"></div></a><a class="sc-my6vxl-1 lhvvHv" aria-label="Follow Idealist" data-clk="" data-trk="Follow Idealist" href="https://instagram.com/joinidealist?utm_medium=referral&amp;utm_source=idealist" target="_blank" rel="noopener noreferrer"><div role="img" aria-label="social/instagram icon" style="width:20px;height:20px;color:var(--color-white);--src:url(/static/images/icons/normalized/social/instagram.svg)" class="sc-250eiy-0 jdjhzk"></div></a><a class="sc-my6vxl-1 lhvvHv" aria-label="Follow Idealist" data-clk="" data-trk="Follow Idealist" href="https://www.facebook.com/Idealist?utm_medium=referral&amp;utm_source=idealist" target="_blank" rel="noopener noreferrer"><div role="img" aria-label="social/facebook icon" style="width:20px;height:20px;color:var(--color-white);--src:url(/static/images/icons/normalized/social/facebook.svg)" class="sc-250eiy-0 jdjhzk"></div></a></div></div></div><div class="sc-my6vxl-12 cUEJyP"><div class="sc-my6vxl-13 bHuCIM"><div class="sc-my6vxl-14 egsNcd" data-qa-id="disabled-locale-link-en">English</div><a class="sc-my6vxl-14 egsNcd" data-locale-link="es" href="/es/ong/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami" data-qa-id="locale-link-es">Español</a></div><div class="sc-a99kh5-0 jMEfXh"><a data-clk="" data-trk="Terms Of Service" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-a99kh5-1 hfZURe" href="/en/terms-of-service">Terms</a><a data-clk="" data-trk="Privacy Policy" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-a99kh5-1 hfZURe" href="/en/privacy-policy">Privacy Policy</a><a data-clk="" data-trk="Site Map" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-a99kh5-1 hfZURe" href="/en/sitemap">Site Map</a></div><div class="sc-my6vxl-15 kUGtma">Copyright © 2026 idealist.org</div></div><div class="sc-9ym3kk-0 jGtRzb"><div class="sc-9ym3kk-1 iPMuLo">Local Volunteer Opportunities</div><div class="sc-9ym3kk-2 ePZlB"><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-seattle-wa">Volunteer in Seattle</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-san-jose">Volunteer in San Jose</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-boston">Volunteer in Boston</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-san-francisco">Volunteer in San Francisco</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-denver-co">Volunteer in Denver</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-austin-tx">Volunteer in Austin</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-virginia-beach-virginia">Volunteer in Virginia Beach</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-chicago">Volunteer in Chicago</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-madison-wisconsin">Volunteer in Madison</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-miami">Volunteer in Miami</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-nashville-tn">Volunteer in Nashville</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-long-beach-ca">Volunteer in Long Beach</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-minneapolis-mn">Volunteer in Minneapolis</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-new-orleans-la">Volunteer in New Orleans</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-new-york-city">Volunteer in New York City</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-phoenix-az">Volunteer in Phoenix</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-washington-dc">Volunteer in Washington DC</a><a data-clk="" data-trk="Local Volunteer Opp" data-trk-context="Footer" class="sc-m6gz00-0 ncIVN sc-9ym3kk-3 jbWTFi" href="/en/volunteer-in-san-diego-ca">Volunteer in San Diego</a></div></div></footer></div><script>((storageKey, restoreKey) => {
+		if (!window.history.state || !window.history.state.key) {
+			let key = Math.random().toString(32).slice(2);
+			window.history.replaceState({ key }, "");
+		}
+		try {
+			let storedY = JSON.parse(sessionStorage.getItem(storageKey) || "{}")[restoreKey || window.history.state.key];
+			if (typeof storedY === "number") window.scrollTo(0, storedY);
+		} catch (error) {
+			console.error(error);
+			try {
+				sessionStorage.removeItem(storageKey);
+			} catch {}
+		}
+	})("react-router-scroll-positions", null)</script><script>window.__reactRouterContext = {"basename":"/","future":{"unstable_customRouteDiscovery":false,"unstable_enableNodeReadableStream":false,"unstable_optimizeDeps":true},"routeDiscovery":{"mode":"lazy","manifestPath":"/__manifest"},"ssr":true,"isSpaMode":false,"unstable_apiOnly":false};window.__reactRouterContext.stream = new ReadableStream({start(controller){window.__reactRouterContext.streamController = controller;}}).pipeThrough(new TextEncoderStream());</script><script type="module" async="">;
+import * as route0 from "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/root-wPtGvcGf.js";
+import * as route1 from "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/Layout-CkeUeSZV.js";
+import * as route2 from "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/ViewOrg.route-BSOfJW3W.js";
+  window.__reactRouterManifest = {
+  "entry": {
+    "module": "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/entry.client-DBThRxzy.js",
+    "imports": [
+      "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/rolldown-runtime-BWaJ3C7D.js",
+      "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/app-B7QNJ6ds.js",
+      "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/layout-It_hO31l.js",
+      "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/algolia-BKNDh6QX.js",
+      "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/cms-CpKo1F4m.js"
+    ],
+    "css": []
+  },
+  "routes": {
+    "root": {
+      "id": "root",
+      "path": "",
+      "hasAction": false,
+      "hasLoader": true,
+      "hasClientAction": false,
+      "hasClientLoader": false,
+      "hasClientMiddleware": false,
+      "hasDefaultExport": true,
+      "hasErrorBoundary": true,
+      "module": "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/root-wPtGvcGf.js",
+      "imports": [
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/rolldown-runtime-BWaJ3C7D.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/app-B7QNJ6ds.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/layout-It_hO31l.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/algolia-BKNDh6QX.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/cms-CpKo1F4m.js"
+      ],
+      "css": []
+    },
+    "layouts/Layout/Layout": {
+      "id": "layouts/Layout/Layout",
+      "parentId": "root",
+      "hasAction": false,
+      "hasLoader": true,
+      "hasClientAction": false,
+      "hasClientLoader": false,
+      "hasClientMiddleware": false,
+      "hasDefaultExport": true,
+      "hasErrorBoundary": false,
+      "module": "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/Layout-CkeUeSZV.js",
+      "imports": [
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/layout-It_hO31l.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/rolldown-runtime-BWaJ3C7D.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/app-B7QNJ6ds.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/algolia-BKNDh6QX.js"
+      ],
+      "css": []
+    },
+    "view-org-/en/nonprofit": {
+      "id": "view-org-/en/nonprofit",
+      "parentId": "layouts/Layout/Layout",
+      "path": "/en/nonprofit/:orgIdDashSlug",
+      "hasAction": false,
+      "hasLoader": true,
+      "hasClientAction": false,
+      "hasClientLoader": false,
+      "hasClientMiddleware": false,
+      "hasDefaultExport": true,
+      "hasErrorBoundary": false,
+      "module": "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/ViewOrg.route-BSOfJW3W.js",
+      "imports": [
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/app-B7QNJ6ds.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/cms-CpKo1F4m.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/layout-It_hO31l.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/ViewOrg.page-f_ZQgpKZ.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/rolldown-runtime-BWaJ3C7D.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/algolia-BKNDh6QX.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/ImagePickerField-Q0rEU1tf.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/search-hit--6lEHw0j.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/listing-view-DNyYfKZi.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/OrgListingsTabs-BjrndbeN.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/orgDashboardApiOrg-BD2ltH4P.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/useRouteSearchParams-Bo8S6ey8.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/formatToHumanReadableUrl-BtDJVJeK.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/BulletList-CqQSK8sC.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/InfoList-daXEIsZ1.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/LogoPickerField-C1DD117-.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/ImagePicker-ClG9XfQ-.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/Table-2MA_hd2d.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/useTabsController-CqI7CFg0.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/TabsHorizontal-ncYarB_I.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/ExpandButton-DtTJxjqK.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/Table.styled-B1RR1x_n.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/patchJson-CXCDX4m_.js"
+      ],
+      "css": []
+    },
+    "modules/cms/documents/root/CmsRoot.route": {
+      "id": "modules/cms/documents/root/CmsRoot.route",
+      "parentId": "layouts/Layout/Layout",
+      "index": true,
+      "hasAction": false,
+      "hasLoader": true,
+      "hasClientAction": false,
+      "hasClientLoader": false,
+      "hasClientMiddleware": false,
+      "hasDefaultExport": false,
+      "hasErrorBoundary": false,
+      "module": "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/CmsRoot.route-BvRk9kiK.js",
+      "imports": [],
+      "css": []
+    },
+    "cms-route": {
+      "id": "cms-route",
+      "parentId": "layouts/Layout/Layout",
+      "path": "/*",
+      "hasAction": false,
+      "hasLoader": true,
+      "hasClientAction": false,
+      "hasClientLoader": false,
+      "hasClientMiddleware": false,
+      "hasDefaultExport": true,
+      "hasErrorBoundary": false,
+      "module": "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/CmsSplat.route-Dkg_12YB.js",
+      "imports": [
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/app-B7QNJ6ds.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/cms-CpKo1F4m.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/layout-It_hO31l.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/rolldown-runtime-BWaJ3C7D.js",
+        "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/algolia-BKNDh6QX.js"
+      ],
+      "css": []
+    }
+  },
+  "url": "/assets/28a9249e33c80b8db382c7f617e574510fdaae85/manifest-81a79ac9.js",
+  "version": "81a79ac9"
+};
+  window.__reactRouterRouteModules = {"root":route0,"layouts/Layout/Layout":route1,"view-org-/en/nonprofit":route2};
+
+import("/assets/28a9249e33c80b8db382c7f617e574510fdaae85/entry.client-DBThRxzy.js");</script><!--$?--><template id="B:0"></template><!--/$--><script id="_R_">requestAnimationFrame(function(){$RT=performance.now()});</script><div hidden id="S:0"><script>window.__reactRouterContext.streamController.enqueue("[{\"_1\":2,\"_3\":-5,\"_4\":-5},\"loaderData\",{\"_5\":6,\"_7\":8,\"_9\":10},\"actionData\",\"errors\",\"root\",{\"_208\":-5,\"_214\":-5,\"_215\":216,\"_217\":218,\"_219\":18,\"_220\":-5,\"_221\":222,\"_223\":224},\"layouts/Layout/Layout\",{\"_208\":-5,\"_57\":209,\"_17\":18,\"_210\":16},\"view-org-/en/nonprofit\",{\"_11\":12,\"_13\":14,\"_15\":16,\"_17\":18,\"_19\":20,\"_21\":22},\"type\",\"ORG\",\"org\",{\"_38\":28,\"_39\":40,\"_41\":42,\"_11\":12,\"_43\":44,\"_45\":46,\"_47\":46,\"_48\":-5,\"_49\":-5,\"_50\":51,\"_52\":-5,\"_53\":54,\"_55\":56,\"_57\":34,\"_58\":59,\"_60\":61,\"_62\":63,\"_64\":65,\"_66\":67,\"_68\":69,\"_70\":71,\"_72\":69,\"_73\":74,\"_75\":69,\"_76\":77,\"_78\":-5,\"_79\":80,\"_81\":16,\"_82\":25,\"_83\":16,\"_84\":16,\"_85\":-5,\"_86\":-5,\"_87\":-5,\"_88\":-5,\"_89\":-5,\"_17\":18,\"_90\":91,\"_92\":93},\"saved\",false,\"locale\",\"en\",\"handle\",{\"_23\":12,\"_24\":25,\"_26\":25,\"_27\":28,\"_29\":30,\"_31\":32,\"_33\":34},\"now\",\"2026-12-01T22:29:32.448Z\",\"defaultSearchType\",\"showDesktopSearch\",true,\"mobileSearchIcon\",\"searchContextObjectId\",\"c1602df31b4b4c6ea6aedbda3342ec25\",\"hideFooterDivider\",\"hide-footer-divider-if-logged-out\",\"searchFromPageType\",\"LISTING\",\"urlByLocale\",{\"_18\":35,\"_36\":37},\"/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami\",\"es\",\"/es/ong/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami\",\"id\",\"created\",\"2004-10-14T16:50:47Z\",\"name\",\"Americans for Immigrant Justice\",\"orgType\",\"NONPROFIT\",\"description\",\"\u003cp\u003eAmericans for Immigrant Justice (AI Justice – formerly FIAC), a not-for-profit law firm founded in 1996 to protect and promote the basic human rights of immigrants, has a multicultural and a multilingual staff. AI Justice has represented clients from around the world and is recognized as a powerful advocate and national leader for immigrants' rights. AI Justice works closely with traditional civil rights organizations as well as with grassroots organizations and local, state and national government officials to effect positive change in immigration policies.\u003c/p\u003e\",\"descriptionTruncated\",\"mission\",\"missionTruncated\",\"links\",[206,207],\"phone\",\"address\",{\"_192\":193,\"_194\":16,\"_195\":196,\"_197\":198,\"_139\":140,\"_199\":134,\"_141\":134,\"_200\":201,\"_142\":136,\"_202\":203,\"_204\":205},\"locationType\",\"ONSITE\",\"url\",\"areasOfFocus\",[187,188,189,190,191],\"areasOfFocusKeys\",[182,183,184,185,186],\"jobs\",[113,114,115,116,117],\"jobCount\",5,\"internships\",[],\"internshipCount\",0,\"volops\",[],\"volopCount\",\"events\",[],\"eventCount\",\"logo\",{\"_98\":99,\"_100\":101,\"_19\":102,\"_103\":104,\"_105\":106,\"_107\":108,\"_109\":110,\"_111\":112},\"banner\",\"slideshowItems\",[],\"isFrozen\",\"hiring\",\"seekingVolunteers\",\"hasUpcomingEvents\",\"vmLegacyId\",\"donationLink\",\"adminProfiles\",\"memberProfiles\",\"memberCount\",\"schemaOrgMarkup\",{\"_18\":96,\"_36\":97},\"schemaBreadcrumbListMarkup\",{\"_18\":94,\"_36\":95},\"{\\\"@context\\\": \\\"http://schema.org\\\", \\\"@type\\\": \\\"BreadcrumbList\\\", \\\"itemListElement\\\": [{\\\"@type\\\": \\\"ListItem\\\", \\\"position\\\": 1, \\\"item\\\": {\\\"@id\\\": \\\"https://www.idealist.org/en/?type=ORG\u0026orgType=NONPROFIT\\\", \\\"name\\\": \\\"Nonprofits\\\"}}, {\\\"@type\\\": \\\"ListItem\\\", \\\"position\\\": 2, \\\"item\\\": {\\\"@id\\\": \\\"https://www.idealist.org/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami\\\", \\\"name\\\": \\\"Americans for Immigrant Justice\\\"}}]}\",\"{\\\"@context\\\": \\\"http://schema.org\\\", \\\"@type\\\": \\\"BreadcrumbList\\\", \\\"itemListElement\\\": [{\\\"@type\\\": \\\"ListItem\\\", \\\"position\\\": 1, \\\"item\\\": {\\\"@id\\\": \\\"https://www.idealist.org/es/?type=ORG\u0026orgType=NONPROFIT\\\", \\\"name\\\": \\\"Nonprofits\\\"}}, {\\\"@type\\\": \\\"ListItem\\\", \\\"position\\\": 2, \\\"item\\\": {\\\"@id\\\": \\\"https://www.idealist.org/es/ong/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami\\\", \\\"name\\\": \\\"Americans for Immigrant Justice\\\"}}]}\",\"{\\\"@context\\\": \\\"https://schema.org/\\\", \\\"@type\\\": \\\"Organization\\\", \\\"name\\\": \\\"Americans for Immigrant Justice\\\", \\\"url\\\": \\\"https://www.idealist.org/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami\\\", \\\"description\\\": \\\"\u003cp\u003eAmericans for Immigrant Justice (AI Justice \\\\u2013 formerly FIAC), a not-for-profit law firm founded in 1996 to protect and promote the basic human rights of immigrants, has a multicultural and a multilingual staff. AI Justice has represented clients from around the world and is recognized as a powerful advocate and national leader for immigrants' rights. AI Justice works closely with traditional civil rights organizations as well as with grassroots organizations and local, state and national government officials to effect positive change in immigration policies.\u003c/p\u003e\\\", \\\"address\\\": {\\\"@type\\\": \\\"PostalAddress\\\", \\\"addressLocality\\\": \\\"Miami\\\", \\\"addressRegion\\\": \\\"FL\\\", \\\"addressCountry\\\": \\\"US\\\", \\\"streetAddress\\\": \\\"6355 NW 36 Street\\\", \\\"postalCode\\\": \\\"33166\\\"}, \\\"areaServed\\\": {\\\"@type\\\": \\\"Country\\\", \\\"name\\\": \\\"US\\\"}, \\\"logo\\\": \\\"https://cdn.filestackcontent.com/resize=width:1200,height:1200,fit:max/quality=value:90/UqTlo6lNTLi3daoDQBAO\\\", \\\"knowsAbout\\\": [\\\"Children \u0026 Youth\\\", \\\"Family\\\", \\\"Immigrants or Refugees\\\", \\\"Volunteering\\\", \\\"Women\\\"], \\\"seeks\\\": {\\\"@type\\\": \\\"Demand\\\", \\\"name\\\": \\\"Person\\\"}}\",\"{\\\"@context\\\": \\\"https://schema.org/\\\", \\\"@type\\\": \\\"Organization\\\", \\\"name\\\": \\\"Americans for Immigrant Justice\\\", \\\"url\\\": \\\"https://www.idealist.org/en/nonprofit/c1602df31b4b4c6ea6aedbda3342ec25-americans-for-immigrant-justice-miami\\\", \\\"description\\\": \\\"\u003cp\u003eAmericans for Immigrant Justice (AI Justice \\\\u2013 formerly FIAC), a not-for-profit law firm founded in 1996 to protect and promote the basic human rights of immigrants, has a multicultural and a multilingual staff. AI Justice has represented clients from around the world and is recognized as a powerful advocate and national leader for immigrants' rights. AI Justice works closely with traditional civil rights organizations as well as with grassroots organizations and local, state and national government officials to effect positive change in immigration policies.\u003c/p\u003e\\\", \\\"address\\\": {\\\"@type\\\": \\\"PostalAddress\\\", \\\"addressLocalit

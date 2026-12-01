@@ -1,0 +1,49 @@
+Boards in job_boards.csv: 10899; with a reader: 8680
+Samples saved: 66
+
+Open jobs: 183173 (43238 new today); with relevant titles: 7095 (739 senior)
+  oracle: 92 boards read, 6 failed, 36039 jobs
+  workday: 491 boards read, 46 failed, 30269 jobs
+  icims: 267 boards read, 9 failed, 18513 jobs
+  paylocity: 1631 boards read, 44 failed, 17485 jobs
+  neogov: 804 boards read, 4 failed, 15941 jobs
+  ukg: 314 boards read, 137 failed, 13998 jobs
+  usajobs: 1 boards read, 0 failed, 7665 jobs
+  adp: 631 boards read, 24 failed, 6996 jobs
+  greenhouse: 352 boards read, 18 failed, 6029 jobs
+  bamboohr: 962 boards read, 29 failed, 3974 jobs
+  applicantpro: 333 boards read, 14 failed, 3244 jobs
+  jazzhr: 371 boards read, 0 failed, 3086 jobs
+  isolved: 364 boards read, 6 failed, 2905 jobs
+  paycor: 196 boards read, 1 failed, 2251 jobs
+  smartrecruiters: 32 boards read, 0 failed, 1987 jobs
+  lever: 71 boards read, 4 failed, 1084 jobs
+  workable: 84 boards read, 25 failed, 1008 jobs
+  ashby: 68 boards read, 6 failed, 735 jobs
+  jobvite: 24 boards read, 1 failed, 617 jobs
+  applicantstack: 68 boards read, 1 failed, 538 jobs
+  breezy: 129 boards read, 7 failed, 514 jobs
+  careerplug: 55 boards read, 1 failed, 329 jobs
+  trinet: 69 boards read, 4 failed, 165 jobs
+  hirebridge: 9 boards read, 0 failed, 102 jobs
+  hiringthing: 23 boards read, 3 failed, 84 jobs
+  recruitee: 13 boards read, 3 failed, 31 jobs
+Most common errors:
+    133 ukg: error: HTTPError: HTTP Error 404: Not Found
+     35 paylocity: error: HTTPError: HTTP Error 429: Too Many Requests
+     31 workday: error: HTTPError: HTTP Error 404: Not Found
+     26 bamboohr: error: JSONDecodeError: Expecting value: line 1 column 1 (ch
+     24 adp: error: ValueError: not an ADP Workforce Now board
+     24 workable: error: HTTPError: HTTP Error 429: Too Many Requests
+     18 greenhouse: error: HTTPError: HTTP Error 404: Not Found
+     14 applicantpro: error: ValueError: no domain_id on the board page
+     13 workday: error: HTTPError: HTTP Error 422: Unprocessable Entity
+      9 paylocity: error: ValueError: no pageData on the board page
+      8 icims: error: HTTPError: HTTP Error 404: Not Found
+      7 breezy: error: HTTPError: HTTP Error 404: Not Found
+Run time: 10 min
+Allowed states: 20; pay floor: set
+Jobs read: 183173; shortlisted: 506
+Dropped at each filter: {'topic': 176078, 'level': 6336, 'location': 249, 'pay': 4}
+Shortlist by sector: {'nonprofit': 435, 'government': 71}
+Remote: 69 | pay listed: 67

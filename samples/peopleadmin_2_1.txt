@@ -1,0 +1,218 @@
+URL: https://ecu.peopleadmin.com/postings?page=1
+FINAL: https://ecu.peopleadmin.com/postings?page=1
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+  <head><script src="/r-is-of-Vill-haue-breaten-theeleeuerland-to-spea" async></script>
+
+      <meta name="csp-nonce" content="51XE4Y/d3wkvnWc41mfMKA==" />
+
+
+    <title>East Carolina University Portal</title>
+      <!-- Original Portal -->
+      <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<meta content="width=device-width, initial-scale=1" name="viewport">
+
+
+<link rel="stylesheet" media="all" href="/assets/application-9168a9eee3ce8df5ff07fcf669699149596b742410dfdd34ac3da7daa145cd70.css" />
+<link rel="stylesheet" media="all" href="/assets/bootstrap3-97d1ea709d80a3ee43121546c13e5a765210b42361abf6cb57307411d17aa154.css" />
+<link rel="stylesheet" media="all" href="/assets/application-responsive-43628f7536e4b21ac6dd4cf77f643ceec4d9b52132512c577ee8f625f402ce19.css" />
+<link rel="stylesheet" media="screen" href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/3.2.1/css/font-awesome.min.css" />
+<link rel="stylesheet" media="screen" href="//fonts.googleapis.com/css?family=Lobster+Two&amp;text=%26" />
+<link rel="stylesheet" media="screen" href="//fonts.googleapis.com/css?family=Open+Sans:400,600,700,300" />
+<link href="https://pa-hrsuite-production.s3.amazonaws.com/1419-responsive.css" media="all" rel="stylesheet" type="text/css" />
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="BTe4Ge3Ai2E+Q/tbdpbjFNnR2S+hxJOtuUb3sUflmXZ5xsUvGXyMhBAiVyNWl1EL8ab7dX58h7qQzGs6juwtug==" />
+
+  <link href="https://pa-hrsuite-production.s3.amazonaws.com/1419/docs/824.css" media="all" rel="stylesheet" type="text/css" />
+
+
+
+      <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-192x192-a3287ee3c5499c16ba428f569fcb1949ca2bf00598ea119279f8b7376696414a.png" sizes="192x192" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-180x180-aca6ee064d5ee2105e7fffa672ad8f9df9136f194491adb7c85dc2159c07aec5.png" sizes="180x180" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-152x152-78d4aa836f86cae596a448201cb6750e073bcf737661e30ed72617617e8a31fa.png" sizes="152x152" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-144x144-a1a71c2c40cfaf673a230121655d171d71fbc87b05f1996160d10e903e3746ed.png" sizes="144x144" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-120x120-e6767333cbd4199a1d490a91eb0cf09b4725b7bdca6b7c60b7e89bcd3cf289dd.png" sizes="120x120" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-114x114-12eb9ffc9a189e9c3f086a238e858881c3097539060b6519a0685bf2deeae913.png" sizes="114x114" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-76x76-ef0de3cb33d271e0140ad4129a72f37d5c55c3e8a0c30b31e9e0f921290e4e91.png" sizes="76x76" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-72x72-c66a6ed23c4045f4568d13c4e7a511edea74bc82a3f908d6e5cf1bc3f5dfd45d.png" sizes="72x72" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-57x57-45bbabc7cbc15c6689066cb751a59252c08ee84bd423844a9e842624c4906287.png" sizes="57x57" />
+
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-45bbabc7cbc15c6689066cb751a59252c08ee84bd423844a9e842624c4906287.png" />
+  <link rel="apple-touch-icon-precomposed" type="image/png" href="/assets/apple-touch-icon-precomposed-45bbabc7cbc15c6689066cb751a59252c08ee84bd423844a9e842624c4906287.png" />
+
+  </head>
+  <body id="postings_index">
+      <!-- Original Portal -->
+      <div id="wrapperDiv" class="container">
+        <div id="skipToMainContent">
+          <a href="#content_inner" class="sr-only sr-only-focusable">Skip to Main Content</a>
+        </div>
+        <div id="mainBodyDiv">
+          <div id="header">
+            <div class='wrapper'>
+  <div class='header-inner container'>
+    <div class='row'>
+      <div class='col-xs-12 col-sm-6 col-md-3'>
+        <a class='text-hide' href='/' title='Home'>
+          <img alt='East Carolina University Careers Portal' src='https://pa-hrsuite-production.s3.amazonaws.com/1419/docs/865.png ' class='img-responsive'>
+        </a>
+      </div>
+      <div class='col-md-9 visible-md visible-lg'>
+        <!--header rightside-->
+        <h1 class='header-text'></h1>
+      </div>
+    </div>
+  </div>
+</div>
+
+          </div>
+          <div id="contentWrapper">
+            <div id="nav" class="navBG">
+  <div class="navbar navbar-default" role="navigation">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+    </div>
+    <div class="collapse navbar-collapse navbar-ex1-collapse">
+      <ul id="navLinks" class="nav navbar-nav">
+  <li class="list-group-item">
+    <a href="/">Home</a>
+  </li>
+
+
+    <li class="list-group-item">
+      <a href="/postings/search">Search Jobs</a>
+    </li>
+
+
+
+        <li class="list-group-item">
+          <a href="/interest_cards">Applicant Interest Card Notifications</a>
+        </li>
+
+      <li class="list-group-item">
+        <a href="/login">Log In /Create Account</a>
+      </li>
+
+  <li class="list-group-item">
+    <a target="_blank" class="help" href="https://help.powerschool.com/t5/PeopleAdmin-Applicant-Support/tkb-p/PeopleAdmin-Applicant-Support-Knowledge">Help</a>
+  </li>
+</ul>
+
+      <ul id="customnav">
+            <li>
+              <a target="_blank" href="https://humanresources.ecu.edu/policies/applicants_rights/
+">Applicants Have Rights Under Federal Employment Laws</a>
+            </li>
+            <li>
+              <a target="_blank" href="https://humanresources.ecu.edu/lca/
+">Immigration Law Related Notices</a>
+            </li>
+            <li>
+              <a target="_blank" href="https://working-at.ecu.edu/relocation-assistance/
+
+">Relocation Assistance Program
+</a>
+            </li>
+            <li>
+              <a target="_blank" href="https://working-at.ecu.edu/
+">Working at ECU</a>
+            </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+            <div id="content" class="mainContent">
+              <div id="content_inner">
+                
+                <h2>Search Jobs (Postings)</h2>
+
+                <div class='clearfix'></div>
+              </div>
+              <div class='clearfix'></div>
+            </div>
+          </div>
+          <div id="footer" class="mainContent">
+            <div class="container-fluid">
+  <div class="row">
+    <div class="col-lg-4 col-sm-4"><p><a href="https://humanresources.ecu.edu/student-employment/">Student Employment</a></p>
+
+<p><a href="https://myapps.northcarolina.edu/hr/careers/institution-listings/">UNC Wide Employment</a></p>
+
+<p><a href="https://oshr.nc.gov/work-nc">NC State Agencies Employment</a></p></div>
+    <div class="col-lg-4 col-sm-4"><style nonce="51XE4Y/d3wkvnWc41mfMKA==">
+.inline-csp-responsive-applicant-portal-footer-2-1 { text-align:center }
+</style>
+<p class="inline-csp-responsive-applicant-portal-footer-2-1"><a href="#header">Back to top</a></p></div>
+    <div class="col-lg-4 col-sm-4"></div>
+  </div>
+</div>
+
+          </div>
+        </div>
+      </div>
+    <form id="check_session_timeout" action="/session/check_timeout_callback" accept-charset="UTF-8" method="post"><input name="utf8" type="hidden" value="&#x2713;" /><input type="hidden" name="authenticity_token" value="8YjN0FnEWQ12meF7pVaAm5H4ZMBTbxnU0/7RwrQ7iTygNvGpXD496p75c9mp9AeZwU8liE5jBxdVlAgotK1bLg==" />
+</form>
+    <script type="text/javascript" nonce="51XE4Y/d3wkvnWc41mfMKA==">
+//<![CDATA[
+
+  var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+  document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+
+//]]>
+</script>
+<script type="text/javascript" nonce="51XE4Y/d3wkvnWc41mfMKA==">
+//<![CDATA[
+
+  try {
+    var pageTracker = _gat._getTracker("UA-106252087-1");
+    pageTracker._trackPageview();
+  } catch(err) {}
+
+//]]>
+</script>
+<script type="text/javascript" nonce="51XE4Y/d3wkvnWc41mfMKA==">
+//<![CDATA[
+
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+    ga('create', 'UA-52617323-2', 'auto', 'paTracker');
+    ga('paTracker.set', 'dimension1', 'ecu.peopleadmin.com');
+    ga('paTracker.send', 'pageview');
+
+
+//]]>
+</script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=app_portal" nonce = "51XE4Y/d3wkvnWc41mfMKA=="></script>
+<script nonce = "51XE4Y/d3wkvnWc41mfMKA==">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){window.dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'app_portal');
+</script>
+
+
+
+
+    <div id="timeout-message" class="hidden">
+      To ensure the security of your data, you will be logged out due to inactivity in 3 minutes at<br>
+      <span id="timeout-at"></span>.<br><br>
+      Any data not saved will be lost.<br><br>
+      Click 'OK' to keep your session active.
+    </div>
+
+    <link rel="stylesheet" media="screen" href="/assets/svg-2752e8a56ecf198be7590e4a240900e4c255280448319c25d6695d9583d286c7.css" />
+    <script src="/assets/application-fc4ba4218cc2772779afc433c8ae0e207c9ae8f0faf3512e12dbd8d11f566d47.js"></script>
+    
+    <!-- no push timestamp -->
+  <script type="text/javascript" src="/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=1&cb=1891765721" async></script></body>
+</html>
