@@ -1,0 +1,5 @@
+Boards in job_boards.csv: 10899; with a reader: 8680
+
+Open jobs: 7229 (7229 new today); with relevant titles: 574 (38 senior)
+  usajobs: 1 boards read, 0 failed, 7229 jobs
+Run time: 1 min
