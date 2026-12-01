@@ -1,0 +1,17 @@
+Websites filled in from websites.csv: 1359
+Organizations in the chosen tiers: 117683; to check now: 3374
+  checked 500 of 3374 (1 min)
+  checked 1000 of 3374 (3 min)
+  checked 1500 of 3374 (4 min)
+  checked 2000 of 3374 (5 min)
+  checked 2500 of 3374 (6 min)
+  checked 3000 of 3374 (8 min)
+
+Checked this run: 3374; still to check: 0
+Organizations in boards.csv: 117683
+By result: not_found 55286, site_page 40166, error 9302, paylocity 1876, adp 1837, paycom 1380, workday 1068, neogov 922, ukg 782, bamboohr 705, icims 516, jazzhr 432, isolved 396, ukg_ready 390, applicantpro 378, greenhouse 355, oracle 232, paycor 225, breezy 142, dayforce 137, workable 128, lever 115, taleo 98, rippling 95, applicantstack 78, trinet 77, smartrecruiters 72, gusto 65, careerplug 60, idealist 43, pinpoint 41, hiringthing 37, peopleadmin 36, zoho 32, jobvite 31, applitrack 27, successfactors 25, ashby 24, hirebridge 20, recruitee 16, hireology 16, teamtailor 11, clearcompany 9
+With a readable ATS board: 12742
+  tier A: 11630 checked, 4421 ATS boards, 4005 site pages
+  tier B: 23125 checked, 4522 ATS boards, 10458 site pages
+  tier funder: 11496 checked, 187 ATS boards, 553 site pages
+  tier C: 71432 checked, 3612 ATS boards, 25150 site pages
