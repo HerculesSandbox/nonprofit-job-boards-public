@@ -1,0 +1,1903 @@
+URL: https://commonlit.pinpointhq.com
+FINAL: https://commonlit.pinpointhq.com
+
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<script nonce="fa224fd6e074dfc71270324480e9fb65">var _rollbarConfig = {"accessToken":"0ab41f8274e04d638238b61af91c297a","captureUncaught":true,"payload":{"environment":"production","client":{"javascript":{"source_map_enabled":true,"code_version":"ca98334e380debc4d2ac7b5c5655e1f4f2b74fe8","guess_uncaught_frames":true}}},"ignoredMessages":["SP401 - Unauthorized","SP403 - Forbidden"],"checkIgnore":function(isUncaught, args, payload) {
+  var message = args[0];
+  var ignoredMobileMessages = [
+    `Uncaught SyntaxError: Unexpected token ';'`,
+    `SyntaxError: Unexpected token ';'. Expected ')' to end a compound expression.`
+  ];
+  var userAgentContainsMobile = window && window.navigator && window.navigator.userAgent && window.navigator.userAgent.indexOf('Mobile') !== -1;
+  if(userAgentContainsMobile && ignoredMobileMessages.includes(message)) {
+    // ignore this message
+    return true;
+  }
+  var ignoredMessages = [
+    `ResizeObserver loop completed with undelivered notifications.`,
+    `Script error.`
+  ];
+  if(ignoredMessages.includes(message)) {
+    // ignore this message
+    return true;
+  }
+  // Ignore errors from browser autofill and password managers (Safari, LastPass, 1Password, etc.)
+  if(message && message.indexOf('_AutofillCallbackHandler') !== -1) {
+    return true;
+  }
+  // Ignore errors from browser extensions (chrome, firefox, safari, edge)
+  var frames = payload && payload.body && payload.body.trace && payload.body.trace.frames;
+  if(frames && frames.some(function(frame) {
+    var filename = frame.filename || '';
+    return filename.indexOf('chrome-extension://') !== -1 ||
+           filename.indexOf('moz-extension://') !== -1 ||
+           filename.indexOf('safari-extension://') !== -1 ||
+           filename.indexOf('ms-browser-extension://') !== -1;
+  })) {
+    return true;
+  }
+  // Ignore errors from per-customer inline <script> snippets on careers sites: a
+  // single anonymous frame whose filename is the page URL (no /packs/ bundle frame).
+  // These bespoke snippets aren't tracked centrally so Rollbar can't tell us which
+  // one broke - non-actionable noise. Errors from our bundled JS still report.
+  if(frames && frames.length === 1) {
+    var inlineFrame = frames[0];
+    var inlineFilename = inlineFrame.filename || '';
+    var requestUrl = (payload && payload.request && payload.request.url) || '';
+    var pageUrl = requestUrl.split('?')[0];
+    if(inlineFrame.method === '[anonymous]' && inlineFilename.indexOf('/packs/') === -1 && inlineFilename === pageUrl) {
+      return true;
+    }
+  }
+  // Same root cause via Turbolinks: when Turbolinks navigates, assignNewBody
+  // sets document.body to the next page's HTML, which re-evaluates customer
+  // inline <script> snippets. If a snippet redeclares an identifier that's
+  // still on the source page, the browser throws and Turbolinks rethrows it
+  // with a stack made entirely of turbolinks.js frames - so the single-frame
+  // filter above never matches. Identify by the message shape plus a
+  // turbolinks frame in the trace.
+  if(message && message.indexOf('has already been declared') !== -1 &&
+     frames && frames.some(function(frame) {
+       return (frame.filename || '').indexOf('turbolinks') !== -1;
+     })) {
+    return true;
+  }
+}
+};</script>
+<script nonce="fa224fd6e074dfc71270324480e9fb65">!function(r){var e={};function o(n){if(e[n])return e[n].exports;var t=e[n]={i:n,l:!1,exports:{}};return r[n].call(t.exports,t,t.exports,o),t.l=!0,t.exports}o.m=r,o.c=e,o.d=function(r,e,n){o.o(r,e)||Object.defineProperty(r,e,{enumerable:!0,get:n})},o.r=function(r){"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(r,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(r,"__esModule",{value:!0})},o.t=function(r,e){if(1&e&&(r=o(r)),8&e)return r;if(4&e&&"object"==typeof r&&r&&r.__esModule)return r;var n=Object.create(null);if(o.r(n),Object.defineProperty(n,"default",{enumerable:!0,value:r}),2&e&&"string"!=typeof r)for(var t in r)o.d(n,t,function(e){return r[e]}.bind(null,t));return n},o.n=function(r){var e=r&&r.__esModule?function(){return r.default}:function(){return r};return o.d(e,"a",e),e},o.o=function(r,e){return Object.prototype.hasOwnProperty.call(r,e)},o.p="",o(o.s=0)}([function(r,e,o){"use strict";var n=o(1),t=o(5);_rollbarConfig=_rollbarConfig||{},_rollbarConfig.rollbarJsUrl=_rollbarConfig.rollbarJsUrl||"https://cdn.rollbar.com/rollbarjs/refs/tags/v2.26.1/rollbar.min.js",_rollbarConfig.async=void 0===_rollbarConfig.async||_rollbarConfig.async;var a=n.setupShim(window,_rollbarConfig),l=t(_rollbarConfig);window.rollbar=n.Rollbar,a.loadFull(window,document,!_rollbarConfig.async,_rollbarConfig,l)},function(r,e,o){"use strict";var n=o(2),t=o(3);function a(r){return function(){try{return r.apply(this,arguments)}catch(r){try{console.error("[Rollbar]: Internal error",r)}catch(r){}}}}var l=0;function i(r,e){this.options=r,this._rollbarOldOnError=null;var o=l++;this.shimId=function(){return o},"undefined"!=typeof window&&window._rollbarShims&&(window._rollbarShims[o]={handler:e,messages:[]})}var s=o(4),d=function(r,e){return new i(r,e)},c=function(r){return new s(d,r)};function u(r){return a((function(){var e=this,o=Array.prototype.slice.call(arguments,0),n={shim:e,method:r,args:o,ts:new Date};window._rollbarShims[this.shimId()].messages.push(n)}))}i.prototype.loadFull=function(r,e,o,n,t){var l=!1,i=e.createElement("script"),s=e.getElementsByTagName("script")[0],d=s.parentNode;i.crossOrigin="",i.src=n.rollbarJsUrl,o||(i.async=!0),i.onload=i.onreadystatechange=a((function(){if(!(l||this.readyState&&"loaded"!==this.readyState&&"complete"!==this.readyState)){i.onload=i.onreadystatechange=null;try{d.removeChild(i)}catch(r){}l=!0,function(){var e;if(void 0===r._rollbarDidLoad){e=new Error("rollbar.js did not load");for(var o,n,a,l,i=0;o=r._rollbarShims[i++];)for(o=o.messages||[];n=o.shift();)for(a=n.args||[],i=0;i<a.length;++i)if("function"==typeof(l=a[i])){l(e);break}}"function"==typeof t&&t(e)}()}})),d.insertBefore(i,s)},i.prototype.wrap=function(r,e,o){try{var n;if(n="function"==typeof e?e:function(){return e||{}},"function"!=typeof r)return r;if(r._isWrap)return r;if(!r._rollbar_wrapped&&(r._rollbar_wrapped=function(){o&&"function"==typeof o&&o.apply(this,arguments);try{return r.apply(this,arguments)}catch(o){var e=o;throw e&&("string"==typeof e&&(e=new String(e)),e._rollbarContext=n()||{},e._rollbarContext._wrappedSource=r.toString(),window._rollbarWrappedError=e),e}},r._rollbar_wrapped._isWrap=!0,r.hasOwnProperty))for(var t in r)r.hasOwnProperty(t)&&(r._rollbar_wrapped[t]=r[t]);return r._rollbar_wrapped}catch(e){return r}};for(var p="log,debug,info,warn,warning,error,critical,global,configure,handleUncaughtException,handleAnonymousErrors,handleUnhandledRejection,captureEvent,captureDomContentLoaded,captureLoad".split(","),f=0;f<p.length;++f)i.prototype[p[f]]=u(p[f]);r.exports={setupShim:function(r,e){if(r){var o=e.globalAlias||"Rollbar";if("object"==typeof r[o])return r[o];r._rollbarShims={},r._rollbarWrappedError=null;var l=new c(e);return a((function(){e.captureUncaught&&(l._rollbarOldOnError=r.onerror,n.captureUncaughtExceptions(r,l,!0),e.wrapGlobalEventHandlers&&t(r,l,!0)),e.captureUnhandledRejections&&n.captureUnhandledRejections(r,l,!0);var a=e.autoInstrument;return!1!==e.enabled&&(void 0===a||!0===a||function(r){return!("object"!=typeof r||void 0!==r.page&&!r.page)}(a))&&r.addEventListener&&(r.addEventListener("load",l.captureLoad.bind(l)),r.addEventListener("DOMContentLoaded",l.captureDomContentLoaded.bind(l))),r[o]=l,l}))()}},Rollbar:c}},function(r,e,o){"use strict";function n(r,e,o,n){r._rollbarWrappedError&&(n[4]||(n[4]=r._rollbarWrappedError),n[5]||(n[5]=r._rollbarWrappedError._rollbarContext),r._rollbarWrappedError=null);var t=e.handleUncaughtException.apply(e,n);o&&o.apply(r,n),"anonymous"===t&&(e.anonymousErrorsPending+=1)}r.exports={captureUncaughtExceptions:function(r,e,o){if(r){var t;if("function"==typeof e._rollbarOldOnError)t=e._rollbarOldOnError;else if(r.onerror){for(t=r.onerror;t._rollbarOldOnError;)t=t._rollbarOldOnError;e._rollbarOldOnError=t}e.handleAnonymousErrors();var a=function(){var o=Array.prototype.slice.call(arguments,0);n(r,e,t,o)};o&&(a._rollbarOldOnError=t),r.onerror=a}},captureUnhandledRejections:function(r,e,o){if(r){"function"==typeof r._rollbarURH&&r._rollbarURH.belongsToShim&&r.removeEventListener("unhandledrejection",r._rollbarURH);var n=function(r){var o,n,t;try{o=r.reason}catch(r){o=void 0}try{n=r.promise}catch(r){n="[unhandledrejection] error getting `promise` from event"}try{t=r.detail,!o&&t&&(o=t.reason,n=t.promise)}catch(r){}o||(o="[unhandledrejection] error getting `reason` from event"),e&&e.handleUnhandledRejection&&e.handleUnhandledRejection(o,n)};n.belongsToShim=o,r._rollbarURH=n,r.addEventListener("unhandledrejection",n)}}}},function(r,e,o){"use strict";function n(r,e,o){if(e.hasOwnProperty&&e.hasOwnProperty("addEventListener")){for(var n=e.addEventListener;n._rollbarOldAdd&&n.belongsToShim;)n=n._rollbarOldAdd;var t=function(e,o,t){n.call(this,e,r.wrap(o),t)};t._rollbarOldAdd=n,t.belongsToShim=o,e.addEventListener=t;for(var a=e.removeEventListener;a._rollbarOldRemove&&a.belongsToShim;)a=a._rollbarOldRemove;var l=function(r,e,o){a.call(this,r,e&&e._rollbar_wrapped||e,o)};l._rollbarOldRemove=a,l.belongsToShim=o,e.removeEventListener=l}}r.exports=function(r,e,o){if(r){var t,a,l="EventTarget,Window,Node,ApplicationCache,AudioTrackList,ChannelMergerNode,CryptoOperation,EventSource,FileReader,HTMLUnknownElement,IDBDatabase,IDBRequest,IDBTransaction,KeyOperation,MediaController,MessagePort,ModalWindow,Notification,SVGElementInstance,Screen,TextTrack,TextTrackCue,TextTrackList,WebSocket,WebSocketWorker,Worker,XMLHttpRequest,XMLHttpRequestEventTarget,XMLHttpRequestUpload".split(",");for(t=0;t<l.length;++t)r[a=l[t]]&&r[a].prototype&&n(e,r[a].prototype,o)}}},function(r,e,o){"use strict";function n(r,e){this.impl=r(e,this),this.options=e,function(r){for(var e=function(r){return function(){var e=Array.prototype.slice.call(arguments,0);if(this.impl[r])return this.impl[r].apply(this.impl,e)}},o="log,debug,info,warn,warning,error,critical,global,configure,handleUncaughtException,handleAnonymousErrors,handleUnhandledRejection,_createItem,wrap,loadFull,shimId,captureEvent,captureDomContentLoaded,captureLoad".split(","),n=0;n<o.length;n++)r[o[n]]=e(o[n])}(n.prototype)}n.prototype._swapAndProcessMessages=function(r,e){var o,n,t;for(this.impl=r(this.options);o=e.shift();)n=o.method,t=o.args,this[n]&&"function"==typeof this[n]&&("captureDomContentLoaded"===n||"captureLoad"===n?this[n].apply(this,[t[0],o.ts]):this[n].apply(this,t));return this},r.exports=n},function(r,e,o){"use strict";r.exports=function(r){return function(e){if(!e&&!window._rollbarInitialized){for(var o,n,t=(r=r||{}).globalAlias||"Rollbar",a=window.rollbar,l=function(r){return new a(r)},i=0;o=window._rollbarShims[i++];)n||(n=o.handler),o.handler._swapAndProcessMessages(l,o.messages);window[t]=n,window._rollbarInitialized=!0}}}}]);</script>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <meta http-equiv="delegate-ch" content="sec-ch-width https://res.cloudinary.com; sec-ch-dpr https://res.cloudinary.com; sec-ch-viewport-width https://res.cloudinary.com;">
+  
+  <title>Jobs at CommonLit | CommonLit Careers</title>
+  <meta name="description" content="Learn more about working at CommonLit and discover our latest career opportunities">
+
+  <style>
+    :root {
+      --theme-primary-color: #455C51;
+      --theme-secondary-color: #F4F4F4;
+      --theme-highlight-color: #ED9D85;
+      --theme-primary-font-color: #FFFFFF;
+      --theme-secondary-font-color: #1C2121;
+      --theme-highlight-font-color: #FFFFFF;
+    }
+  </style>
+
+  <style>
+    @media (min-width: 1024px) {
+      .intercom-launcher, .intercom-messenger-frame, .intercom-app > [class*="intercom-with-namespace"]:not([name="intercom-banner-frame"]) {
+        left: 10px !important;
+        transform: none !important;
+      }
+    }
+  </style>
+
+  <style>
+    iframe[title="Pinpoint Status"] {
+      bottom: 20px !important;
+      transform: translateX(calc(100vw - 400px)) !important;
+      transition: none !important;
+    }
+  </style>
+
+  
+
+  <script nonce="fa224fd6e074dfc71270324480e9fb65">
+//<![CDATA[
+
+    window.essentialCookiesOnly = false;
+
+    window.cookieConsentData = {"customContent":{"notice":"We use cookies to ensure you get the best experience on our website.","explanation":"We use cookies to ensure the basic functionalities of the website and to enhance your online experience. You can choose for each category to opt-in/out whenever you want. For more details relative to cookies and other sensitive data, please read the full <a href='/cookie-policy' target='_blank'>privacy policy</a>.","further_information":null},"customDomain":null,"includeGoogleAnalytics":false,"isChatbotEnabled":false,"youTubeCookieManagement":false,"translations":{"accept_all":"Accept all","close":"Close","cookie_preferences":"Cookie preferences","cookies":"Cookies","description":"Description","domain":"Domain","expiration":"Expiration","google_analytics_main":"Used to distinguish unique users by assigning a randomly generated number as a client identifier. Included in each page request in a site and used to calculate visitor, session, and campaign data for the site's analytics reports","google_analytics_secondary":"Used by Google Analytics 4 to persist session state. It stores a unique identifier for each user and ensures user activity is measured accurately over time","more_information":"More information","name":"Name","reject_all":"Reject all","save_settings":"Save settings","settings":"Settings","strictly_necessary_cookies":"Strictly necessary cookies","these_cookies_are_essential":"These cookies are essential for the proper functioning of our website. Without these cookies, the website may not work properly.","as_soon_as_browser_window_is_closed":"As soon as browser window is closed","allows_us_to_associate_file_uploads":"Allows us to associate file uploads to our file storage provider with your form submissions","allows_our_load_balancer":"Allows our load balancer to send your specific traffic to the same backend server","saves_your_decisions":"Saves your decisions about these cookies so we don't need to ask every time","analytics_and_performance_cookies":"Analytics and Performance cookies","these_cookies_remember_the_choices":"These cookies allow the website to remember the choices you have made in the past","internal_metrics_collector":"We use an internal metrics collector to understand interactions with our website over time","six_months":"Six months","two_years":"Two years","four_hours":"Four hours","youtube_visitor_information":"Measures bandwidth, used to optimize youtube video playback. Also used for tracking.","youtube_ysc":"Tracks views of embedded youtube videos, ties to a Google user.","youtube_pref":"Stores user preferences like autoplay and layout for embedded youtube videos. May be used for tracking."}};
+
+//]]>
+</script>
+  <script src="https://d2n5ied94mazop.cloudfront.net/packs/js/runtime-7035e7d9cae176d5340a.js" data-turbolinks-track="reload" nonce="fa224fd6e074dfc71270324480e9fb65" defer="defer"></script>
+<script src="https://d2n5ied94mazop.cloudfront.net/packs/js/71515-c998e4a9488f5a90752c.js" data-turbolinks-track="reload" nonce="fa224fd6e074dfc71270324480e9fb65" defer="defer"></script>
+<script src="https://d2n5ied94mazop.cloudfront.net/packs/js/application-61067d1c67537fdc1607.js" data-turbolinks-track="reload" nonce="fa224fd6e074dfc71270324480e9fb65" defer="defer"></script>
+<script src="https://d2n5ied94mazop.cloudfront.net/packs/js/38488-c4fec5e2c29e2c268e59.js" data-turbolinks-track="reload" nonce="fa224fd6e074dfc71270324480e9fb65" defer="defer"></script>
+<script src="https://d2n5ied94mazop.cloudfront.net/packs/js/37859-8890448456f4e4b67fda.js" data-turbolinks-track="reload" nonce="fa224fd6e074dfc71270324480e9fb65" defer="defer"></script>
+<script src="https://d2n5ied94mazop.cloudfront.net/packs/js/cloudinary-f3df7b540383d289cafa.js" data-turbolinks-track="reload" nonce="fa224fd6e074dfc71270324480e9fb65" defer="defer"></script>
+<script src="https://d2n5ied94mazop.cloudfront.net/packs/js/cookieconsent-6294f79c6fd9c935e1a9.js" data-turbolinks-track="reload" nonce="fa224fd6e074dfc71270324480e9fb65" defer="defer"></script>
+<script src="https://d2n5ied94mazop.cloudfront.net/packs/js/cdp-8aefda08a64b4a509d6e.js" data-turbolinks-track="reload" nonce="fa224fd6e074dfc71270324480e9fb65" defer="defer"></script>
+<script src="https://d2n5ied94mazop.cloudfront.net/packs/js/gtm-data-layer-eb2c9b379b56da4a9fcf.js" data-turbolinks-track="reload" nonce="fa224fd6e074dfc71270324480e9fb65" defer="defer"></script>
+  <link rel="stylesheet" media="screen" href="https://d2n5ied94mazop.cloudfront.net/packs/css/application-543930b5.css" data-turbolinks-track="reload" />
+<link rel="stylesheet" media="screen" href="https://d2n5ied94mazop.cloudfront.net/packs/css/cookieconsent-61546814.css" data-turbolinks-track="reload" />
+
+  <meta name="turbolinks-cache-control" content="no-preview">
+
+  <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="DDxjMmAw0KyQzP0gTlvF3s/qdPjEBRZ2ob3yTvvwl3mULayuZG39+mC3FtaRNot6zGLxEiM5lMP3Rrw0slYgYQ==" />
+  <meta name="csp-nonce" content="fa224fd6e074dfc71270324480e9fb65" />
+
+  <link rel="shortcut icon" type="image/x-icon" href="https://res.cloudinary.com/pinpointhq/image/upload/c_fill,f_auto,h_32,q_auto,w_32/v1/uploads/production/squuvyi2tehpueo2jeyb.png" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script src="https://kit.fontawesome.com/832bb86d52.js" crossorigin="anonymous" nonce="fa224fd6e074dfc71270324480e9fb65"></script>
+
+  
+
+    <link rel="alternate" type="application/rss+xml" title="RSS" href="https://commonlit.pinpointhq.com/jobs.rss" />
+
+
+  
+  
+    <style type="text/css">
+      /* ========================== Neutral Template ========================= */
+/* ROOT VARIABLES:                                                       */
+/* Customise your site by editing the values below                       */
+/* Uncomment to override defaults values                                 */
+/* ===================================================================== */
+
+:root {
+
+  /* ======================== TYPOGRAPHY ======================== */
+  /* Fonts, sizes, line heights, weights, and text colours        */
+
+  /* Font families */
+  /*   --font-family-headlines: '', serif; */
+  /*   --font-family-subheadlines: '', serif; */
+  /*   --font-family-nav: '', sans-serif; */
+  /*   --font-family-buttons: '', sans-serif; */
+
+  /* Font Sizes */
+  --font-size-paragraphs: 2rem;
+  --font-size-headlines: 4.8rem;
+  --font-size-subheadlines: 2.4rem;
+  --font-size-hero-title: 7.2rem;
+  --font-size-hero-text: 2.2rem;
+  --font-size-glassdoor: 2.2rem;
+  --font-size-captions: 1.6rem;
+  --font-size-nav-items: 1.6rem;
+  --font-size-buttons: 1.6rem;
+  --font-size-cta-title: 4rem;
+  --font-size-footer: 1.2rem;
+
+  /* Line Heights */
+  --line-height-paragraphs: 1.4;
+  --line-height-headlines: 1.2;
+  --line-height-footer: 1.4;
+
+  /* Font Weights */
+  --font-weight-paragraphs: 400;
+  --font-weight-headlines: 600;
+  --font-weight-subheadlines: 600;
+  --font-weight-hero-title: 600;
+  --font-weight-buttons: 500;
+  --font-weight-nav-items: 500;
+  --font-weight-footer: 500;
+
+  /* Font Text Transform */
+  --nav-text-transform: none;
+  --hero-text-transform: none;
+  --headlines-text-transform: none;
+  --subheadlines-text-transform: none;
+  --cta-title-text-transform: none;
+  --buttons-text-transform: none;
+  --footer-text-transform: none;
+
+  /* Font Colours */
+  --color-paragraphs: #1F1727;
+  --color-links: #035FE6;
+  --color-links-hover: #0354CC;
+  --color-headlines: #1F1727;
+  --color-subheadlines: #413A47;
+
+  /* ======================== COMPONENTS ======================== */
+  /* Shared styles for navigation, buttons, panels, footer, etc.  */
+
+  /* Navigation */
+
+  /* Navigation - Base */
+  /* --logo-width: 120px; */
+  --nav-item-border: 2px solid transparent;
+  --nav-border-radius: 2px;
+  --nav-shadow: 0px 0px 10px -4px rgb(0 0 0 / 45%);
+  --nav-item-padding: 0.5em 1em;
+  --nav-text-decoration: underline;
+  --nav-text-decoration-thickness: 2px;
+  
+  --nav-color: #1c2121;
+  --nav-hover-color: #1c2121;
+  --nav-bg-color: #fff;
+  --nav-hover-bg-color: #fff;
+  --nav-underline-color: var(--theme-highlight-color);
+
+  --nav-button-color: #fff;
+  --nav-button-bg: var(--theme-highlight-color);
+  --nav-button-border: var(--theme-highlight-color);
+  --nav-button-hover-color: var(--nav-color);
+  --nav-button-hover-bg-color: transparent;
+  --nav-button-hover-border: var(--theme-highlight-color);
+
+  /* Navigation - Overlay Variant */
+  --nav-overlay-color: #fff;
+  --nav-overlay-hover-color: #fff;
+  --nav-overlay-bg-color: transparent;
+  --nav-overlay-hover-bg-color: transparent;
+  --nav-overlay-underline-color: var(--theme-highlight-color);
+
+  --nav-overlay-button-color: #fff;
+  --nav-overlay-button-bg: var(--theme-highlight-color);
+  --nav-overlay-button-border: var(--theme-highlight-color);
+  --nav-overlay-button-hover-color: #fff;
+  --nav-overlay-button-hover-bg: transparent;
+  --nav-overlay-button-hover-border: var(--theme-highlight-color);
+
+  /* Navigation - Subnav */
+  --subnav-color: var(--theme-primary-color);
+  --subnav-hover-color: var(--theme-highlight-color);
+  --subnav-bg-color: #fff;
+  --subnav-hover-bg-color: #fff;
+
+/* Buttons - General */
+--buttons-color: #1F1727;
+--buttons-bg-color: #FFBF40;
+--buttons-border-color: #FFBF40;
+--buttons-hover-color: #1F1727;
+--buttons-hover-bg-color: #FFAA00;
+--buttons-hover-border-color: #FFAA00;
+  --buttons-border-width: 2px;
+  --buttons-border-style: solid;
+  --buttons-padding: 0.5em 1em;
+  --buttons-letter-spacing: 0;
+
+  /* Button - Dark Hero */
+  --button-hero-color: #fff;
+  --button-hero-bg-color: var(--theme-highlight-color);
+  --button-hero-border-color: var(--theme-highlight-color);
+  --button-hero-hover-color: #fff;
+  --button-hero-hover-bg-color: transparent;
+  --button-hero-hover-border-color: var(--theme-highlight-color);
+
+  /* Buttons - Light Variant */
+  --light-button-color: var(--theme-primary-color);
+  --light-button-bg-color: var(--cta-bg-color);
+
+  /* Footer */
+  --footer-color: #fff;
+  --footer-hover-color: var(--theme-highlight-color);
+  --footer-bg-color: var(--theme-primary-color);
+  --footer-text-transform: none;
+
+  /* ======================== VISUAL ACCENTS ======================== */
+  /* Decorative elements: borders, highlights, variants, backgrounds  */
+
+  /* Border Radius */
+  --radius-buttons: 4px;
+  --radius-images: 16px;
+  --radius-panels: 16px;
+  --radius-benefits-icons: 4px;
+
+  /* Box Shadows */
+  --box-shadow-buttons: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  --box-shadow-images: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  --box-shadow-panels: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  --box-shadow-benefits-icons: 0px 4px 8px rgba(0, 0, 0, 0.1);
+
+  /* Hero */
+  --hero-split-bg-color: color-mix(in srgb, var(--theme-primary-color) 100%, #fff);
+  --hero-image-card-bg-color: color-mix(in srgb, var(--theme-primary-color) 30%, #fff);
+
+  /* Team Testimonials */
+  --testimonial-title-color: var(--theme-highlight-color);
+
+  /* Panels */
+  --panels-bg-color: var(--theme-secondary-color);
+
+  /* Glassdoor */
+  --glassdoor-bg-color: var(--theme-secondary-color);
+  
+  /* Quotes - Testimonials & Glassdoor */
+  --quotes-color: var(--theme-highlight-color);
+
+  /* Benefits */
+  --bg-benefits-icons: color-mix(in srgb, var(--theme-secondary-color) 85%, var(--theme-highlight-color) 15%);
+
+  /* CTA */
+  --cta-bg-color: var(--theme-secondary-color);
+
+  /* Brands Cards */
+  --brand-a-bg-color: var(--theme-secondary-color);
+  --brand-b-bg-color: var(--theme-primary-color);
+  /* Departments Cards */
+  --departments-cards-bg-color: var(--theme-secondary-color);
+
+  /* Team Testimonials */
+  --testimonial-title-color: color-mix(in srgb, var(--theme-primary-color) 60%, var(--theme-secondary-color) 40%);
+
+  /* Who we are Cards */
+  --border-color: color-mix(in srgb, var(--theme-highlight-color) 50%, #fff);
+
+  /* ======================== THEME VARIANTS ======================== */
+  /* Optional overrides for specific themes                           */
+
+  .theme-hooli {
+    --font-family-headlines: 'Roboto', sans-serif;
+  }
+}
+
+/* =============================================================== */
+/* ======================== SHARED STYLES ======================== */
+/* =============================================================== */
+/* Reusable styles applied across multiple components              */
+
+
+/* ======================== TYPOGRAPHY ======================== */
+/* Fonts, sizes, line heights, weights, and text colours        */
+
+
+/* General text */
+.pinpoint-block--cards .careers-card-block__p,
+.pinpoint-block--text .careers-block__trix,
+.external-panel .external-panel__trix-content,
+.external-panel .external-panel__text,
+.careers-block .careers-block__p--dark,
+.careers-testimonial-block__quotation,
+.external-stage-carousel .external-stage-carousel__stage-name,
+.external-definition-list dd,
+.external-form .external-form__label span:not(.external-form__label--title),
+.external-form .external-form__text,
+.external-panel .external-panel__back-link {
+  /* font-family: var(--font-family-paragraphs); */
+  color: var(--color-paragraphs) !important;
+  line-height: var(--line-height-paragraphs);
+  font-weight: var(--font-weight-paragraphs);
+
+  @media (min-width: 768px) {
+    font-size: var(--font-size-paragraphs);
+  }
+}
+
+.pinpoint-block--location-and-maps .careers-card-block__p {
+  font-size: var(--font-size-captions);
+}
+
+/* Sub Headlines */
+.careers-card-block .careers-card-block__h3 {
+  /* font-family: var(--font-family-subheadlines); */
+  color: var(--color-subheadlines);
+  font-size: var(--font-size-subheadlines);
+  font-weight: var(--font-weight-subheadlines);
+  text-transform: var(--subheadlines-text-transform);
+}
+
+/* Headlines */
+.pinpoint-block--text .careers-block__h2,
+.pinpoint-block--jobs .careers-block__h2,
+.pinpoint-block--testimonial cite,
+.careers-testimonial-block__attribution,
+.careers-card-block--variant-large .careers-card-block__h3,
+#banner-image .careers-hero-block__title {
+  /* font-family: var(--font-family-headlines); */
+  color: var(--color-headlines) !important;
+  font-size: var(--font-size-headlines);
+  font-weight: var(--font-weight-headlines);
+  word-wrap: break-word;
+  text-transform: var(--headlines-text-transform);
+}
+
+#hero-split,
+#hero-image-card,
+#hero-image-card-minimal {
+  .careers-hero-block__title {
+    color: #fff;
+  }
+
+  .careers-card-block__h3 {
+    font-family: var(--font-family-headlines);
+    /* color: var(--color-headlines);  */
+    font-weight: var(--font-weight-hero-title);
+    line-height: var(--line-height-headlines);
+
+    @media (min-width: 768px) {
+      font-size: var(--font-size-hero-title);
+    }
+  }
+
+  .careers-card-block__p  {
+    /* font-family: var(--font-family-paragraphs); */
+    font-weight: var(--font-weight-paragraphs);
+
+    @media (min-width: 768px) {
+      font-size: var(--font-size-hero-text);
+    }
+  }
+
+  @media (min-width: 540px) {
+    .careers-card-block .careers-card-block__image {
+      max-width: 100%;
+    }
+  }
+}
+
+/* CTA - Title */
+.careers-call-to-action-block__title-block {
+  margin-bottom: 45px !important;
+  
+  .careers-block__h3 {
+    font-family: var(--font-family-headlines);
+    font-weight: var(--font-weight-headlines) !important;
+    color: var(--color-subheadlines);
+    font-size: var(--font-size-cta-title) !important;
+    text-transform: var(--cta-title-text-transform);
+  }
+}
+
+/* ======================== COMPONENTS ======================== */
+/* Shared styles for navigation, buttons, panels, footer, etc.  */
+
+/* ------------------------ Navigation ------------------------ */
+
+/* Set logo width for desktop */
+@media (min-width: 768px) {
+  .pinpoint-block--navigation img,
+  .careers-hero-block--align-center img {
+  /* width: var(--logo-width) !important; */
+  /* height: auto !important; */
+  }
+}
+
+.careers-navigation-block__logo-text,
+.careers-hero-block__logo-text {
+  display: none;
+}
+
+.pinpoint-block--navigation {
+  padding-top: 15px;
+  padding-bottom: 10px;
+  background: var(--nav-bg-color) !important;
+
+  .careers-navigation-block__menu-item {
+    font-family: var(--font-family-nav);
+    font-weight: var(--font-weight-nav-items);
+    color: var(--nav-color);
+    border-radius: var(--radius-buttons);
+    padding: var(--nav-item-padding) !important;
+    border: var(--nav-item-border);
+    transition: all .3s ease-in-out;
+    text-transform: var(--nav-text-transform);
+
+    @media (min-width: 768px) {
+      font-size: var(--font-size-nav-items);
+    }
+
+   &:hover {
+      color: var(--nav-hover-color) !important;
+      background-color: var(--nav-hover-bg-color) !important;
+      text-decoration: var(--nav-text-decoration);
+      text-decoration-thickness: var(--nav-text-decoration-thickness);
+      text-decoration-color: var(--nav-underline-color);
+      text-underline-offset: .5em;
+    }
+  }
+
+  /* Nav Button (last item) */
+  .careers-navigation-block__menu-item:last-of-type {
+    padding: var(--buttons-padding);
+    transition: all .3s ease-in-out;
+    border-radius: var(--radius-buttons);
+    border: var(--buttons-border-width) var(--buttons-border-style) var(--nav-button-border);
+    color: var(--nav-button-color) !important;
+    background-color: var(--nav-button-bg);
+
+    &:hover {
+      filter: brightness(100%);
+      color: var(--nav-button-hover-color) !important;
+      border-color: var(--nav-button-hover-border);
+      background-color: var(--nav-buttons-hover-bg-color);
+      text-decoration: none !important;
+    }
+  }
+
+  /* Dropdown */
+  >div>div.careers-navigation-block__menu-section--center>div>div>div>div {
+    box-shadow: var(--nav-shadow) !important;
+    overflow: hidden;
+    border-radius: var(--nav-border-radius);
+  }
+
+  /* Dropdown items */
+  .careers-navigation-block__sub-nav-menu {
+    color: var(--subnav-color) !important;
+    background-color: var(--subnav-bg-color) !important;
+    text-underline-offset: initial !important;
+
+    &:hover {
+      color: var(--subnav-hover-color) !important;
+      background-color: var(--subnav-hover-bg-color) !important;
+    }
+  }
+
+  /* Hide View Jobs from nav right section */
+  .careers-navigation-block__menu-section--right {
+    display: none;
+  }
+}
+
+/* Navigation Variants */
+
+/* Overlay nav: sits on hero, white text */
+#nav-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 2;
+
+  --nav-color: var(--nav-overlay-color);
+  --nav-hover-color: var(--nav-overlay-hover-color);
+  --nav-bg-color: var(--nav-overlay-bg-color);
+  --nav-hover-bg-color: var(--nav-overlay-hover-bg-color);
+  --nav-underline-color: var(--nav-overlay-underline-color);
+
+  --nav-button-color: var(--nav-overlay-button-color);
+  --nav-button-bg: var(--nav-overlay-button-bg);
+  --nav-button-border: var(--nav-overlay-button-border);
+  --nav-button-hover-color: var(--nav-overlay-button-hover-color);
+  --nav-button-hover-border: var(--nav-overlay-button-hover-border);
+}
+
+/* ------------------------ Hero ------------------------ */
+
+/* Add padding to next section when nav overlay */
+#nav-overlay + section {
+  .careers-hero-block__content,
+  .careers-hero-block-container {
+    padding-top: 135px !important;
+  }
+
+  .careers-hero-block-container .careers-hero-block__content {
+    padding-top: 0 !important;
+  }
+
+  > .careers-hero-block__content {
+    padding-top: 135px !important;
+  }
+}
+
+.careers-hero-block--image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  .external-content-wrap,
+  .careers-hero-block__content-wrap,
+  .careers-hero-block__content {
+    width: 100% !important;
+  }
+}
+
+.careers-hero-block {
+  padding: 80px 0;
+  background-position: center !important;
+
+  .careers-hero-block__title {
+    font-weight: var(--font-weight-hero-title);
+    font-size: var(--font-size-hero-title);
+    line-height: var(--line-height-headlines);
+    text-transform: var(--hero-text-transform);
+    margin-top: 60px !important;
+  }
+
+  .careers-hero-block__text {
+    font-weight: var(--font-weight-paragraphs);
+    font-size: var(--font-size-subheadlines);
+  }
+
+  .external-button {
+    color: var(--button-hero-color);
+    border: var(--buttons-border-width) var(--buttons-border-style) var(--theme-highlight-color);
+    background-color: var(--button-hero-bg-color);
+
+    &:hover {
+      filter: brightness(100%);
+      color: var(--button-hero-hover-color) !important;
+      border-color: var(--button-hero-hover-border-color);
+      background-color: var(--button-hero-hover-bg-color);
+    }
+  }
+}
+
+/* Search Filters */
+.filter,
+.filter__button,
+.search__input {
+  background: none !important;
+  background-color: #ffffff20;
+  color: #ccc !important;
+}
+
+.search__input::placeholder {
+  color: #ccc;
+  opacity: 1;
+}
+
+.filter__dropdown {
+  max-height: 135px !important;
+}
+
+/* Removes the "Close Filters" button in the hero */
+.careers-hero-block > div > div > div.careers-block__inner > div > div > div:nth-child(2) > div > div.frow.frow--centered {
+  display: none;
+}
+
+/* Hero/Logo on JD, Application, Thank you pages */
+#external-content-body > section {
+  padding: 3rem;
+}
+
+/* Hero - Pre build Variants */
+
+#hero-split {
+  padding: 0 !important;
+  margin: 0 !important;
+  background-color: var(--hero-split-bg-color);
+
+  .careers-card-block__h3,
+  .careers-card-block__p {
+    color: #fff !important;
+  }
+
+  img {
+    border-radius: 0;
+  }
+
+  .careers-cards-block__cards {
+    margin: 0;
+  }
+
+  .careers-cards-block__card {
+    padding: 0;
+
+    > section,
+    > section > div {
+      height: 100%;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .careers-block__inner {
+      padding: 0 16px;
+    }
+
+    .careers-card-block__content {
+      padding: 60px 30px;
+    }
+
+    .col-sm-5-12 {
+      padding: 0;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .careers-block__inner {
+      padding: 0;
+    }
+
+    .col-sm-7-12,
+    .col-sm-5-12 {
+      width: 50%;
+    }
+
+    .col-sm-5-12 {
+      padding-right: 0;
+      padding-left: 0;
+      height: 100%;
+      padding: 0;
+    }
+
+    .careers-card-block__image {
+      max-width: 100%;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      min-height: 600px;
+    }
+
+    .careers-card-block {
+      margin: 0px !important;
+    }
+
+    > div > div > div > section > section > div {
+      align-items: center;
+    }
+
+    .frow--gutters-sm-4x {
+      margin: 0;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .external-content-wrap {
+      max-width: 100%;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .frow--gutters-md-8x {
+      margin: 0;
+    }
+  }
+
+  @media (min-width: 540px) {
+    .careers-card-block__image {
+      max-width: 100%;
+    }
+  }
+}
+
+#hero-split + section {
+  margin-top: 0;
+}
+
+#hero-image-card-minimal,
+#hero-image-card {
+  @media (min-width: 768px) {
+    .col-sm-7-12,
+    .col-sm-5-12{
+      width: 50%;
+    }
+  }
+}
+
+#hero-image-card {
+  margin-top: 0;
+  background-color: var(--hero-image-card-bg-color);
+  padding: 135px 0 110px;
+}
+
+@media (min-width: 768px) {
+  #banner-image {
+    min-height: 600px;
+    background-position: center !important;
+
+    .careers-hero-block__title {
+      padding-top: 70px;
+    }
+  }
+}
+
+/* ------------------------ Buttons ------------------------ */
+
+.external-button {
+  /* font-family: var(--font-family-buttons); */
+  font-weight: var(--font-weight-buttons);
+  line-height: var(--line-height-paragraphs);
+  letter-spacing: var(--buttons-letter-spacing);
+  padding: var(--buttons-padding) !important;
+  transition: all .3s ease-in-out;
+  border-radius: var(--radius-buttons);
+  border: var(--buttons-border-width) var(--buttons-border-style) var(--buttons-border-color) !important;
+  color: var(--buttons-color) !important;
+  background-color: var(--buttons-bg-color) !important;
+  text-transform: var(--buttons-text-transform);
+  box-shadow: var(--box-shadow-buttons) !important;
+
+  @media (min-width: 768px) {
+    font-size: var(--font-size-buttons);
+  }
+
+  &:hover {
+    filter: brightness(100%);
+    color: var(--buttons-hover-color) !important;
+    border-color: var(--buttons-hover-border-color) !important;
+    background-color: var(--buttons-hover-bg-color) !important;
+  }
+}
+/* ------------------------ Filter Dropdown - Selected/Active Item ------------------------ */
+.filter__dropdown-item-label--active,
+.filter__dropdown-item-label--hover {
+  color: #FFF !important;
+}
+
+/* ------------------------ Links (in-content) ------------------------ */
+.external-panel .external-panel__trix-content a,
+.pinpoint-block--text .careers-block__trix a,
+.external-form .external-form__text a,
+.external-definition-list dd a {
+  color: var(--color-links);
+  text-decoration: none;
+  transition: color 0.15s ease;
+
+  &:hover {
+    color: var(--color-links-hover);
+    text-decoration: underline;
+  }
+}
+
+.external-panel__link,
+.external-panel__link.theme-highlight-color-ie-override {
+  color: var(--color-links) !important;
+  text-decoration: none;
+  transition: color 0.15s ease;
+
+  &:hover {
+    color: var(--color-links-hover) !important;
+    text-decoration: underline;
+  }
+}
+/* Removes focus outline on all links */
+:focus {
+  outline: none;
+}
+
+/* ------------------------ Cards ------------------------ */
+
+/* Vertically center image and text */
+@media (min-width: 768px) {
+  .col-sm-7-12,
+  .col-sm-5-12 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+/* Increases width for video cards */
+@media (min-width: 768px) {
+  /* Target only when contains a video */
+  .col-sm-5-12:has(.plyr--video) {
+    width: 60% !important;
+  }
+
+  /* Adjust when sibling has video */
+  .col-sm-5-12:has(.plyr--video) + .col-sm-7-12,
+  .col-sm-7-12:has(+ .col-sm-5-12 .plyr--video) {
+    width: 40% !important;
+  }
+}
+
+/* ------------------------ Images ------------------------ */
+
+.pinpoint-block--image-gallery img,
+.pinpoint-block--cards .careers-card-block__image,
+.plyr--video,
+.external-panel .external-panel__trix-content img {
+  border-radius: var(--radius-images) !important;
+  /* box-shadow: var(--box-shadow-images) !important; */
+}
+
+/* ------------------------ Panels ------------------------ */
+
+.pinpoint-block--glassdoor .careers-block__inner--theme-secondary {
+  border-radius: var(--radius-images) !important;
+  box-shadow: var(--box-shadow-panels) !important;
+}
+
+/* ------------------------ CTA ------------------------ */
+
+.pinpoint-block--call-to-action {
+  .careers-call-to-action-block__inner{
+    background-color: var(--cta-bg-color) !important;
+    box-shadow: var(--box-shadow-panels) !important;
+  }
+}
+
+/* ------------------------ Testimonial ------------------------ */
+
+.pinpoint-block--testimonial {
+  img {
+    width: 75%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+  }
+
+  cite {
+    letter-spacing: 0;
+  }
+
+  .careers-testimonial-block {
+    align-items: center;
+  }
+}
+
+/* ------------------------ Maps ------------------------ */
+
+.pinpoint-block--location-and-maps {
+  /* Reduce maps width */
+  .col-12-12 > div {
+    max-width: 450px;
+    box-shadow: var(--box-shadow-images) !important;
+  }
+}
+
+/* ------------------------ Footer ------------------------ */
+
+.external-footer {
+  padding: 32px;
+  background-color: var(--footer-bg-color) !important;
+
+  i,
+  img {
+    filter: invert(1) grayscale(1) brightness(1000%);
+    transition: transform 0.3s ease-in-out;
+
+    &:hover {
+      transform: scale(1.15);
+      color: var(--footer-hover-color) !important;
+    }
+  }
+
+  /* Footer Languages - alignment */
+  .external-footer__content:nth-of-type(1) {
+    > div > div > a:nth-child(1) {
+      margin-left: 0 !important;
+    }
+
+    .frow--centered {
+      justify-content: flex-start;
+    }
+  }
+
+  .external-footer__link {
+    color: var(--footer-color) !important;
+    text-transform: var(--footer-text-transform);
+    font-size: var(--font-size-footer);
+    line-height: var(--line-height-footer);
+    font-weight: var(--font-weight-footer);
+    letter-spacing: 0;
+
+    &:hover {
+      color: var(--footer-hover-color) !important;
+    }
+  }
+
+  a[href*="glassdoor"] {
+    height: 32px !important;
+
+    img {
+      width: 10px !important;
+    }
+  }
+
+  a[href*="instagram"] {
+    height: 38px !important;
+
+    img {
+      width: 15px !important;
+    }
+  }
+
+  #footer-logotype path {
+    fill: var(--footer-color) !important;
+    transition: fill 0.3s ease;
+  }
+
+  .external-footer__link:hover #footer-logotype path,
+  .external-footer__link:hover #footer-logotype * {
+    fill: var(--footer-hover-color) !important;
+  }
+
+  .external-footer__link.frow {
+    gap: 0.5rem;
+  }
+
+  a.external-footer__link:has(> svg#footer-logotype) {
+    padding-top: 0;
+  }
+}
+
+footer .frow--gutters-3x>* {
+  padding: 16px;
+}
+
+
+/* ------------------------ Section alignments and spacings ------------------------ */
+
+/* Nav alignment */
+.pinpoint-block--navigation>div {
+  max-width: 1280px;
+  margin: auto;
+}
+
+/* Hero alignment */
+@media (min-width: 768px) {
+  .careers-hero-block--align-left .careers-hero-block__content-wrap {
+    margin-left: 0%;
+    margin: 0 auto;
+    padding: 0 30px;
+  }
+}
+
+/* Sections alignment */
+.careers-navigation-block,
+.careers-hero-block-container,
+.pinpoint-block--video,
+.pinpoint-block--glassdoor {
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+#home-video {
+  margin-bottom: 40px;
+}
+
+#home-glassdoor {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+#home-gallery {
+  margin-top: 40px;
+}
+
+@media (min-width: 1280px) {
+
+  .pinpoint-block--navigation>div,
+  .careers-hero-block__content-wrap,
+  .pinpoint-block--video>div,
+  .pinpoint-block--glassdoor>div,
+  footer>div {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .jobs-in-nb-block p {
+    padding-left: 32px;
+    padding-right: 460px;
+  }
+}
+
+.pinpoint-block--navigation .hide-sm-block {
+  padding-left: 0;
+}
+
+.careers-navigation-block__menu-section--center {
+  padding-right: 0;
+}
+
+footer .frow--gutters-3x {
+  margin-left: -16px;
+}
+
+/* Spacings */
+.careers-block--header {
+  padding-bottom: 60px;
+}
+
+/* Job block - Hides register interest */
+#js-careers-jobs-block>div:nth-child(4) {
+  display: none;
+}
+
+.careers-block--header {
+  padding-bottom: 45px !important;
+}
+
+#departments-cards,
+#team-testimonial,
+#team-cards,
+#locations-maps {
+  .careers-cards-block__card {
+    margin-top: 0;
+  }
+}
+
+/* Adds spacing between consecutive secondary blocks, not for secondary header + sections */ 
+@media (min-width: 768px) {
+  .careers-block--theme-secondary:not(.careers-block--theme-secondary + .careers-block--theme-secondary) {
+    padding-top: 100px !important;
+  }
+
+  .careers-block--theme-secondary:not(:has(+ .careers-block--theme-secondary)) {
+    padding-bottom: 100px !important;
+  }
+}
+
+/* =============================================================== */
+/* ==================== PAGE-SPECIFIC STYLES ===================== */
+/* =============================================================== */
+/* Custom rules for unique pages                                   */
+
+.careers-hero-block__content .external-button:hover {
+  color: var(--button-hero-hover-color) !important;
+  border-color: var(--button-hero-hover-border-color) !important;
+  background-color: var(--button-hero-hover-bg-color) !important;
+}
+
+
+/* Glassdoor */
+.pinpoint-block--glassdoor {
+  &.careers-block {
+    .careers-block__inner--theme-secondary {
+      background-color: var(--glassdoor-bg-color);
+    }
+
+    >div>div>div>div.col-1-1.col-sm-6-7.col-md-4-5.col-lg-3-5 {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      &::before,
+      &::after {
+        font-size: 110px;
+        font-family: inherit;
+        font-weight: 500;
+        color: var(--quotes-color);
+        text-align: center;
+      }
+
+      &::before {
+        content: '“';
+        margin-right: 10px;
+      }
+
+      &::after {
+        content: '”';
+        margin-left: 10px;
+      }
+    }
+  }
+
+  .testimonial-quote {
+    max-height: 30px;
+    margin-bottom: 32px;
+  }
+
+  .careers-block__p {
+    padding: 0 25px;
+
+    @media (min-width: 768px) {
+      font-size: var(--font-size-glassdoor);
+    }
+  }
+
+  img:nth-child(3) {
+    transform: rotate(180deg);
+  }
+
+  @media (max-width: 768px) {
+    &.careers-block {
+      >div>div>div>div.col-1-1.col-sm-6-7.col-md-4-5.col-lg-3-5 {
+        flex-wrap: nowrap;
+        flex-direction: row;
+        align-items: flex-start;
+
+        &::before,
+        &::after {
+          font-size: 48px;
+        }
+
+        &::before {
+          margin-right: 4px;
+        }
+
+        &::after {
+          margin-left: 4px;
+        }
+      }
+    }
+
+    .testimonial-quote {
+      max-height: none;
+      font-size: 16px;
+      line-height: 1.4;
+      text-align: center;
+    }
+
+    .careers-block__p {
+      padding: 0 15px;
+    }
+  }
+}
+
+/* Benefits */
+#home-benefits {
+  .careers-card-block__icon {
+    height: 60px;
+    margin-bottom: 20px;
+    background-color: var(--bg-benefits-icons);
+    padding: 1em;
+    border-radius: var(--radius-benefits-icons);
+  }
+}
+
+/* ------------------------ Careers Page ------------------------ */
+
+/* Brands Cards */
+#brands-cards {
+  .careers-cards-block__card {
+    margin: 0;
+
+    section {
+      height: 300px;
+      background-color: transparent;
+      color: #fff;
+      position: relative;
+
+      .frow > .frow {
+        padding-top: 0px;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      width: 50%;
+    }
+    
+    @media (max-width: 600px) {
+      width: 100%;
+    }
+  }
+
+  > div > div > div > section > section > div > div.frow.frow--centered > div {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: var(--radius-panels);
+  }
+
+  > div > div > div > section:nth-child(odd) > section > div > div.frow.frow--centered > div {
+    background-color: var(--brand-a-bg-color);
+  }
+
+  > div > div > div > section:nth-child(even) > section > div > div.frow.frow--centered > div {
+    background-color: var(--brand-b-bg-color);
+  }
+
+  .careers-card-block__content {
+    align-items: center;
+    margin-top: -200px;
+  }
+  
+  .careers-card-block__image {
+    height: 60px;
+    width: auto;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .careers-card-block__h3 {
+    font-size: 2.5rem;
+    color: #fff;
+    margin: 0;
+    text-align: center;
+    z-index: 10;
+  }
+  
+  .external-button {
+    position: absolute;
+    color: transparent !important;
+    background-color: transparent !important;
+    border-width: 0 !important;
+    border-radius: var(--radius-panels);
+    height: 300px;
+    width: 100%;
+    top: 0;
+    left: 0;
+  }
+
+  .external-button:hover {
+    background-color: rgba(0,0,0,0.15) !important;
+  }
+}
+
+#departments-cards {
+  .careers-cards-block__card {
+    margin-top: 0;
+
+    > section {
+      background: var(--departments-cards-bg-color) !important;
+      border-radius: var(--radius-panels);
+      overflow: hidden;
+      box-shadow: var(--box-shadow-panels) !important;
+
+      > .frow {
+        height: 100%;
+      }
+    }
+  }
+
+  .careers-card-block__image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    border-radius: var(--radius-images) var(--radius-images) 0 0 !important;
+  }
+
+  .careers-card-block__content {
+    padding: 2em;
+    gap: 14px;
+  }
+
+  .external-button {
+    width: 100%;
+    box-shadow: var(--box-shadow-buttons) !important;
+  }
+}
+
+#locations-cards {
+  .careers-cards-block__card {
+    margin: 0;
+
+    section {
+      height: 300px;
+      background-color: transparent;
+      color: #fff;
+      position: relative;
+
+      .frow > .frow {
+        padding-top: 0px;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      width: 50%;
+    }
+    
+    @media (max-width: 600px) {
+      width: 100%;
+    }
+  }
+
+  .careers-card-block__content {
+    align-items: center;
+    margin-top: -200px;
+  }
+  
+  .careers-card-block__image {
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .careers-card-block__h3 {
+    font-size: 2.5rem;
+    color: #fff;
+    margin: 0;
+    text-align: center;
+    z-index: 10;
+  }
+  
+  .external-button {
+    position: absolute;
+    color: transparent !important;
+    background-color: rgba(0,0,0,0.45) !important;
+    border-width: 0 !important;
+    border-radius: var(--radius-panels);
+    height: 300px;
+    width: 100%;
+    top: 0;
+    left: 0;
+  }
+
+  .external-button:hover {
+    background-color: rgba(0,0,0,0.25) !important;
+  }
+}
+
+/* Team Testimonials */
+#team-testimonial {
+  padding-bottom: 60px;
+
+  .careers-card-block__h3 {
+    color: var(--testimonial-title-color);
+    font-size: var(--font-size-captions);
+  }
+
+  .careers-card-block__p {
+    margin-top: 2rem;
+  }
+
+  .careers-card-block__content {
+    flex-direction: column-reverse !important;
+  }
+
+  .careers-cards-block__card {
+    padding: 16px 16px 64px;
+  }
+
+  .careers-card-block__icon {
+    width: 50px;
+    margin-right: 25px;
+    margin-top: -13px;
+  }
+
+  >div>div>div {
+    >section {
+      &:not(:last-child) {
+        border-bottom: 1px solid color-mix(in srgb, var(--theme-secondary-color) 85%, var(--theme-primary-color) 15%);
+        border-radius: 0;
+      }
+
+      >section>div>div.col-sm-7-12.col-sm-order-2.col-order-2 {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        flex-direction: row-reverse;
+
+        &::after {
+          content: '“';
+          font-size: 110px;
+          font-family: "GT Walsheim Pro", sans-serif;
+          font-weight: 500;
+          color: var(--quotes-color);
+          text-align: center;
+          margin-right: 1.6rem;
+          margin-top: -1.6rem;
+        }
+      }
+    }
+  }
+
+  @media (min-width: 768px) {
+    .col-sm-7-12 {
+      width: 77%;
+    }
+
+    .col-sm-5-12 {
+      width: 23%;
+    }
+  }
+}
+
+/* ------------------------ About Us Page ------------------------ */
+
+/* Who We Are */
+#who-we-are {
+  .careers-card-block__content {
+    border: 1px solid var(--border-color);
+    padding: 1em;
+    border-radius: 1.6rem;
+    min-height: 300px;
+  }
+
+  .careers-card-block__h3 {
+    padding-top: 1em;
+  }
+}
+
+/* Team Cards */
+#team-cards {
+  .careers-card-block__image {
+    max-width: 200px;
+  }
+
+  .careers-cards-block__card {
+    &:not(:last-of-type) {
+      .careers-card-block__h3 {
+        margin-bottom: 0;
+      }
+    }
+
+    &:last-of-type {
+      .careers-card-block__content {
+        background-color: var(--cta-bg-color);
+        padding: 5rem;
+        border-radius: var(--radius-images) !important;
+      }
+    }
+  }
+
+  .careers-cards-block__cards {
+    justify-content: space-between;
+  }
+
+  .careers-card-block__p {
+    strong {
+      font-weight: var(--font-weight-subheadlines);
+      font-size: var(--font-size-captions);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .col-md-1-3 {
+      width: 30%;
+    }
+  }
+}
+
+#locations-maps {
+  .careers-cards-block__card {
+    margin-top: 0;
+  }
+}
+/* ========================== Neutral Template ========================= */
+
+    </style>
+
+
+    
+
+
+
+
+  
+
+  
+
+  <meta property="og:url" content="https://commonlit.pinpointhq.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Careers at CommonLit">
+<meta property="og:description" content="CommonLit is a nonprofit education technology organization dedicated to ensuring that all students, especially students in Title I schools, graduate with the reading, writing, communication, and problem-solving skills they need to be successful in college and beyond. We envision a world wher...">
+<meta property="og:image" content="https://pinpoint-production.s3.eu-west-2.amazonaws.com/isheemmtv1idc9qk7zszui9q734c?response-content-disposition=inline%3B%20filename%3D%22open_graph.png%22%3B%20filename%2A%3DUTF-8%27%27open_graph.png&amp;response-content-type=image%2Fpng&amp;X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZ72V7A3MWSAEYREG%2F20261201%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20261201T111038Z&amp;X-Amz-Expires=300&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=fcc699dd8c8ae1c4f23e75a569a61909b9e33496810ac7684a78a4b260655778">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@pinpointhq">
+<meta name="twitter:image" content="https://pinpoint-production.s3.eu-west-2.amazonaws.com/isheemmtv1idc9qk7zszui9q734c?response-content-disposition=inline%3B%20filename%3D%22open_graph.png%22%3B%20filename%2A%3DUTF-8%27%27open_graph.png&amp;response-content-type=image%2Fpng&amp;X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZ72V7A3MWSAEYREG%2F20261201%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20261201T111038Z&amp;X-Amz-Expires=300&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=fcc699dd8c8ae1c4f23e75a569a61909b9e33496810ac7684a78a4b260655778">
+
+  <script nonce="fa224fd6e074dfc71270324480e9fb65">
+//<![CDATA[
+
+    window.railsEnv = "production";
+
+//]]>
+</script>
+  
+
+    <link href="https://commonlit.pinpointhq.com/" rel="canonical" />
+</head>
+
+<body dir='auto' class="external-body theme-styled pinpoint-page pinpoint-page--home theme-acme">
+
+  
+
+  
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200..900;1,200..900&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --theme-primary-color: #1f1727;
+      --theme-secondary-color: #f7f4ee;
+      --theme-highlight-color: #413A47;
+      --theme-primary-font-color: #FFFFFF;
+      --theme-secondary-font-color: #1C2121;
+      --theme-highlight-font-color: #FFFFFF;
+      --theme-body-background-color: #FFFFFF;
+      --theme-nav-background-color: var(--theme-primary-color);
+      --theme-footer-background-color: #1f1727;
+      --theme-heading-color: #1f1727;
+      --theme-subheading-color: #1f1727;
+      --theme-body-text-color: #413A47;
+      --theme-button-color: var(--theme-highlight-color);
+      --theme-button-text-color: #FFF;
+      --theme-button-hover-color: #2A2332;
+      --theme-button-text-hover-color: #FFF;
+      --theme-heading-font: "Crimson Pro";
+      --theme-subheading-font: "Open Sans";
+      --theme-body-font: "Open Sans";
+      --theme-nav-font: "Open Sans";
+      --theme-button-font: "Open Sans";
+      --theme-heading-font-weight: 600;
+      --theme-subheading-font-weight: 500;
+      --theme-button-border-radius: 4px;
+      --theme-primary-contrast-color: #FFFFFF;
+      --theme-highlight-contrast-color: #FFFFFF;
+      --theme-footer-contrast-color: #FFFFFF;
+    }
+  </style>
+
+    <style>
+      input,
+      textarea,
+      select {
+        font-family: var(--theme-body-font, inherit);
+      }
+    </style>
+
+  <style>
+    @media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
+      .theme-primary-color-ie-override {
+        color: #1f1727 !important;
+      }
+      .theme-primary-background-color-ie-override {
+        background-color: #1f1727 !important;
+      }
+      .theme-primary-border-color-ie-override {
+        border-color: #1f1727 !important;
+      }
+      .theme-secondary-color-ie-override {
+        color: #f7f4ee !important;
+      }
+      .theme-secondary-background-color-ie-override {
+        background-color: #f7f4ee !important;
+      }
+      .theme-secondary-border-color-ie-override {
+        border-color: #f7f4ee !important;
+      }
+      .theme-highlight-color-ie-override {
+        color: #413A47 !important;
+      }
+      .theme-highlight-background-color-ie-override {
+        background-color: #413A47 !important;
+      }
+      .theme-highlight-border-color-ie-override {
+        border-color: #413A47 !important;
+      }
+    }
+  </style>
+
+
+  <div class="external-content" id="external-content-body">
+
+    
+
+
+    
+
+
+
+
+
+<main class="external-main">
+
+  
+
+  
+    <section class="pinpoint-block pinpoint-block--navigation careers-block careers-navigation-block careers-navigation-block--justified theme-primary-background-color-ie-override" id="nav-solid" style="background: #45585C; --theme-nav-text-color: #fff">
+
+  <div class=" frow frow--gutters frow--justify-between frow--items-center frow--nowrap">
+
+  <div class="careers-navigation-block__menu-section--left">
+    <a style="display: block" href="/">
+
+      <div class="frow frow--items-center frow--gutters">
+
+        <span class="careers-navigation-block__logo-text" style="color: #fff">
+          Careers at
+        </span>
+
+        <div class="hide-at-sm-block"><img alt="CommonLit - Home" style="width: 220.0px; height: 22.9px;" width="220" height="22" src="https://app.pinpointhq.com/rails/active_storage/representations/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCQWIzWmdjPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--082535bfdeef8ce641efab4f38cb426409f8e7f6/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCam9MY21WemFYcGxTU0lQTkRRd0xqQjROakF1TUFZNkJrVlUiLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--a8aaf45d691ceff55bb4ecfcc9bec21f806890fa/CommonLit%20logo.%20Navigates%20back%20to%20CommonLit&#39;s%20homepage.png" /></div><div class="hide-sm-block"><img alt="CommonLit - Home" style="width: 220.0px; height: 22.9px;" width="220" height="22" src="https://app.pinpointhq.com/rails/active_storage/representations/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCQWIzWmdjPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--082535bfdeef8ce641efab4f38cb426409f8e7f6/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCam9MY21WemFYcGxTU0lRTkRRd0xqQjRNVEF3TGpBR09nWkZWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--5fd990b5737f041b8b006e0f6f8b9bd3043c9631/CommonLit%20logo.%20Navigates%20back%20to%20CommonLit&#39;s%20homepage.png" /></div>
+
+      </div>
+
+</a>  </div>
+
+  <div class="careers-navigation-block__menu-section--center">
+
+    <script type="application/json" id="js-react-on-rails-context">{"railsEnv":"production","inMailer":false,"i18nLocale":"en","i18nDefaultLocale":"en","rorVersion":"13.0.2","rorPro":false,"href":"https://commonlit.pinpointhq.com/","location":"/","scheme":"https","host":"commonlit.pinpointhq.com","port":null,"pathname":"/","search":null,"httpAcceptLanguage":"en-US,en;q=0.9","serverSide":false}</script>
+<div class="careers-navigation-overflow-menu" style="color: #fff" id="External::Careerspage::Responsivenavigation-react-component-c3f3be84-d22a-4ea0-bddf-f7f06a117dad"></div>
+      <script type="application/json" class="js-react-on-rails-component" data-component-name="External::Careerspage::Responsivenavigation" data-dom-id="External::Careerspage::Responsivenavigation-react-component-c3f3be84-d22a-4ea0-bddf-f7f06a117dad">{"menuItems":[],"featureFlags":{"job_templates":"enabled"},"companySettings":{"edit_offer_before_send":true,"facebook_advert":false,"bulk_download":false,"move_to_hired_on_offer_acceptance":true,"bulk_email_job_seekers":true,"workflow_automation":true,"job_requisition_management":false,"essential_cookies_only":false,"use_company_from_address":true,"semi_private_comments":false,"additional_statuses":false,"navigation_count_badges":true,"multiple_company_themes":false,"strict_ofccp_compliance":false,"grouped_jobs":true,"move_to_any_job":true,"remove_logo_from_email_template":false,"candidate_job_preferences":false,"automatically_reject_referrals":false,"indeed_feed_stages":false,"variable_sign_off_signatories":true,"react_select_on_external_jobs":false,"monitor_with_rum":false,"restricted_cronofy_oauth_scope":false,"application_national_identifiers":false,"allow_inactive_structures":false,"visible_other_applications":false,"allow_editing_job_requisition_fields":false,"multiple_job_postings":false,"max_applications":false,"group_interviews":false,"create_requisitions_for_existing_jobs":true,"team_rejection_notification":false,"send_pdf_copy_of_application":false,"disable_indeed_feed":false,"disable_linkedin_feed":false,"vonq_v2":true,"redirect_to_custom_subdomain":true,"add_cc_and_bcc_to_email":true,"allow_creating_company_teams":false,"manually_send_offers":false,"private_calendar_events":true,"candidate_details_in_offer_header":false,"show_date_in_offer_header":true,"show_job_seekers_in_all_candidates":false,"talent_pipeline":true,"anonymous_screening":true,"candidate_surveys":true,"task_management":false,"offer_management":true,"referral_management":false,"advanced_reporting":false,"allow_cover_letters":false,"location_city_state":false,"dei_reports":false,"accessible_date_and_phone":false,"internship_programme":false,"stage_visibilities":false,"onboarding_v2":true,"limit_onboarding_to_hired_candidates":false,"personal_details_auto_update":true,"group_assessments":false,"enforce_all_offer_fields_required":false,"custom_job_posting_locations":false,"offer_splitting":false,"download_pdf_application":true,"workflow_automation_v2":true,"disable_cookie_dialog":false,"linkedin_job_postings":true,"talent_pipeline_v2":true,"require_headcount":false,"onboarding_v1":false,"skills":true,"careers_site_builder_v2":false,"extra_monitoring_for_automations":false,"enable_cronofy_event_deletion_tracking":false,"allow_mydata_deletion":true,"edit_sent_offers":false,"scorecard_summary":true,"custom_field_option_labels":false,"position_management":false,"master_job_applications_view":false,"show_all_candidates_index":true,"structured_sections":true,"linkedin_rsc":true,"use_fallback_sign_off_workflows":true,"report_only_csp":false,"basic_consent_management":false,"conditional_custom_fields":true,"allow_bulk_pool":false,"enforce_all_offer_salary_field":false,"allowed_email_suffixes_only_for_internal_jobs":false,"careers_site_form_captchas":false,"premium_workflow_automations":false,"offer_retracted_notification":false,"approval_lists":false,"show_compensation_by_default":true,"recruitment_agencies":true,"can_skip_sign_off_stage":false,"redirect_to_copied_object":false,"redirect_moved_job_to_copied_object":false,"hide_discarded_eq_templates_in_reports":true,"external_recruiters":true,"recruitment_agency_location_matching":false,"onboarding_v2_turbocharger":false,"radius_search":true,"edit_sent_offers_all_fields":false,"manage_communication_preferences":true,"monitor_saml":false,"approval_workflow_logging":false,"alternative_saml_claim_identifier":false,"additional_permissions":false,"integration_plugins":false,"disable_public_hiring_profiles":false,"candidate_custom_fields":false,"indeed_theme_sourcename":false,"postmark_event_monitoring":false,"stage_dates_in_external_application":false,"onboarding_dashboard_stage_step_ownership":true,"onboarding_v2_enforce_job_visibilities":false,"reference_checking":false,"bulk_csv_editing":false,"filled_tab":false,"remove_email_footer":false,"reject_all_other_applications":false,"remove_comp_time_unit_on_offer":false,"sign_off_specificity_v2":true,"always_send_notifications":false,"onboarding_document_templates":true,"referrals_user_notification_defaults":false,"email_open_tracking":false,"email_link_tracking":false,"create_cached_job_and_stage_visibilities":true,"cached_job_and_stage_visibilities":true,"notify_interested_candidates":true,"hide_cv_download":false,"hide_individual_connect":false,"state_filters":true,"offer_packs":false,"disallow_personal_referee_emails":false,"google_analytics_enabled":false,"youtube_cookie_management":false,"restrict_job_visibility":false,"indeed_use_shared_client_id":true,"onboarding_v2_background_check_need_review_opt_out":true,"can_delete_scorecards":false,"reference_checking_review_forms":false,"indeed_disposition_sync":true,"job_posting_address":false,"onboarding_v2_reporting":true,"send_rescheduled_interview_cancellation_events":false,"notify_when_candidates_accept_interview_invites":false,"job_location_in_interview_titles":false,"editable_question_answers":true,"customisable_columns":true,"careers_site_chatbot":false,"careers_page_ai_auditor":false,"clientside_job_posting_filtering":false,"ai_custom_fields":true,"delay_essential_cookie_setting":false,"careers_site_chatbot_voice_prompts":false,"disable_willUpdateUrl":false,"multiple_video_interview_provider_support":true,"instant_impact_client":false,"autofill_offer_fields_from_job_fields":true,"new_workflow_automation_pricing":true,"google_translate_widget":false,"reference_checking_paused":false,"determine_interview_host":false,"experimental_parallel_report_generation":false,"indeed_job_postings_api":true,"willo_pinpoint_video_interviewing":false,"onboarding_process_step_deadlock_handlers":false,"automatic_assignment_to_onboarding_improvements":true,"interview_invite_restriction":false,"include_open_date_on_jobs_page":true,"waypoint_logging":false,"multiple_question_collections":false,"updated_requisitions_cards":false,"onboarding_v2_notification_candidate_messages":false,"approval_workflows_additional_information":true,"onboarding_v2_assigned_step_notifications":false,"onboarding_notify_candidate_on_team_member_stage_completion":false,"onboarding_v2_start_date_change_reasons":true,"display_team_member_stages_in_onboarding_candidate_portal":false,"show_api_keys_once":false,"whitelabelled_certn_centric_background_checks":false,"hybrid_interviews":true,"new_conferencing_provider_ux":false,"marine_cv_parsing":false,"stage_group_visibilities":false,"automatic_sftp_report_encryption":false,"use_planetscale_optimized_candidate_queries":false,"video_interview_willo_paused":false,"inferred_answers":false,"reference_checking_time_based":true,"upsell_reference_checking":false,"zinc_polling_process_onboarding_answers":false,"display_approval_status":true,"cv_redaction":true,"cv_parsing":true,"api_logging":true,"facebook_advert_exclude_instagram":false,"disable_referral_user_notifications":false,"allow_dei_fields_in_bulk_application_upload":false,"merge_attachments_to_pdf":false,"overriding_job_access":true,"candidate_assessment_workflow_automation_trigger":false,"refresh_csrf_token_before_application_submit":false,"pinpoint_checks_paused":false,"onboarding_candidate_viewer_role":false,"wism_cached_onboarding_application":false,"manually_added_candidates_required_questions":false,"use_chunked_report_filtering":false,"onboarding_comment_notification_routing":false,"restrict_onboarding_candidate_comment_visibility":false,"enforce_two_factor_authentication":false,"new_sign_in_page":true,"sign_in_quiet_mode":false,"onboarding_process_validator":false,"ai_notetaker":true,"skip_thanks_for_applying_email":false,"candidate_companion_reporting":false,"indeed_apply_address_questions":false,"notifications_scoped_to_candidate_owners":false,"optimised_comment_queries":false,"use_pluck_candidate_policy_queries":false,"show_all_candidates_count":false,"willo_video_interviewing_early_access":true,"nova_scoring":false,"scim_request_logging":false,"talent_pipeline_index_improvements":false,"editable_talent_pipeline_question_answers":false,"bulk_actions_select_all":false,"upsell_willo_video_interviewing":true,"edit_approved_offer_start_date":false,"activity_feed":true,"indeed_apply_use_job_posting_questions":false,"enable_job_table_view_sorting":true,"linkedin_premium_omit_poster_email":false,"optimised_pdf_export":false,"application_remover_role":false,"ai_notetaker_paused":false,"ai_notetaker_for_intake_notes":true,"ai_notetaker_for_in_person_interviews":false,"ai_careers_site_editor":false,"show_one_way_video_interview_pinpoint_credits_messaging":true,"show_reference_checks_pinpoint_credits_messaging":false,"show_background_checks_pinpoint_credits_messaging":false,"pinpoint_checks_beta":false,"display_certn_cancellation_reasons":true,"assessment_result_column":true,"prevent_duplicate_pinpoint_check_orders":false,"mcp_enabled":false,"requisition_creator_viewer":false,"one_way_video_interviews_beta":false,"hide_sensitive_answers_in_document_request_policy":false,"careers_site_terms_and_conditions":false,"external_api_custom_attribute_eager_loading":false,"editable_marine_cv_question_answers":false,"affinda_v2_models":false,"show_custom_fields_on_interview_page":false,"allow_external_job_postings_without_careers_site":false,"optimised_external_interview_scope":true,"workday_export_candidates":false,"update_job_visibility_workflow_automation_action":false,"onboarding_progress_cache":true,"scope_job_templates_by_structure":false,"nova_candidate_score_paused":false,"platform_copilot":true,"copilot_agents":true,"agent_routines":true,"copilot_access_offer":false,"copilot_redesign":true,"pin_onboarding":true,"pin_user_profile_lookup":false,"onboarding_form_builder":true,"upsell_nova_scoring":false,"uk_rtw_share_code_check":true,"onboarding_activity_drawer":true,"surface_organic_job_posting_errors":true,"use_candidate_visibility_facets":false,"write_candidate_visibility_facets":false,"use_optimised_candidate_filters":false,"exclude_deleted_jobs_from_stage_movements_report":false,"hide_communication_preference_sms_column":false,"advanced_agency_management":false,"agentfit":false,"prevent_copying_existing_requisitions":false,"email_template_videos":true,"manual_pinpoint_checks":true,"pinpoint_check_job_level_consent":false,"unified_candidate_search":false,"all_candidate_lists":false,"job_evaluations":false,"offer_expiry_date_optional":false,"stage_conditions":true,"hide_equality_monitoring_traits_on_application":false,"notetaker_consent_enabled":false,"require_job_application_deadline":false,"send_candidate_email_via_sendgrid":false,"candidate_gap_explanations":true,"platform_copilot_tour":true,"offer_document_templates":true,"candidate_workflow_automations":false,"prevent_hiring_manager_job_visibility":false,"talent_pipeline_manual_add_field_visibility":false,"custom_field_automation_conditions":false,"job_custom_field_filters":true,"uk_right_to_work_phase_2":true,"updated_order_status_logic":true,"ai_fields_management":true,"uk_credit_check":true,"microsoft_teams":true,"zip_recruiter_master_sync":false,"zip_recruiter_master_only":false,"custom_scheduling_labels":true,"chameleon_in_app_guidance":false,"use_application_visibility_es_filter":false,"new_dashboard":false,"create_company_tags":false,"company_tag_reads":false,"onboarding_ai_form_filler":false,"exclude_tagged_workers_from_data_retention":false,"ai_match_score":false,"show_theme_name_on_job_posting":false,"sms_interview_invites":false,"zip_recruiter_disposition_sync":false,"vgroup_marine_cv_preferences":false,"marine_cv_documents_table":false,"marine_cv_hide_answers_in_documents_table":false,"pinpoint_checks_improved_visibility":false,"action_items":false,"employee_dashboard_enabled":true,"agents":false,"scoring_agents":false,"affinda_self_serve_marine_cv":false,"hiring_manager_surveys":true,"onboarding_employment_gap_detection":false,"dbs_update_service":false,"configurable_time_to_fill":false,"capture_time_metric_entries":true,"unified_inbox":false,"platform_company_overview_v2":true,"conditional_requisition_fields":false,"pinpoint_checks_external_api":false,"openai_eu_data_residency":false,"post_hire_checks":false,"pin_application_cards":true,"winter_pins":false,"standard_dbs":false,"onboarding_teams_and_tasks":false,"collect_whatsapp_consent_without_integration":false,"bulk_imports":false,"credit_marketplace_phase_1":false,"use_stage_group_candidate_visibility_facets":false,"candidate_messaging_redesign":false},"enabledLocaleKeys":["en"],"userRoles":null,"onboardingSettings":{"isOnboardingEnabled":false}}</script>
+      
+
+
+  </div>
+
+  <div class="careers-navigation-block__menu-section--right">
+
+      <a class="careers-navigation-block__menu-item" style="color: #fff" href="/?scroll_to=js-careers-jobs-block">View Jobs</a>
+
+  </div>
+
+</div>
+
+
+</section>
+
+
+    <section class="pinpoint-block pinpoint-block--jobs careers-block" id="js-careers-jobs-block">
+
+  <div class="external-content-wrap">
+
+    <div class="careers-block__inner">
+
+      <h2 class="careers-block__h2 text-center">Current Opportunities</h2>
+
+      <div class="careers-block__content pad-b-3">
+
+        <div class="frow frow--gutters frow--gutters-md-2x frow--items-end">
+
+          <div class="col-flex-grow-1">
+
+            <form role="search">
+              <button type="submit" disabled style="display: none" aria-hidden="true"></button>
+              <div id="Shared::Search-react-component-f94787c9-7c31-4b44-b015-79942a155593"></div>
+      <script type="application/json" class="js-react-on-rails-component" data-component-name="Shared::Search" data-dom-id="Shared::Search-react-component-f94787c9-7c31-4b44-b015-79942a155593">{"target":"external:jobs:index:44105","willUpdateUrl":true,"searchPlaceholderText":"Search...","featureFlags":{"job_templates":"enabled"},"companySettings":{"edit_offer_before_send":true,"facebook_advert":false,"bulk_download":false,"move_to_hired_on_offer_acceptance":true,"bulk_email_job_seekers":true,"workflow_automation":true,"job_requisition_management":false,"essential_cookies_only":false,"use_company_from_address":true,"semi_private_comments":false,"additional_statuses":false,"navigation_count_badges":true,"multiple_company_themes":false,"strict_ofccp_compliance":false,"grouped_jobs":true,"move_to_any_job":true,"remove_logo_from_email_template":false,"candidate_job_preferences":false,"automatically_reject_referrals":false,"indeed_feed_stages":false,"variable_sign_off_signatories":true,"react_select_on_external_jobs":false,"monitor_with_rum":false,"restricted_cronofy_oauth_scope":false,"application_national_identifiers":false,"allow_inactive_structures":false,"visible_other_applications":false,"allow_editing_job_requisition_fields":false,"multiple_job_postings":false,"max_applications":false,"group_interviews":false,"create_requisitions_for_existing_jobs":true,"team_rejection_notification":false,"send_pdf_copy_of_application":false,"disable_indeed_feed":false,"disable_linkedin_feed":false,"vonq_v2":true,"redirect_to_custom_subdomain":true,"add_cc_and_bcc_to_email":true,"allow_creating_company_teams":false,"manually_send_offers":false,"private_calendar_events":true,"candidate_details_in_offer_header":false,"show_date_in_offer_header":true,"show_job_seekers_in_all_candidates":false,"talent_pipeline":true,"anonymous_screening":true,"candidate_surveys":true,"task_management":false,"offer_management":true,"referral_management":false,"advanced_reporting":false,"allow_cover_letters":false,"location_city_state":false,"dei_reports":false,"accessible_date_and_phone":false,"internship_programme":false,"stage_visibilities":false,"onboarding_v2":true,"limit_onboarding_to_hired_candidates":false,"personal_details_auto_update":true,"group_assessments":false,"enforce_all_offer_fields_required":false,"custom_job_posting_locations":false,"offer_splitting":false,"download_pdf_application":true,"workflow_automation_v2":true,"disable_cookie_dialog":false,"linkedin_job_postings":true,"talent_pipeline_v2":true,"require_headcount":false,"onboarding_v1":false,"skills":true,"careers_site_builder_v2":false,"extra_monitoring_for_automations":false,"enable_cronofy_event_deletion_tracking":false,"allow_mydata_deletion":true,"edit_sent_offers":false,"scorecard_summary":true,"custom_field_option_labels":false,"position_management":false,"master_job_applications_view":false,"show_all_candidates_index":true,"structured_sections":true,"linkedin_rsc":true,"use_fallback_sign_off_workflows":true,"report_only_csp":false,"basic_consent_management":false,"conditional_custom_fields":true,"allow_bulk_pool":false,"enforce_all_offer_salary_field":false,"allowed_email_suffixes_only_for_internal_jobs":false,"careers_site_form_captchas":false,"premium_workflow_automations":false,"offer_retracted_notification":false,"approval_lists":false,"show_compensation_by_default":true,"recruitment_agencies":true,"can_skip_sign_off_stage":false,"redirect_to_copied_object":false,"redirect_moved_job_to_copied_object":false,"hide_discarded_eq_templates_in_reports":true,"external_recruiters":true,"recruitment_agency_location_matching":false,"onboarding_v2_turbocharger":false,"radius_search":true,"edit_sent_offers_all_fields":false,"manage_communication_preferences":true,"monitor_saml":false,"approval_workflow_logging":false,"alternative_saml_claim_identifier":false,"additional_permissions":false,"integration_plugins":false,"disable_public_hiring_profiles":false,"candidate_custom_fields":false,"indeed_theme_sourcename":false,"postmark_event_monitoring":false,"stage_dates_in_external_application":false,"onboarding_dashboard_stage_step_ownership":true,"onboarding_v2_enforce_job_visibilities":false,"reference_checking":false,"bulk_csv_editing":false,"filled_tab":false,"remove_email_footer":false,"reject_all_other_applications":false,"remove_comp_time_unit_on_offer":false,"sign_off_specificity_v2":true,"always_send_notifications":false,"onboarding_document_templates":true,"referrals_user_notification_defaults":false,"email_open_tracking":false,"email_link_tracking":false,"create_cached_job_and_stage_visibilities":true,"cached_job_and_stage_visibilities":true,"notify_interested_candidates":true,"hide_cv_download":false,"hide_individual_connect":false,"state_filters":true,"offer_packs":false,"disallow_personal_referee_emails":false,"google_analytics_enabled":false,"youtube_cookie_management":false,"restrict_job_visibility":false,"indeed_use_shared_client_id":true,"onboarding_v2_background_check_need_review_opt_out":true,"can_delete_scorecards":false,"reference_checking_review_forms":false,"indeed_disposition_sync":true,"job_posting_address":false,"onboarding_v2_reporting":true,"send_rescheduled_interview_cancellation_events":false,"notify_when_candidates_accept_interview_invites":false,"job_location_in_interview_titles":false,"editable_question_answers":true,"customisable_columns":true,"careers_site_chatbot":false,"careers_page_ai_auditor":false,"clientside_job_posting_filtering":false,"ai_custom_fields":true,"delay_essential_cookie_setting":false,"careers_site_chatbot_voice_prompts":false,"disable_willUpdateUrl":false,"multiple_video_interview_provider_support":true,"instant_impact_client":false,"autofill_offer_fields_from_job_fields":true,"new_workflow_automation_pricing":true,"google_translate_widget":false,"reference_checking_paused":false,"determine_interview_host":false,"experimental_parallel_report_generation":false,"indeed_job_postings_api":true,"willo_pinpoint_video_interviewing":false,"onboarding_process_step_deadlock_handlers":false,"automatic_assignment_to_onboarding_improvements":true,"interview_invite_restriction":false,"include_open_date_on_jobs_page":true,"waypoint_logging":false,"multiple_question_collections":false,"updated_requisitions_cards":false,"onboarding_v2_notification_candidate_messages":false,"approval_workflows_additional_information":true,"onboarding_v2_assigned_step_notifications":false,"onboarding_notify_candidate_on_team_member_stage_completion":false,"onboarding_v2_start_date_change_reasons":true,"display_team_member_stages_in_onboarding_candidate_portal":false,"show_api_keys_once":false,"whitelabelled_certn_centric_background_checks":false,"hybrid_interviews":true,"new_conferencing_provider_ux":false,"marine_cv_parsing":false,"stage_group_visibilities":false,"automatic_sftp_report_encryption":false,"use_planetscale_optimized_candidate_queries":false,"video_interview_willo_paused":false,"inferred_answers":false,"reference_checking_time_based":true,"upsell_reference_checking":false,"zinc_polling_process_onboarding_answers":false,"display_approval_status":true,"cv_redaction":true,"cv_parsing":true,"api_logging":true,"facebook_advert_exclude_instagram":false,"disable_referral_user_notifications":false,"allow_dei_fields_in_bulk_application_upload":false,"merge_attachments_to_pdf":false,"overriding_job_access":true,"candidate_assessment_workflow_automation_trigger":false,"refresh_csrf_token_before_application_submit":false,"pinpoint_checks_paused":false,"onboarding_candidate_viewer_role":false,"wism_cached_onboarding_application":false,"manually_added_candidates_required_questions":false,"use_chunked_report_filtering":false,"onboarding_comment_notification_routing":false,"restrict_onboarding_candidate_comment_visibility":false,"enforce_two_factor_authentication":false,"new_sign_in_page":true,"sign_in_quiet_mode":false,"onboarding_process_validator":false,"ai_notetaker":true,"skip_thanks_for_applying_email":false,"candidate_companion_reporting":false,"indeed_apply_address_questions":false,"notifications_scoped_to_candidate_owners":false,"optimised_comment_queries":false,"use_pluck_candidate_policy_queries":false,"show_all_candidates_count":false,"willo_video_interviewing_early_access":true,"nova_scoring":false,"scim_request_logging":false,"talent_pipeline_index_improvements":false,"editable_talent_pipeline_question_answers":false,"bulk_actions_select_all":false,"upsell_willo_video_interviewing":true,"edit_approved_offer_start_date":false,"activity_feed":true,"indeed_apply_use_job_posting_questions":false,"enable_job_table_view_sorting":true,"linkedin_premium_omit_poster_email":false,"optimised_pdf_export":false,"application_remover_role":false,"ai_notetaker_paused":false,"ai_notetaker_for_intake_notes":true,"ai_notetaker_for_in_person_interviews":false,"ai_careers_site_editor":false,"show_one_way_video_interview_pinpoint_credits_messaging":true,"show_reference_checks_pinpoint_credits_messaging":false,"show_background_checks_pinpoint_credits_messaging":false,"pinpoint_checks_beta":false,"display_certn_cancellation_reasons":true,"assessment_result_column":true,"prevent_duplicate_pinpoint_check_orders":false,"mcp_enabled":false,"requisition_creator_viewer":false,"one_way_video_interviews_beta":false,"hide_sensitive_answers_in_document_request_policy":false,"careers_site_terms_and_conditions":false,"external_api_custom_attribute_eager_loading":false,"editable_marine_cv_question_answers":false,"affinda_v2_models":false,"show_custom_fields_on_interview_page":false,"allow_external_job_postings_without_careers_site":false,"optimised_external_interview_scope":true,"workday_export_candidates":false,"update_job_visibility_workflow_automation_action":false,"onboarding_progress_cache":true,"scope_job_templates_by_structure":false,"nova_candidate_score_paused":false,"platform_copilot":true,"copilot_agents":true,"agent_routines":true,"copilot_access_offer":false,"copilot_redesign":true,"pin_onboarding":true,"pin_user_profile_lookup":false,"onboarding_form_builder":true,"upsell_nova_scoring":false,"uk_rtw_share_code_check":true,"onboarding_activity_drawer":true,"surface_organic_job_posting_errors":true,"use_candidate_visibility_facets":false,"write_candidate_visibility_facets":false,"use_optimised_candidate_filters":false,"exclude_deleted_jobs_from_stage_movements_report":false,"hide_communication_preference_sms_column":false,"advanced_agency_management":false,"agentfit":false,"prevent_copying_existing_requisitions":false,"email_template_videos":true,"manual_pinpoint_checks":true,"pinpoint_check_job_level_consent":false,"unified_candidate_search":false,"all_candidate_lists":false,"job_evaluations":false,"offer_expiry_date_optional":false,"stage_conditions":true,"hide_equality_monitoring_traits_on_application":false,"notetaker_consent_enabled":false,"require_job_application_deadline":false,"send_candidate_email_via_sendgrid":false,"candidate_gap_explanations":true,"platform_copilot_tour":true,"offer_document_templates":true,"candidate_workflow_automations":false,"prevent_hiring_manager_job_visibility":false,"talent_pipeline_manual_add_field_visibility":false,"custom_field_automation_conditions":false,"job_custom_field_filters":true,"uk_right_to_work_phase_2":true,"updated_order_status_logic":true,"ai_fields_management":true,"uk_credit_check":true,"microsoft_teams":true,"zip_recruiter_master_sync":false,"zip_recruiter_master_only":false,"custom_scheduling_labels":true,"chameleon_in_app_guidance":false,"use_application_visibility_es_filter":false,"new_dashboard":false,"create_company_tags":false,"company_tag_reads":false,"onboarding_ai_form_filler":false,"exclude_tagged_workers_from_data_retention":false,"ai_match_score":false,"show_theme_name_on_job_posting":false,"sms_interview_invites":false,"zip_recruiter_disposition_sync":false,"vgroup_marine_cv_preferences":false,"marine_cv_documents_table":false,"marine_cv_hide_answers_in_documents_table":false,"pinpoint_checks_improved_visibility":false,"action_items":false,"employee_dashboard_enabled":true,"agents":false,"scoring_agents":false,"affinda_self_serve_marine_cv":false,"hiring_manager_surveys":true,"onboarding_employment_gap_detection":false,"dbs_update_service":false,"configurable_time_to_fill":false,"capture_time_metric_entries":true,"unified_inbox":false,"platform_company_overview_v2":true,"conditional_requisition_fields":false,"pinpoint_checks_external_api":false,"openai_eu_data_residency":false,"post_hire_checks":false,"pin_application_cards":true,"winter_pins":false,"standard_dbs":false,"onboarding_teams_and_tasks":false,"collect_whatsapp_consent_without_integration":false,"bulk_imports":false,"credit_marketplace_phase_1":false,"use_stage_group_candidate_visibility_facets":false,"candidate_messaging_redesign":false},"enabledLocaleKeys":["en"],"userRoles":null,"onboardingSettings":{"isOnboardingEnabled":false}}</script>
+      
+
+            </form>
+
+          </div>
+
+
+            <div class="col-md-8-12">
+              <div id="External::Filters-react-component-f67147e5-4796-4f0f-8ca0-a56adb47a379"></div>
+      <script type="application/json" class="js-react-on-rails-component" data-component-name="External::Filters" data-dom-id="External::Filters-react-component-f67147e5-4796-4f0f-8ca0-a56adb47a379">{"filters":[{"name":"location","attribute":"location_id","values":[],"items":[{"label":"Remote, USA","value":91028,"country":"US"}],"translations":{"singleItem":"Location","pluralItems":"Locations","allItems":"All Locations"}},{"name":"department","attribute":"department_id","values":[],"items":[{"label":"Academic Ops","value":79817},{"label":"Assessments","value":79815},{"label":"Curriculum \u0026 Supplemental","value":79816},{"label":"Data \u0026 Analytics","value":79812},{"label":"Design","value":79810},{"label":"District Success","value":79806},{"label":"Employee L\u0026D \u0026 Talent","value":79804},{"label":"Engineering","value":78426},{"label":"Evaluation Research","value":79814},{"label":"Finance","value":78427},{"label":"Fundraising","value":79808},{"label":"HR Legal \u0026 Compliance","value":79802},{"label":"Infrastructure \u0026 Comms","value":79805},{"label":"Marketing","value":78428},{"label":"National and State Initiatives","value":86342},{"label":"Operations \u0026 IT","value":79803},{"label":"PD \u0026 Implementation Support","value":79813},{"label":"Product Management","value":79809},{"label":"Sales","value":78431},{"label":"Strategy","value":79811},{"label":"User Support","value":79807}],"translations":{"singleItem":"Department","pluralItems":"Departments","allItems":"All Departments"}},{"name":"division","attribute":"division_id","values":[],"items":[{"label":"Academics","value":17846},{"label":"Engineering","value":17843},{"label":"Fundraising","value":17845},{"label":"Internal Ops","value":17841},{"label":"Partnerships","value":17842},{"label":"Product \u0026 Strategy","value":17844}],"translations":{"singleItem":"Division","pluralItems":"Divisions","allItems":"All Divisions"}}],"isUrlFilterable":true,"target":"external:jobs:index:44105","willUpdateUrl":true,"visible_columns":{"employment_type_column_visible":true,"locations_column_visible":true,"departments_column_visible":true,"divisions_column_visible":true,"requisition_id_column_visible":false,"structure_custom_group_ones_column_visible":true,"workplace_type_column_visible":false,"address_column_visible":null},"featureFlags":{"job_templates":"enabled"},"companySettings":{"edit_offer_before_send":true,"facebook_advert":false,"bulk_download":false,"move_to_hired_on_offer_acceptance":true,"bulk_email_job_seekers":true,"workflow_automation":true,"job_requisition_management":false,"essential_cookies_only":false,"use_company_from_address":true,"semi_private_comments":false,"additional_statuses":false,"navigation_count_badges":true,"multiple_company_themes":false,"strict_ofccp_compliance":false,"grouped_jobs":true,"move_to_any_job":true,"remove_logo_from_email_template":false,"candidate_job_preferences":false,"automatically_reject_referrals":false,"indeed_feed_stages":false,"variable_sign_off_signatories":true,"react_select_on_external_jobs":false,"monitor_with_rum":false,"restricted_cronofy_oauth_scope":false,"application_national_identifiers":false,"allow_inactive_structures":false,"visible_other_applications":false,"allow_editing_job_requisition_fields":false,"multiple_job_postings":false,"max_applications":false,"group_interviews":false,"create_requisitions_for_existing_jobs":true,"team_rejection_notification":false,"send_pdf_copy_of_application":false,"disable_indeed_feed":false,"disable_linkedin_feed":false,"vonq_v2":true,"redirect_to_custom_subdomain":true,"add_cc_and_bcc_to_email":true,"allow_creating_company_teams":false,"manually_send_offers":false,"private_calendar_events":true,"candidate_details_in_offer_header":false,"show_date_in_offer_header":true,"show_job_seekers_in_all_candidates":false,"talent_pipeline":true,"anonymous_screening":true,"candidate_surveys":true,"task_management":false,"offer_management":true,"referral_management":false,"advanced_reporting":false,"allow_cover_letters":false,"location_city_state":false,"dei_reports":false,"accessible_date_and_phone":false,"internship_programme":false,"stage_visibilities":false,"onboarding_v2":true,"limit_onboarding_to_hired_candidates":false,"personal_details_auto_update":true,"group_assessments":false,"enforce_all_offer_fields_required":false,"custom_job_posting_locations":false,"offer_splitting":false,"download_pdf_application":true,"workflow_automation_v2":true,"disable_cookie_dialog":false,"linkedin_job_postings":true,"talent_pipeline_v2":true,"require_headcount":false,"onboarding_v1":false,"skills":true,"careers_site_builder_v2":false,"extra_monitoring_for_automations":false,"enable_cronofy_event_deletion_tracking":false,"allow_mydata_deletion":true,"edit_sent_offers":false,"scorecard_summary":true,"custom_field_option_labels":false,"position_management":false,"master_job_applications_view":false,"show_all_candidates_index":true,"structured_sections":true,"linkedin_rsc":true,"use_fallback_sign_off_workflows":true,"report_only_csp":false,"basic_consent_management":false,"conditional_custom_fields":true,"allow_bulk_pool":false,"enforce_all_offer_salary_field":false,"allowed_email_suffixes_only_for_internal_jobs":false,"careers_site_form_captchas":false,"premium_workflow_automations":false,"offer_retracted_notification":false,"approval_lists":false,"show_compensation_by_default":true,"recruitment_agencies":true,"can_skip_sign_off_stage":false,"redirect_to_copied_object":false,"redirect_moved_job_to_copied_object":false,"hide_discarded_eq_templates_in_reports":true,"external_recruiters":true,"recruitment_agency_location_matching":false,"onboarding_v2_turbocharger":false,"radius_search":true,"edit_sent_offers_all_fields":false,"manage_communication_preferences":true,"monitor_saml":false,"approval_workflow_logging":false,"alternative_saml_claim_identifier":false,"additional_permissions":false,"integration_plugins":false,"disable_public_hiring_profiles":false,"candidate_custom_fields":false,"indeed_theme_sourcename":false,"postmark_event_monitoring":false,"stage_dates_in_external_application":false,"onboarding_dashboard_stage_step_ownership":true,"onboarding_v2_enforce_job_visibilities":false,"reference_checking":false,"bulk_csv_editing":false,"filled_tab":false,"remove_email_footer":false,"reject_all_other_applications":false,"remove_comp_time_unit_on_offer":false,"sign_off_specificity_v2":true,"always_send_notifications":false,"onboarding_document_templates":true,"referrals_user_notification_defaults":false,"email_open_tracking":false,"email_link_tracking":false,"create_cached_job_and_stage_visibilities":true,"cached_job_and_stage_visibilities":true,"notify_interested_candidates":true,"hide_cv_download":false,"hide_individual_connect":false,"state_filters":true,"offer_packs":false,"disallow_personal_referee_emails":false,"google_analytics_enabled":false,"youtube_cookie_management":false,"restrict_job_visibility":false,"indeed_use_shared_client_id":true,"onboarding_v2_background_check_need_review_opt_out":true,"can_delete_scorecards":false,"reference_checking_review_forms":false,"indeed_disposition_sync":true,"job_posting_address":false,"onboarding_v2_reporting":true,"send_rescheduled_interview_cancellation_events":false,"notify_when_candidates_accept_interview_invites":false,"job_location_in_interview_titles":false,"editable_question_answers":true,"customisable_columns":true,"careers_site_chatbot":false,"careers_page_ai_auditor":false,"clientside_job_posting_filtering":false,"ai_custom_fields":true,"delay_essential_cookie_setting":false,"careers_site_chatbot_voice_prompts":false,"disable_willUpdateUrl":false,"multiple_video_interview_provider_support":true,"instant_impact_client":false,"autofill_offer_fields_from_job_fields":true,"new_workflow_automation_pricing":true,"google_translate_widget":false,"reference_checking_paused":false,"determine_interview_host":false,"experimental_parallel_report_generation":false,"indeed_job_postings_api":true,"willo_pinpoint_video_interviewing":false,"onboarding_process_step_deadlock_handlers":false,"automatic_assignment_to_onboarding_improvements":true,"interview_invite_restriction":false,"include_open_date_on_jobs_page":true,"waypoint_logging":false,"multiple_question_collections":false,"updated_requisitions_cards":false,"onboarding_v2_notification_candidate_messages":false,"approval_workflows_additional_information":true,"onboarding_v2_assigned_step_notifications":false,"onboarding_notify_candidate_on_team_member_stage_completion":false,"onboarding_v2_start_date_change_reasons":true,"display_team_member_stages_in_onboarding_candidate_portal":false,"show_api_keys_once":false,"whitelabelled_certn_centric_background_checks":false,"hybrid_interviews":true,"new_conferencing_provider_ux":false,"marine_cv_parsing":false,"stage_group_visibilities":false,"automatic_sftp_report_encryption":false,"use_planetscale_optimized_candidate_queries":false,"video_interview_willo_paused":false,"inferred_answers":false,"reference_checking_time_based":true,"upsell_reference_checking":false,"zinc_polling_process_onboarding_answers":false,"display_approval_status":true,"cv_redaction":true,"cv_parsing":true,"api_logging":true,"facebook_advert_exclude_instagram":false,"disable_referral_user_notifications":false,"allow_dei_fields_in_bulk_application_upload":false,"merge_attachments_to_pdf":false,"overriding_job_access":true,"candidate_assessment_workflow_automation_trigger":false,"refresh_csrf_token_before_application_submit":false,"pinpoint_checks_paused":false,"onboarding_candidate_viewer_role":false,"wism_cached_onboarding_application":false,"manually_added_candidates_required_questions":false,"use_chunked_report_filtering":false,"onboarding_comment_notification_routing":false,"restrict_onboarding_candidate_comment_visibility":false,"enforce_two_factor_authentication":false,"new_sign_in_page":true,"sign_in_quiet_mode":false,"onboarding_process_validator":false,"ai_notetaker":true,"skip_thanks_for_applying_email":false,"candidate_companion_reporting":false,"indeed_apply_address_questions":false,"notifications_scoped_to_candidate_owners":false,"optimised_comment_queries":false,"use_pluck_candidate_policy_queries":false,"show_all_candidates_count":false,"willo_video_interviewing_early_access":true,"nova_scoring":false,"scim_request_logging":false,"talent_pipeline_index_improvements":false,"editable_talent_pipeline_question_answers":false,"bulk_actions_select_all":false,"upsell_willo_video_interviewing":true,"edit_approved_offer_start_date":false,"activity_feed":true,"indeed_apply_use_job_posting_questions":false,"enable_job_table_view_sorting":true,"linkedin_premium_omit_poster_email":false,"optimised_pdf_export":false,"application_remover_role":false,"ai_notetaker_paused":false,"ai_notetaker_for_intake_notes":true,"ai_notetaker_for_in_person_interviews":false,"ai_careers_site_editor":false,"show_one_way_video_interview_pinpoint_credits_messaging":true,"show_reference_checks_pinpoint_credits_messaging":false,"show_background_checks_pinpoint_credits_messaging":false,"pinpoint_checks_beta":false,"display_certn_cancellation_reasons":true,"assessment_result_column":true,"prevent_duplicate_pinpoint_check_orders":false,"mcp_enabled":false,"requisition_creator_viewer":false,"one_way_video_interviews_beta":false,"hide_sensitive_answers_in_document_request_policy":false,"careers_site_terms_and_conditions":false,"external_api_custom_attribute_eager_loading":false,"editable_marine_cv_question_answers":false,"affinda_v2_models":false,"show_custom_fields_on_interview_page":false,"allow_external_job_postings_without_careers_site":false,"optimised_external_interview_scope":true,"workday_export_candidates":false,"update_job_visibility_workflow_automation_action":false,"onboarding_progress_cache":true,"scope_job_templates_by_structure":false,"nova_candidate_score_paused":false,"platform_copilot":true,"copilot_agents":true,"agent_routines":true,"copilot_access_offer":false,"copilot_redesign":true,"pin_onboarding":true,"pin_user_profile_lookup":false,"onboarding_form_builder":true,"upsell_nova_scoring":false,"uk_rtw_share_code_check":true,"onboarding_activity_drawer":true,"surface_organic_job_posting_errors":true,"use_candidate_visibility_facets":false,"write_candidate_visibility_facets":false,"use_optimised_candidate_filters":false,"exclude_deleted_jobs_from_stage_movements_report":false,"hide_communication_preference_sms_column":false,"advanced_agency_management":false,"agentfit":false,"prevent_copying_existing_requisitions":false,"email_template_videos":true,"manual_pinpoint_checks":true,"pinpoint_check_job_level_consent":false,"unified_candidate_search":false,"all_candidate_lists":false,"job_evaluations":false,"offer_expiry_date_optional":false,"stage_conditions":true,"hide_equality_monitoring_traits_on_application":false,"notetaker_consent_enabled":false,"require_job_application_deadline":false,"send_candidate_email_via_sendgrid":false,"candidate_gap_explanations":true,"platform_copilot_tour":true,"offer_document_templates":true,"candidate_workflow_automations":false,"prevent_hiring_manager_job_visibility":false,"talent_pipeline_manual_add_field_visibility":false,"custom_field_automation_conditions":false,"job_custom_field_filters":true,"uk_right_to_work_phase_2":true,"updated_order_status_logic":true,"ai_fields_management":true,"uk_credit_check":true,"microsoft_teams":true,"zip_recruiter_master_sync":false,"zip_recruiter_master_only":false,"custom_scheduling_labels":true,"chameleon_in_app_guidance":false,"use_application_visibility_es_filter":false,"new_dashboard":false,"create_company_tags":false,"company_tag_reads":false,"onboarding_ai_form_filler":false,"exclude_tagged_workers_from_data_retention":false,"ai_match_score":false,"show_theme_name_on_job_posting":false,"sms_interview_invites":false,"zip_recruiter_disposition_sync":false,"vgroup_marine_cv_preferences":false,"marine_cv_documents_table":false,"marine_cv_hide_answers_in_documents_table":false,"pinpoint_checks_improved_visibility":false,"action_items":false,"employee_dashboard_enabled":true,"agents":false,"scoring_agents":false,"affinda_self_serve_marine_cv":false,"hiring_manager_surveys":true,"onboarding_employment_gap_detection":false,"dbs_update_service":false,"configurable_time_to_fill":false,"capture_time_metric_entries":true,"unified_inbox":false,"platform_company_overview_v2":true,"conditional_requisition_fields":false,"pinpoint_checks_external_api":false,"openai_eu_data_residency":false,"post_hire_checks":false,"pin_application_cards":true,"winter_pins":false,"standard_dbs":false,"onboarding_teams_and_tasks":false,"collect_whatsapp_consent_without_integration":false,"bulk_imports":false,"credit_marketplace_phase_1":false,"use_stage_group_candidate_visibility_facets":false,"candidate_messaging_redesign":false},"enabledLocaleKeys":["en"],"userRoles":null,"onboardingSettings":{"isOnboardingEnabled":false}}</script>
+      
+
+
+            </div>
+
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <div id="External::Jobs-react-component-48e87ee0-cf3a-4511-b374-17e719130950"></div>
+      <script type="application/json" class="js-react-on-rails-component" data-component-name="External::Jobs" data-dom-id="External::Jobs-react-component-48e87ee0-cf3a-4511-b374-17e719130950">{"additionalColumns":[],"url":"/postings.json","target":"external:jobs:index:44105","translations":{"job_title":"Job Title","department":"Department","division":"Division","requisition_id":"Requisition ID","structure_custom_group_one":"Custom","location":"Location","employment_type":"Employment Type","no_positions":"There are currently no positions advertised.","no_opportunities":"There are currently no opportunities based on your filters. Please try again, or register your interest.","workplace_type":"Workplace Type"},"structures":[{"key":"location","keyPlural":"locations","name":"Location","namePlural":"Locations","nameAccessor":"locationName","columnVisibilityAccessor":"locationsColumnVisible"},{"key":"department","keyPlural":"departments","name":"Department","namePlural":"Departments","nameAccessor":"departmentName","columnVisibilityAccessor":"departmentsColumnVisible"},{"key":"division","keyPlural":"divisions","name":"Division","namePlural":"Divisions","nameAccessor":"divisionName","columnVisibilityAccessor":"divisionsColumnVisible"}],"visible_columns":{"employment_type_column_visible":true,"locations_column_visible":true,"departments_column_visible":true,"divisions_column_visible":true,"requisition_id_column_visible":false,"structure_custom_group_ones_column_visible":true,"workplace_type_column_visible":false,"address_column_visible":null},"showPagination":false,"pageSize":null,"excludeFilters":[{"attribute":"exclude_division_id","values":[]},{"attribute":"exclude_location_id","values":[]},{"attribute":"exclude_department_id","values":[]}],"featureFlags":{"job_templates":"enabled"},"companySettings":{"edit_offer_before_send":true,"facebook_advert":false,"bulk_download":false,"move_to_hired_on_offer_acceptance":true,"bulk_email_job_seekers":true,"workflow_automation":true,"job_requisition_management":false,"essential_cookies_only":false,"use_company_from_address":true,"semi_private_comments":false,"additional_statuses":false,"navigation_count_badges":true,"multiple_company_themes":false,"strict_ofccp_compliance":false,"grouped_jobs":true,"move_to_any_job":true,"remove_logo_from_email_template":false,"candidate_job_preferences":false,"automatically_reject_referrals":false,"indeed_feed_stages":false,"variable_sign_off_signatories":true,"react_select_on_external_jobs":false,"monitor_with_rum":false,"restricted_cronofy_oauth_scope":false,"application_national_identifiers":false,"allow_inactive_structures":false,"visible_other_applications":false,"allow_editing_job_requisition_fields":false,"multiple_job_postings":false,"max_applications":false,"group_interviews":false,"create_requisitions_for_existing_jobs":true,"team_rejection_notification":false,"send_pdf_copy_of_application":false,"disable_indeed_feed":false,"disable_linkedin_feed":false,"vonq_v2":true,"redirect_to_custom_subdomain":true,"add_cc_and_bcc_to_email":true,"allow_creating_company_teams":false,"manually_send_offers":false,"private_calendar_events":true,"candidate_details_in_offer_header":false,"show_date_in_offer_header":true,"show_job_seekers_in_all_candidates":false,"talent_pipeline":true,"anonymous_screening":true,"candidate_surveys":true,"task_management":false,"offer_management":true,"referral_management":false,"advanced_reporting":false,"allow_cover_letters":false,"location_city_state":false,"dei_reports":false,"accessible_date_and_phone":false,"internship_programme":false,"stage_visibilities":false,"onboarding_v2":true,"limit_onboarding_to_hired_candidates":false,"personal_details_auto_update":true,"group_assessments":false,"enforce_all_offer_fields_required":false,"custom_job_posting_locations":false,"offer_splitting":false,"download_pdf_application":true,"workflow_automation_v2":true,"disable_cookie_dialog":false,"linkedin_job_postings":true,"talent_pipeline_v2":true,"require_headcount":false,"onboarding_v1":false,"skills":true,"careers_site_builder_v2":false,"extra_monitoring_for_automations":false,"enable_cronofy_event_deletion_tracking":false,"allow_mydata_deletion":true,"edit_sent_offers":false,"scorecard_summary":true,"custom_field_option_labels":false,"position_management":false,"master_job_applications_view":false,"show_all_candidates_index":true,"structured_sections":true,"linkedin_rsc":true,"use_fallback_sign_off_workflows":true,"report_only_csp":false,"basic_consent_management":false,"conditional_custom_fields":true,"allow_bulk_pool":false,"enforce_all_offer_salary_field":false,"allowed_email_suffixes_only_for_internal_jobs":false,"careers_site_form_captchas":false,"premium_workflow_automations":false,"offer_retracted_notification":false,"approval_lists":false,"show_compensation_by_default":true,"recruitment_agencies":true,"can_skip_sign_off_stage":false,"redirect_to_copied_object":false,"redirect_moved_job_to_copied_object":false,"hide_discarded_eq_templates_in_reports":true,"external_recruiters":true,"recruitment_agency_location_matching":false,"onboarding_v2_turbocharger":false,"radius_search":true,"edit_sent_offers_all_fields":false,"manage_communication_preferences":true,"monitor_saml":false,"approval_workflow_logging":false,"alternative_saml_claim_identifier":false,"additional_permissions":false,"integration_plugins":false,"disable_public_hiring_profiles":false,"candidate_custom_fields":false,"indeed_theme_sourcename":false,"postmark_event_monitoring":false,"stage_dates_in_external_application":false,"onboarding_dashboard_stage_step_ownership":true,"onboarding_v2_enforce_job_visibilities":false,"reference_checking":false,"bulk_csv_editing":false,"filled_tab":false,"remove_email_footer":false,"reject_all_other_applications":false,"remove_comp_time_unit_on_offer":false,"sign_off_specificity_v2":true,"always_send_notifications":false,"onboarding_document_templates":true,"referrals_user_notification_defaults":false,"email_open_tracking":false,"email_link_tracking":false,"create_cached_job_and_stage_visibilities":true,"cached_job_and_stage_visibilities":true,"notify_interested_candidates":true,"hide_cv_download":false,"hide_individual_connect":false,"state_filters":true,"offer_packs":false,"disallow_personal_referee_emails":false,"google_analytics_enabled":false,"youtube_cookie_management":false,"restrict_job_visibility":false,"indeed_use_shared_client_id":true,"onboarding_v2_background_check_need_review_opt_out":true,"can_delete_scorecards":false,"reference_checking_review_forms":false,"indeed_disposition_sync":true,"job_posting_address":false,"onboarding_v2_reporting":true,"send_rescheduled_interview_cancellation_events":false,"notify_when_candidates_accept_interview_invites":false,"job_location_in_interview_titles":false,"editable_question_answers":true,"customisable_columns":true,"careers_site_chatbot":false,"careers_page_ai_auditor":false,"clientside_job_posting_filtering":false,"ai_custom_fields":true,"delay_essential_cookie_setting":false,"careers_site_chatbot_voice_prompts":false,"disable_willUpdateUrl":false,"multiple_video_interview_provider_support":true,"instant_impact_client":false,"autofill_offer_fields_from_job_fields":true,"new_workflow_automation_pricing":true,"google_translate_widget":false,"reference_checking_paused":false,"determine_interview_host":false,"experimental_parallel_report_generation":false,"indeed_job_postings_api":true,"willo_pinpoint_video_interviewing":false,"onboarding_process_step_deadlock_handlers":false,"automatic_assignment_to_onboarding_improvements":true,"interview_invite_restriction":false,"include_open_date_on_jobs_page":true,"waypoint_logging":false,"multiple_question_collections":false,"updated_requisitions_cards":false,"onboarding_v2_notification_candidate_messages":false,"approval_workflows_additional_information":true,"onboarding_v2_assigned_step_notifications":false,"onboarding_notify_candidate_on_team_member_stage_completion":false,"onboarding_v2_start_date_change_reasons":true,"display_team_member_stages_in_onboarding_candidate_portal":false,"show_api_keys_once":false,"whitelabelled_certn_centric_background_checks":false,"hybrid_interviews":true,"new_conferencing_provider_ux":false,"marine_cv_parsing":false,"stage_group_visibilities":false,"automatic_sftp_report_encryption":false,"use_planetscale_optimized_candidate_queries":false,"video_interview_willo_paused":false,"inferred_answers":false,"reference_checking_time_based":true,"upsell_reference_checking":false,"zinc_polling_process_onboarding_answers":false,"display_approval_status":true,"cv_redaction":true,"cv_parsing":true,"api_logging":true,"facebook_advert_exclude_instagram":false,"disable_referral_user_notifications":false,"allow_dei_fields_in_bulk_application_upload":false,"merge_attachments_to_pdf":false,"overriding_job_access":true,"candidate_assessment_workflow_automation_trigger":false,"refresh_csrf_token_before_application_submit":false,"pinpoint_checks_paused":false,"onboarding_candidate_viewer_role":false,"wism_cached_onboarding_application":false,"manually_added_candidates_required_questions":false,"use_chunked_report_filtering":false,"onboarding_comment_notification_routing":false,"restrict_onboarding_candidate_comment_visibility":false,"enforce_two_factor_authentication":false,"new_sign_in_page":true,"sign_in_quiet_mode":false,"onboarding_process_validator":false,"ai_notetaker":true,"skip_thanks_for_applying_email":false,"candidate_companion_reporting":false,"indeed_apply_address_questions":false,"notifications_scoped_to_candidate_owners":false,"optimised_comment_queries":false,"use_pluck_candidate_policy_queries":false,"show_all_candidates_count":false,"willo_video_interviewing_early_access":true,"nova_scoring":false,"scim_request_logging":false,"talent_pipeline_index_improvements":false,"editable_talent_pipeline_question_answers":false,"bulk_actions_select_all":false,"upsell_willo_video_interviewing":true,"edit_approved_offer_start_date":false,"activity_feed":true,"indeed_apply_use_job_posting_questions":false,"enable_job_table_view_sorting":true,"linkedin_premium_omit_poster_email":false,"optimised_pdf_export":false,"application_remover_role":false,"ai_notetaker_paused":false,"ai_notetaker_for_intake_notes":true,"ai_notetaker_for_in_person_interviews":false,"ai_careers_site_editor":false,"show_one_way_video_interview_pinpoint_credits_messaging":true,"show_reference_checks_pinpoint_credits_messaging":false,"show_background_checks_pinpoint_credits_messaging":false,"pinpoint_checks_beta":false,"display_certn_cancellation_reasons":true,"assessment_result_column":true,"prevent_duplicate_pinpoint_check_orders":false,"mcp_enabled":false,"requisition_creator_viewer":false,"one_way_video_interviews_beta":false,"hide_sensitive_answers_in_document_request_policy":false,"careers_site_terms_and_conditions":false,"external_api_custom_attribute_eager_loading":false,"editable_marine_cv_question_answers":false,"affinda_v2_models":false,"show_custom_fields_on_interview_page":false,"allow_external_job_postings_without_careers_site":false,"optimised_external_interview_scope":true,"workday_export_candidates":false,"update_job_visibility_workflow_automation_action":false,"onboarding_progress_cache":true,"scope_job_templates_by_structure":false,"nova_candidate_score_paused":false,"platform_copilot":true,"copilot_agents":true,"agent_routines":true,"copilot_access_offer":false,"copilot_redesign":true,"pin_onboarding":true,"pin_user_profile_lookup":false,"onboarding_form_builder":true,"upsell_nova_scoring":false,"uk_rtw_share_code_check":true,"onboarding_activity_drawer":true,"surface_organic_job_posting_errors":true,"use_candidate_visibility_facets":false,"write_candidate_visibility_facets":false,"use_optimised_candidate_filters":false,"exclude_deleted_jobs_from_stage_movements_report":false,"hide_communication_preference_sms_column":false,"advanced_agency_management":false,"agentfit":false,"prevent_copying_existing_requisitions":false,"email_template_videos":true,"manual_pinpoint_checks":true,"pinpoint_check_job_level_consent":false,"unified_candidate_search":false,"all_candidate_lists":false,"job_evaluations":false,"offer_expiry_date_optional":false,"stage_conditions":true,"hide_equality_monitoring_traits_on_application":false,"notetaker_consent_enabled":false,"require_job_application_deadline":false,"send_candidate_email_via_sendgrid":false,"candidate_gap_explanations":true,"platform_copilot_tour":true,"offer_document_templates":true,"candidate_workflow_automations":false,"prevent_hiring_manager_job_visibility":false,"talent_pipeline_manual_add_field_visibility":false,"custom_field_automation_conditions":false,"job_custom_field_filters":true,"uk_right_to_work_phase_2":true,"updated_order_status_logic":true,"ai_fields_management":true,"uk_credit_check":true,"microsoft_teams":true,"zip_recruiter_master_sync":false,"zip_recruiter_master_only":false,"custom_scheduling_labels":true,"chameleon_in_app_guidance":false,"use_application_visibility_es_filter":false,"new_dashboard":false,"create_company_tags":false,"company_tag_reads":false,"onboarding_ai_form_filler":false,"exclude_tagged_workers_from_data_retention":false,"ai_match_score":false,"show_theme_name_on_job_posting":false,"sms_interview_invites":false,"zip_recruiter_disposition_sync":false,"vgroup_marine_cv_preferences":false,"marine_cv_documents_table":false,"marine_cv_hide_answers_in_documents_table":false,"pinpoint_checks_improved_visibility":false,"action_items":false,"employee_dashboard_enabled":true,"agents":false,"scoring_agents":false,"affinda_self_serve_marine_cv":false,"hiring_manager_surveys":true,"onboarding_employment_gap_detection":false,"dbs_update_service":false,"configurable_time_to_fill":false,"capture_time_metric_entries":true,"unified_inbox":false,"platform_company_overview_v2":true,"conditional_requisition_fields":false,"pinpoint_checks_external_api":false,"openai_eu_data_residency":false,"post_hire_checks":false,"pin_application_cards":true,"winter_pins":false,"standard_dbs":false,"onboarding_teams_and_tasks":false,"collect_whatsapp_consent_without_integration":false,"bulk_imports":false,"credit_marketplace_phase_1":false,"use_stage_group_candidate_visibility_facets":false,"candidate_messaging_redesign":false},"enabledLocaleKeys":["en"],"userRoles":null,"onboardingSettings":{"isOnboardingEnabled":false}}</script>
+      
+
+
+    <div class="external-content-wrap">
+
+  <div class="careers-block__inner">
+
+    <div class="careers-block__content">
+
+      <div class="frow frow--centered-column">
+
+        <div class="col-md-3-5">
+
+          <p class="careers-block__text text-center mar-t-5 mar-sm-t-10 mar-b-4">
+
+            Don&#39;t worry if you don&#39;t see any roles you want to apply for now. Register your interest to allow us to contact you when a suitable role meeting your criteria comes along.
+
+          </p>
+
+        </div>
+
+        <a class="external-button external-button--theme-primary theme-primary-background-color-ie-override theme-primary-border-color-ie-override" href="/register-your-interest/new">Register Your Interest</a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+</section>
+
+
+    <section class="pinpoint-block pinpoint-block--call-to-action careers-block careers-call-to-action-block careers-call-to-action-block--text-align-left careers-call-to-action-block--title-align-left">
+  <div class="external-content-wrap">
+    <div class="careers-block__inner">
+      <div class="careers-call-to-action-block__inner"
+           style="background-color: #F2F2F5; border-radius: 16px">
+        <div class="frow frow--align-items-center frow--justify-content-center frow--row">
+
+            <div class="col-md-2-5 mar-b-2 careers-call-to-action-block__title-block frow frow--column-start">
+              <h3 class="careers-block__h3 mar-a-0 text-left" style="color: #413a47">Can’t find the role you&#39;re looking for?</h3>
+            </div>
+
+            <div class="careers-call-to-action-block__line-separator careers-call-to-action-block__line-separator-vertical"
+                 style="background-color: #dddbda; width: 1px; margin-left: 70px; margin-right: 70px; align-self: stretch">
+            </div>
+            <div class="careers-call-to-action-block__line-separator careers-call-to-action-block__line-separator-none" style="background-color: #dddbda">
+            </div>
+
+            <div class="col-md-2-5 careers-call-to-action-block__text-block frow frow--column-start col-md-3-5
+              careers-call-to-action-block__text-block-horizontal"
+                 style="color: #57515c">
+              <div class="careers-call-to-action-block__trix external-panel text-left"><div>Don't worry if you don't see any roles you want to apply for now. Register your interest to allow us to contact you when a suitable role meeting your criteria comes along.</div></div>
+                <a class="external-button external-button--theme-highlight" href="https://commonlit.pinpointhq.com/register-your-interest/new">Register your interest</a>
+            </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+</main>
+
+
+  </div>
+
+    <footer class="external-footer theme-secondary-background-color-ie-override" id="external-content-footer">
+
+  <div class="external-content-wrap">
+
+
+    <div class="external-footer__content">
+
+      <div class="frow frow--justify-between frow--items-sm-center frow--direction-column frow--row-sm frow--gutters-3x">
+
+        <div>
+
+          <div class="frow frow--items-sm-center frow--direction-column frow--row-sm frow--gutters-2x">
+
+
+              <a class="external-footer__link" target="_blank" href="https://commonlit.org">
+
+                CommonLit
+
+</a>
+
+            <a class="external-footer__link" target="_blank" href="/themes/14531/privacy_policy">
+              Privacy Policy
+</a>
+
+              <a class='external-footer__link' data-cc="show-preferencesModal" aria-label="View cookie settings" tabindex="0" role="button">
+                Cookies
+              </a>
+
+            <div class="frow frow--gutters frow--items-center social-icons-wrapper">
+              
+              
+              <a class="external-footer__link" href="https://www.linkedin.com/company/commonlit-inc" target="_blank" title="CommonLit&#39;s LinkedIn page." style="margin-right: 5px;"><img alt="LinkedIn" src="https://d2n5ied94mazop.cloudfront.net/packs/static/logos/external/linkedin_logo-172c7742971459a27d41.svg" /></a>
+              
+              
+              
+            </div>
+
+          </div>
+
+        </div>
+
+        <a class="frow frow--direction-column frow--items-sm-start external-footer__link" target="_blank" href="https://www.pinpointhq.com">
+          <span>Powered by</span>
+          <svg id="footer-logotype" width="80" height="21" viewBox="0 0 80 21" xmlns="http://www.w3.org/2000/svg">
+            <g>
+            <path id="Vector" d="M15.8914 3.70433C16.1744 3.69783 16.4492 3.6076 16.681 3.44504C16.9127 3.28248 17.0912 3.05488 17.1937 2.79099C17.2962 2.52709 17.3182 2.23874 17.257 1.96234C17.1957 1.68594 17.0539 1.43389 16.8495 1.23802C16.6451 1.04215 16.3872 0.911241 16.1085 0.86183C15.8297 0.812419 15.5425 0.846719 15.2833 0.960399C15.024 1.07408 14.8042 1.26205 14.6517 1.50055C14.4992 1.73906 14.4207 2.01742 14.4263 2.30047C14.4284 2.48943 14.4681 2.67608 14.5433 2.84948C14.6184 3.02287 14.7274 3.17953 14.8638 3.31028C15.0003 3.44102 15.1614 3.54322 15.3379 3.61088C15.5143 3.67855 15.7025 3.71032 15.8914 3.70433Z" />
+            <path id="Vector_2" d="M17.3239 14.0622V5.08398H13.198V5.12479L14.4509 6.18586C14.6427 6.33685 14.6631 6.39807 14.6631 6.67558V14.0622C14.6787 14.1521 14.6668 14.2446 14.6289 14.3276C14.591 14.4106 14.529 14.4803 14.4509 14.5274L13.198 15.4416V15.4824H18.8216V15.4416L17.5688 14.5274C17.4846 14.485 17.4158 14.4174 17.3719 14.334C17.328 14.2506 17.3113 14.1556 17.3239 14.0622Z" />
+            <path id="Vector_3" d="M59.0195 14.0622V5.08398H54.8691V5.12479L56.122 6.18586C56.3138 6.33685 56.3342 6.39807 56.3342 6.67558V14.0622C56.3498 14.1521 56.3379 14.2446 56.3 14.3276C56.2622 14.4106 56.2001 14.4803 56.122 14.5274L54.8691 15.4579V15.4987H60.4928V15.4579L59.244 14.5438C59.1602 14.4978 59.0932 14.4264 59.0529 14.3398C59.0125 14.2531 59.0008 14.1559 59.0195 14.0622Z" />
+            <path id="Vector_4" d="M57.5789 3.70433C57.8619 3.69783 58.1367 3.6076 58.3685 3.44504C58.6002 3.28248 58.7787 3.05488 58.8812 2.79099C58.9837 2.52709 59.0057 2.23874 58.9445 1.96234C58.8832 1.68594 58.7414 1.43389 58.537 1.23802C58.3326 1.04215 58.0747 0.911241 57.796 0.86183C57.5172 0.812419 57.23 0.846719 56.9708 0.960399C56.7115 1.07408 56.4917 1.26205 56.3392 1.50055C56.1867 1.73906 56.1082 2.01742 56.1138 2.30047C56.1164 2.48927 56.1566 2.67566 56.2319 2.8488C56.3072 3.02194 56.4162 3.17838 56.5525 3.30902C56.6889 3.43965 56.8498 3.54188 57.026 3.60974C57.2022 3.67761 57.3901 3.70976 57.5789 3.70433Z" />
+            <path id="Vector_5" d="M80.0001 5.49188V5.11235H77.176V1.61084H77.1352L73.1685 5.49188H74.5029V13.0458C74.5029 14.8088 75.3722 15.6781 76.9842 15.6781C77.6736 15.7216 78.3535 15.4999 78.8846 15.0583C79.4158 14.6167 79.7579 13.9887 79.8409 13.3029L79.8001 13.2825C79.6839 13.5795 79.4832 13.836 79.2228 14.0202C78.9624 14.2044 78.6538 14.3083 78.335 14.3191C77.5923 14.3191 77.1678 13.7682 77.1678 12.8132V5.49188H80.0001Z" />
+            <path id="Vector_6" d="M4.81559 13.654V0.594727H0V0.639618L1.6324 1.78638C1.71924 1.82476 1.78998 1.89222 1.83244 1.97714C1.87489 2.06205 1.88642 2.15912 1.86502 2.25161V13.858C1.88642 13.9505 1.87489 14.0476 1.83244 14.1325C1.78998 14.2174 1.71924 14.2849 1.6324 14.3232L0 15.47V15.5108H7.40295V15.47L5.04821 14.2457C4.81559 14.0621 4.81559 13.9723 4.81559 13.654Z" />
+            <path id="Vector_7" d="M6.83161 0.594727H5.7583C7.76208 0.594727 9.12105 2.35772 9.12105 5.15729C9.12105 8.14867 7.57843 9.82597 5.7583 9.82597H6.42759C9.73728 9.82597 12.2634 8.23437 12.2634 5.11648C12.2634 1.81903 9.78218 0.594727 6.83161 0.594727Z" />
+            <path id="Vector_8" d="M23.6169 14.0622V5.08398H19.4788V5.12479L20.7316 6.18586C20.9234 6.33685 20.9438 6.39807 20.9438 6.67558V14.0622C20.9594 14.1521 20.9475 14.2446 20.9097 14.3276C20.8718 14.4106 20.8097 14.4803 20.7316 14.5274L19.4788 15.4416V15.4824H25.1024V15.4416L23.8536 14.5438C23.768 14.4992 23.6989 14.4284 23.6563 14.3418C23.6137 14.2552 23.5999 14.1572 23.6169 14.0622Z" />
+            <path id="Vector_9" d="M29.9179 14.0622C29.9179 12.3645 29.9587 10.4138 29.9587 9.2466C29.9587 6.31644 28.8569 4.91665 26.8613 4.91665C26.4359 4.90095 26.0119 4.97332 25.6158 5.12923C25.2197 5.28513 24.8601 5.5212 24.5596 5.82264C26.8082 5.82264 27.2857 7.54891 27.2857 9.83835C27.2857 10.7729 27.2245 13.85 27.2245 14.0826C27.2306 14.1739 27.2094 14.2649 27.1636 14.3441C27.1178 14.4233 27.0495 14.4872 26.9674 14.5274L25.7798 15.4416V15.4824H31.4034V15.4416L30.1506 14.5274C30.0687 14.4832 30.0024 14.4148 29.9608 14.3315C29.9192 14.2483 29.9042 14.1542 29.9179 14.0622Z" />
+            <path id="Vector_10" d="M35.562 18.7881V5.10449H31.4238V5.1453L32.6767 6.20636C32.8685 6.35736 32.8889 6.41857 32.8889 6.69608V18.9146C32.9042 19.0051 32.8922 19.0981 32.8544 19.1817C32.8166 19.2653 32.7547 19.3357 32.6767 19.3839L31.4238 20.294V20.3389H37.6433V20.294L35.8803 19.2778C35.6069 19.1268 35.562 19.0656 35.562 18.7881Z" />
+            <path id="Vector_11" d="M38.8104 4.9327C38.3792 4.91884 37.95 4.99806 37.5521 5.16496C37.1542 5.33187 36.797 5.58253 36.5046 5.8999C38.892 5.8999 39.7368 7.70779 39.7368 10.189C39.7368 13.2457 38.6757 15.1924 36.5046 15.1924C37.0583 15.5401 37.7041 15.7122 38.3574 15.6862C40.8427 15.6862 42.6017 13.5028 42.6017 10.0421C42.6262 6.96913 41.1407 4.9327 38.8104 4.9327Z" />
+            <path id="Vector_12" d="M65.5044 14.0622V5.08398H61.3662V5.12479L62.6191 6.18586C62.8109 6.33685 62.8313 6.39807 62.8313 6.67558V14.0622C62.8469 14.1521 62.835 14.2446 62.7971 14.3276C62.7592 14.4106 62.6972 14.4803 62.6191 14.5274L61.3662 15.4416V15.4824H66.9898V15.4416L65.7411 14.5274C65.6588 14.4833 65.5921 14.4151 65.5498 14.3319C65.5074 14.2488 65.4916 14.1546 65.5044 14.0622Z" />
+            <path id="Vector_13" d="M71.8054 14.0622C71.8299 12.3645 71.8503 10.4138 71.8503 9.2466C71.8503 6.31644 70.7444 4.91665 68.7529 4.91665C68.3275 4.90095 67.9035 4.97332 67.5074 5.12923C67.1113 5.28513 66.7517 5.5212 66.4512 5.82264C68.6998 5.82264 69.1773 7.54891 69.1773 9.83835C69.1773 10.7729 69.112 13.85 69.112 14.0826C69.119 14.1735 69.0987 14.2645 69.0536 14.3437C69.0085 14.423 68.9407 14.487 68.859 14.5274L67.6714 15.4416V15.4824H73.295V15.4416L72.0421 14.5274C71.9599 14.4833 71.8932 14.4151 71.8509 14.3319C71.8085 14.2488 71.7927 14.1546 71.8054 14.0622Z" />
+            <path id="Vector_14" d="M47.1151 10.3036C47.1151 6.91229 47.7273 5.25132 48.723 4.96973C45.9194 5.16153 44.0789 7.01023 44.0789 10.3036C44.0789 13.597 45.9112 15.4457 48.723 15.6334C47.7191 15.3559 47.1151 13.699 47.1151 10.3036Z" />
+            <path id="Vector_15" d="M49.6619 4.96973C50.6576 5.25132 51.2698 6.91229 51.2698 10.3036C51.2698 13.699 50.6617 15.3559 49.6619 15.6334C52.4737 15.4457 54.302 13.5929 54.302 10.3036C54.302 7.01431 52.4655 5.16153 49.6619 4.96973Z" />
+            </g>
+          </svg>
+</a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  </div>
+
+</footer>
+
+
+  
+
+
+
+
+
+
+
+    
+
+
+
+</body>

@@ -1,0 +1,2367 @@
+URL: https://careers.hireology.com/ppdirect
+FINAL: https://www.plannedparenthood.org/planned-parenthood-direct/careers
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="preload" href="/static/build/web-components.esm.20b8b34efc69.js" as="script" crossorigin="anonymous" />
+  <link rel="preload" href="/static/build/web-components.762347a52226.css" as="style" />
+  <meta charset="utf-8">
+  
+  
+
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+
+  
+
+  
+
+  
+  <script>
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+  "event": "dataLayer_initialized",
+  "siteEnvironment": "PROD",
+  "language": "English",
+  "cmsTemplateType": null,
+  "pageTier": null,
+  "pageType": "Affiliate Page",
+  "topic": null,
+  "subTopic": null,
+  "pageCategoryLevel1": "C3 Affiliate Page",
+  "pageCategoryLevel2": null,
+  "pageCategoryLevel3": null,
+  "pageCategoryLevel4": null,
+  "pageCategoryLevel5": null,
+  "pageCategoryLevel6": null,
+  "numberOfSearchResults": null,
+  "searchResultsType": null,
+  "affiliateId": 558500000,
+  "affiliateName": "Planned Parenthood Direct",
+  "facilityId": null,
+  "healthCenterName": null,
+  "healthCenterServicePage": null,
+  "referring_search_widget": null
+});
+  </script>
+
+  
+   
+
+  
+
+  
+  <title>
+    Careers
+    | Planned Parenthood Direct
+  </title>
+  <meta name="description" content="">
+  
+  
+
+  
+
+  
+    <link rel="canonical" href="https://www.plannedparenthood.org/planned-parenthood-direct/careers"/>
+  
+
+  
+  
+  <link rel="alternate" href="https://www.plannedparenthood.org/planned-parenthood-direct/careers" hreflang="en" />
+  
+  <link rel="alternate" href="https://www.plannedparenthood.org/es/planned-parenthood-direct" hreflang="es" />
+  
+
+  
+  
+  <meta name="fb:app_id" property="fb:app_id" content="no-facebook-app-id-set" />
+  <meta name="og:url" property="og:url" content="https://www.plannedparenthood.org/planned-parenthood-direct/careers"/>
+  <meta name="og:title" property="og:title" content="Careers"/>
+  <meta name="og:description" property="og:description" content=""/>
+  
+    
+  
+  
+
+  
+
+  
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="Planned Parenthood">
+  <meta name="twitter:title" content="Careers">
+  <meta name="twitter:description" content="">
+  
+    
+  
+  
+
+  
+    
+
+  
+
+  
+  
+
+
+  
+
+  
+  
+
+
+  
+  
+  <link rel="stylesheet" href="/static/css/ppfa.5161b63578c1.css"/>
+  
+  
+  <link rel="stylesheet" href="/static/build/web-components.762347a52226.css"></link>
+  <link rel="preconnect" href="https://cdn.fonts.net">
+  
+   
+  
+  
+
+
+  
+    
+
+    <script>
+    window.pageConfig = {
+      
+      staticURL: "/static/",
+      mediaURL: "/uploads/",
+      language: "en",
+      logLevel: "error",
+      siteName: "Planned Parenthood",
+
+      
+
+      
+      taggingApiURL: "/_tagged-content",
+      ipLocationURL: "/_ip-location",
+      glossaryWordURL: "/_glossary-word",
+      getCareSuggestURL: "/_get-care-suggest",
+      voteFormURL: "/_vote-forms-submit",
+      dateTimeURL: "/_datetime",
+      facilityOpeningHoursURL: "/_facility-opening-hours",
+
+      apiDataDefaults: {
+        language: "en",
+        pageTags: []
+      },
+
+      aaToolDefaults: {
+        vicinityLimit: 60,
+        
+        copy: {}
+        
+      },
+
+      
+      i18n_strings: {
+        'location_search': 'Use Current Location',
+        'state': 'State',
+        'cities': 'Cities',
+        'location_search_fail': 'There was a problem finding your location. Please enter your zip, city, or state.',
+        'location_search_progress': 'Finding your location...',
+        'location_search_submitting': 'Location found.'
+      }
+    };
+    </script>
+  
+
+  
+  
+
+
+<link rel="shortcut icon" href="/static/assets/favicons/blue-pp-favicon.7c9d85c916e0.ico" type="image/x-icon"/>
+<link rel="icon" href="/static/assets/favicons/blue-pp-favicon.7c9d85c916e0.ico" type="image/x-icon"/>
+
+
+<link rel="apple-touch-icon" href="/static/assets/favicons/blue-pp-favicon.19574a0cbf8f.png"/>
+
+
+
+<meta name="msapplication-TileColor" content="#00286E"/>
+<meta name="msapplication-TileImage" content="/static/assets/favicons/metro-white-144.45a86b7de9ad.png"/>
+
+
+<link rel="mask-icon" href="/static/assets/favicons/safari-pinned-tab.ae3b60cf3d2e.svg" color="#00286E"/>
+
+
+
+  
+    
+
+
+
+
+
+
+
+
+  
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+  
+  
+
+
+  
+
+  
+  
+
+  
+    
+      <script
+        type="text/plain"
+        data-category="analytics"
+        src="https://try.abtasty.com/4a5beb0972e219edcff0400029191b52.js"
+      ></script>
+    
+  
+</head>
+<body
+  data-site-id="2"
+  data-site-domain="www.plannedparenthood.org"
+  data-site-language="en"
+  data-page-path="/planned-parenthood-direct/careers"
+  data-page-num="1"
+  data-affiliate="yes"
+  data-affiliate-internalid="558500000"
+  class=" theme-blue theme-c3"
+>
+
+<script type="module" src="/static/build/web-components.esm.20b8b34efc69.js"></script>
+<script nomodule src="/static/build/web-components.5f0633fd4be0.js"></script>
+<script src="/static/js/ppDirect.bundle.54a90087304e.js"></script>
+
+
+
+
+
+
+  <!-- Accessibility Skip Links -->
+  <a class="show-on-focus" href="#site-main">Go to Content</a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="page-wrap">
+
+
+  
+
+  
+  <header
+    class="site-header
+      has-utility-nav
+      "
+
+    id="site-header"
+    data-section-name="header">
+
+    
+
+    
+
+    
+
+
+    
+
+    
+      
+
+
+
+
+
+
+<div class="site-utility">
+  <div class="site-utility-inner">
+    <nav aria-label="Site utility">
+      <ul>
+        
+        
+        <li class="site-parent-link">
+          <a href="/" rel="external">
+            
+
+
+
+
+  
+  <svg class="icon " aria-hidden="true">
+    
+    <use xlink:href="/static/icons/sprite.1d585ec9e2de.svg#arrow-left"></use>
+  </svg>
+
+
+            
+              <span>Back to PlannedParenthood.org</span>
+            
+          </a>
+        </li>
+        
+      </ul>
+    </nav>
+    
+    <ul>
+      
+
+
+
+
+<li>
+  
+    
+    <a
+    href="/es/planned-parenthood-direct"
+    class="site-language-toggler-desktop"
+    data-language-toggler
+    lang="es"
+    aria-label="Cambiar el idioma del sitio a español">
+      <img
+      src="/static/assets/img/language.svg"
+      alt="Language toggle icon" />
+      Espa&ntilde;ol
+    </a>
+    
+  
+</li>
+
+    </ul>
+  </div>
+</div>
+    
+
+    
+    <div class="site-header-outer-wrapper">
+      <div class="site-header-wrapper">
+
+        
+        
+        <a
+          href="/planned-parenthood-direct"
+          class="site-logo top-level-nav-link"
+          data-logo="PPFA">
+            <svg viewBox="0 0 500 500" class="icon">
+              <title>Planned Parenthood</title>
+              <use xlink:href="/static/icons/sprite.1d585ec9e2de.svg#pp-mark"></use>
+            </svg>
+            <span class="site-logo-name" data-test="site-logo-name">
+              
+                Planned<br>Parenthood<br>Direct
+              
+            </span>
+        </a>
+        
+
+        
+        
+          
+
+
+
+
+
+
+
+<nav class="site-nav" id="site-nav" aria-label="Main Navigation">
+  <ul>
+    
+      
+
+
+
+
+<li class="
+           ">
+  <a class="top-level-nav-link "
+     href="https://www.ppdirect.app/home"
+     rel="
+          external noreferrer noopener"
+     
+     
+     data-object="top navigation menu"
+     data-header-category="Get Care Online"
+     >
+    <span>Get Care Online</span>
+    
+  </a>
+
+  
+</li>
+
+
+
+
+
+
+<li class="
+           ">
+  <a class="top-level-nav-link "
+     href="https://www.plannedparenthooddirect.shop/"
+     rel="
+          external noreferrer noopener"
+     
+     
+     data-object="top navigation menu"
+     data-header-category="Shop"
+     >
+    <span>Shop</span>
+    
+  </a>
+
+  
+</li>
+
+
+
+
+
+
+<li class="
+           ">
+  <a class="top-level-nav-link "
+     href="/planned-parenthood-direct/spot-on-period-tracker"
+     rel="
+          "
+     
+     
+     data-object="top navigation menu"
+     data-header-category="Spot On"
+     >
+    <span>Spot On</span>
+    
+  </a>
+
+  
+</li>
+
+
+
+
+
+
+<li class="
+           ">
+  <a class="top-level-nav-link "
+     href="/planned-parenthood-direct/careers"
+     rel="
+          "
+     
+     aria-current="page"
+     data-object="top navigation menu"
+     data-header-category="Careers"
+     >
+    <span>Careers</span>
+    
+  </a>
+
+  
+</li>
+
+ 
+    
+
+    
+    <li class="has-full-width-menu has-search">
+      <button type="button" class="site-search-button top-level-nav-link" aria-expanded="false" aria-controls="SearchDesktopDropdown">
+        <svg class="icon" aria-hidden="true">
+          <title>Open Search</title>
+          <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/static/icons/sprite.svg#search-heavy"></use>
+        </svg>
+        <span class="site-search-button-label">Search</span>
+      </button>
+      
+      <div class="full-width-menu" id="SearchDesktopDropdown">
+        <div class="full-width-menu-wrap">
+          <form action="/search" method="GET" class="site-search min-margin" id="site-search" novalidate="">
+            <div class="search-field-wrap">
+              <pp-input variant="borderless" placeholder="What are you looking for?" submit-on-enter="true" input-type="search" name="q" class="site-search-field" id="site-search-field" aria-invalid="false" maxlength="300" required="" identifier="navSearchInput"></pp-input>
+              <button type="submit" class="button site-search-find-button " aria-label=Search>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path d="M12.9647 7.63994C12.9647 10.9413 10.3271 13.5899 7.10737 13.5899C3.88764 13.5899 1.25 10.9413 1.25 7.63994C1.25 4.33854 3.88764 1.68994 7.10737 1.68994C10.3271 1.68994 12.9647 4.33854 12.9647 7.63994Z" stroke="white" stroke-width="2.5"/>
+                  <path d="M13.0876 11.1817L12.2095 10.2921L10.4532 12.0713L11.3313 12.9609L13.0876 11.1817ZM15.1219 16.8009C15.6069 17.2922 16.3932 17.2922 16.8782 16.8009C17.3632 16.3096 17.3632 15.513 16.8782 15.0217L15.1219 16.8009ZM11.3313 12.9609L15.1219 16.8009L16.8782 15.0217L13.0876 11.1817L11.3313 12.9609Z" fill="white"/>
+                </svg>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </li>
+
+    
+    
+
+    
+      
+      <li class="button-nav">
+        <a href="https://www.weareplannedparenthood.org/onlineactions/cOJVhOyrzkq4uBcxVekXFA2?sourceid=1000065&amp;affiliateID=0558500000&amp;affName=Planned+Parenthood+Direct&refwidget=Historic_Donate_Button" class="top-level-nav-link pp-button__primary button" data-header-category="Donate" data-donation-cta="historic donate button">
+          <span>
+            Donate
+          </span>
+        </a>
+      </li>
+    
+    
+
+    <li class="close-on-tap-out"></li>
+  </ul>
+</nav>
+
+        
+
+          
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+  
+
+
+
+
+<a class="mobile-nav-donate pp-button__primary"
+href="https://www.weareplannedparenthood.org/onlineactions/cOJVhOyrzkq4uBcxVekXFA2?sourceid=1000065&amp;affiliateID=0558500000&amp;affName=Planned+Parenthood+Direct"
+data-header-category="Donate">
+  
+    Donate
+  
+</a>
+
+
+          <button
+            type="button"
+            class="site-header-toggler hamburger hamburger-new hamburger--slider"
+            data-toggle="mobileHamburgerMenu"
+            aria-controls="mobileHamburgerMenu"
+            aria-expanded="false"
+            aria-label="Open Menu"
+            data-mobile-icon
+            data-section-name="navigation-open"
+            data-object="top navigation hamburger"
+            >
+              <span class="hamburger-box">
+                <span class="hamburger-inner"></span>
+              </span>
+          </button>
+      </div>
+    </div>
+    
+
+    
+    
+        
+
+<nav class="hamburger-menu-nav" aria-label="Main Navigation" id="mobileHamburgerMenu">
+  <ul class="site-drawer-nav-list">
+    
+    <li class="site-parent-link">
+      <a href="/" rel="external">
+        
+
+
+
+
+  
+  <svg class="icon " aria-hidden="true">
+    
+    <use xlink:href="/static/icons/sprite.1d585ec9e2de.svg#arrow-left"></use>
+  </svg>
+
+
+        
+          <span>Back to Planned Parenthood</span>
+        
+      </a>
+    </li>
+    
+    
+      
+        
+
+
+
+
+
+
+  
+
+
+<li>
+  <a class=" mobile-menu-item"
+     href="https://www.ppdirect.app/home"
+     rel="
+          external noreferrer"
+     
+     
+     data-header-category=""
+     data-header-subcategory="Get Care Online"
+     data-section-name="header"
+     data-object="top navigation hamburger"
+     ><span>Get Care Online</span></a>
+</li>
+
+
+
+
+
+
+
+
+
+
+  
+
+
+<li>
+  <a class=" mobile-menu-item"
+     href="https://www.plannedparenthooddirect.shop/"
+     rel="
+          external noreferrer"
+     
+     
+     data-header-category=""
+     data-header-subcategory="Shop"
+     data-section-name="header"
+     data-object="top navigation hamburger"
+     ><span>Shop</span></a>
+</li>
+
+
+
+
+
+
+
+
+
+
+  
+
+
+<li>
+  <a class=" mobile-menu-item"
+     href="/planned-parenthood-direct/spot-on-period-tracker"
+     rel="
+          "
+     
+     
+     data-header-category=""
+     data-header-subcategory="Spot On"
+     data-section-name="header"
+     data-object="top navigation hamburger"
+     ><span>Spot On</span></a>
+</li>
+
+
+
+
+
+
+
+
+
+
+  
+
+
+<li>
+  <a class=" mobile-menu-item"
+     href="/planned-parenthood-direct/careers"
+     rel="
+          "
+     
+     aria-current="page"
+     data-header-category=""
+     data-header-subcategory="Careers"
+     data-section-name="header"
+     data-object="top navigation hamburger"
+     ><span>Careers</span></a>
+</li>
+
+
+
+
+      
+    
+
+    <li class="has-mobile-submenu">
+      
+
+<div class="mobile-search-form" id="SearchMobileDropdown">
+  <form action="/search"
+        method="GET"
+        class="site-search min-margin"
+        id="mobile-site-search"
+        novalidate>
+    <label class="mobile-search-label" tabindex="-1" aria-hidden="true">
+      <svg class="icon">
+        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/static/icons/sprite.svg#search-heavy"></use>
+      </svg>
+      <span class="site-search-button-label">Search</span>
+    </label>
+    <div class="search-field-wrap ">
+      <pp-input input-type="search" name="q"
+        variant="borderless"
+        class="site-search-field"
+        id="site-search-field"
+        aria-invalid="false"
+        aria-label="Search"
+        maxlength="300"
+        required>
+      </pp-input>
+        <button
+          type="submit"
+          class="button site-search-find-button"
+          aria-label="Find"
+          data-section-name="header"
+          data-header-category="sitesearch"
+          data-object="top navigation hamburger">
+          <svg class="icon">
+            <title>Find</title>
+            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/static/icons/sprite.svg#search-heavy"></use>
+          </svg>
+        </button>
+    </div>
+  </form>
+</div>
+
+    </li>
+  </ul>
+
+  
+    
+
+
+
+
+<div class="site-language-block">
+    
+        <a
+            href="/es/planned-parenthood-direct"
+            class="site-language-toggler-mobile"
+            aria-label="Cambiar el idioma del sitio a español"
+            data-section-name="header"
+            data-header-category="language button"
+            data-language="espanol"
+            data-language-toggler
+            data-object="top navigation hamburger"
+            >
+        <img
+                tabindex="-1"
+                aria-hidden="true"
+                src="/static/assets/img/language.svg"
+                alt="Language toggle icon" />
+        Espa&ntilde;ol</a>
+    
+</div>
+  
+</nav>
+
+    
+  </header>
+  
+
+  
+  
+  <main class="site-main" id="site-main">
+    
+    
+
+    
+      
+        
+          
+<div class=" pp-breadcrumbs-wrapper     ">
+  <pp-breadcrumb
+    items='[
+    
+        
+            
+                { "label": "Planned Parenthood Direct", "href": "/planned-parenthood-direct", "ariaLabel": "Go to Planned Parenthood Direct" },
+            
+            
+                
+                    
+                        { "mobileLabel": "Back to Planned Parenthood Direct", "href": "/planned-parenthood-direct", "ariaLabel": "Back to Planned Parenthood Direct" },
+                    
+                
+            
+        
+            
+                
+                    { "label": "Careers", "href": "/planned-parenthood-direct/careers", "ariaLabel": "Go to Careers" }
+                
+            
+            
+                
+            
+        
+    
+    
+]'
+  ></pp-breadcrumb>
+</div>
+
+        
+      
+    
+
+    
+
+
+
+<div
+  class="text
+    text-icon
+    theme-neutral
+    
+    
+    "
+  data-module-name="Careers"
+  data-section-name="Careers"
+  data-plugin-counter="1"
+  
+  data-component-name="text + icon"
+  data-component-type="text"
+  
+>
+  <div class="text-wrapper">
+    <header class="text-header">
+      
+        <h1 class="text-heading">Careers</h1>
+      
+
+      <p><span><span><span><span><span><span>If you're looking to work for a mission-driven company that's bringing the legacy of a renowned health care organization further into the digital realm, here's your chance. Planned Parenthood Direct provides access to sexual and reproductive health care from the convenience of an app.</span></span></span></span></span></span></p>
+      
+    </header>
+    <div
+      class="text-content">
+      
+        
+            
+                
+
+
+
+
+  
+  <svg class="icon icon-item-icon" aria-hidden="true">
+    
+    <use xlink:href="/static/icons/sprite.1d585ec9e2de.svg#suitcase"></use>
+  </svg>
+
+
+            
+        
+      
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+<div
+  class="snapshot-tiles theme-accent"
+  data-module-name="Open Roles"
+  data-section-name="Open Roles"
+  data-component-name="snapshot tiles"
+  data-component-type="tiles"
+  >
+  
+  <header class="tile-header">
+    <h2 class="tile-heading font-heading-lg">Open Roles</h2>
+  </header>
+  
+
+  <div class="tiles-col-wrap" role="list">
+    
+      
+
+
+
+
+<section
+  class="tile expand-target"
+  data-tile-name="Partner Operations & Success Manager" role="listitem">
+  <div class="tile-content" data-expand-target>
+    <div>
+    
+      
+        <h3 class="font-heading-sm text-black"><strong>Partner Operations & Success Manager</strong></h3>
+      
+
+      
+      <div class="font-body-md-default text-black">
+        <p>We're looking for someone to run the data-driven operations, implementations, and partnerships that enable Planned Parenthood affiliates to deliver care through the PPDirect app. The right candidate will be an organized problem solver who turns information into action plans.</p>
+      </div>
+      
+    </div>
+    
+    <div class="tile-footer">
+      
+
+
+    <pp-button
+        variant="primary"
+        rel=" external noreferrer"
+        href="https://careers.hireology.com/ppdirect/2941898/description"
+        data-cta-button-name="Apply"
+        inner-aria-label="Apply button,  "
+        
+        
+        data-cmslink="true"
+        data-interstitial-text="">
+        Apply
+    </pp-button>
+
+    </div>
+    
+
+  </div>
+</section>
+
+    
+  </div>
+
+  
+
+</div>
+
+
+
+
+
+
+<div
+  class="text
+    split
+    text-image
+    theme-neutral
+    
+    
+    
+    "
+  data-plugin-counter="3"
+  data-module-name="Benefits and Perks"
+  data-section-name="Benefits and Perks"
+  data-component-name="text + image"
+  data-component-type="text"
+  data-module-type="None"
+  
+  >
+  <div class="text-wrapper">
+    <header class="text-header single " id=d7363142-1e1e-4e3e-9aa2-e00384335560>
+      
+        
+          <h2 class="text-heading font-heading-md">Benefits and Perks</h2>
+        
+      
+      <div class="ppfa-typography">
+        <ul>	<li><span><span><span><span><span><span>Competitive salary</span></span></span></span></span></span></li>	<li><span><span><span><span><span><span>Medical, dental, FSA, HSA, and vision insurance</span></span></span></span></span></span></li>	<li><span><span><span><span><span><span>Professional development</span></span></span></span></span></span></li>	<li><span><span><span><span><span><span>Educational benefits</span></span></span></span></span></span></li>	<li><span><span><span><span><span><span>401K match</span></span></span></span></span></span></li>	<li><span><span><span><span><span><span>Parental leave</span></span></span></span></span></span></li>	<li><span><span><span><span><span><span>Inclusive team culture</span></span></span></span></span></span></li>	<li><span><span><span><span><span><span>Wellness programs</span></span></span></span></span></span></li></ul>
+<p><em><span><span><span><span><span><span>No recruiters. Must have U.S. work authorization.</span></span></span></span></span></span></em></p>
+      </div>
+      
+    </header>
+    <section class="text-content"
+    >
+      
+      <img
+        src="/uploads/filer_public_thumbnails/filer_public/d8/bf/d8bfbd79-641c-477a-893d-8f24403d3108/careers_page_photo_-_rounded.png__800x600_subsampling-2.png"
+        alt=""
+        data-lazy-interchange="
+        
+        [/uploads/filer_public_thumbnails/filer_public/d8/bf/d8bfbd79-641c-477a-893d-8f24403d3108/careers_page_photo_-_rounded.png__800x600_subsampling-2.png, small],
+        [/uploads/filer_public_thumbnails/filer_public/d8/bf/d8bfbd79-641c-477a-893d-8f24403d3108/careers_page_photo_-_rounded.png__1200x900_subsampling-2.png, small_retina],
+        
+        [/uploads/filer_public_thumbnails/filer_public/d8/bf/d8bfbd79-641c-477a-893d-8f24403d3108/careers_page_photo_-_rounded.png__1200x900_subsampling-2.png, medium],
+        [/uploads/filer_public_thumbnails/filer_public/d8/bf/d8bfbd79-641c-477a-893d-8f24403d3108/careers_page_photo_-_rounded.png__1200x900_subsampling-2.png, medium_retina],
+        [/uploads/filer_public_thumbnails/filer_public/d8/bf/d8bfbd79-641c-477a-893d-8f24403d3108/careers_page_photo_-_rounded.png__800x600_subsampling-2.png, large],
+        [/uploads/filer_public_thumbnails/filer_public/d8/bf/d8bfbd79-641c-477a-893d-8f24403d3108/careers_page_photo_-_rounded.png__800x600_subsampling-2.png, large_retina]">
+      
+    </section>
+  </div>
+</div>
+
+<script>
+  // Reorder elements in list.
+  document.addEventListener("DOMContentLoaded", () => {
+    const header = document.getElementById("d7363142-1e1e-4e3e-9aa2-e00384335560");
+    const isCheckmarks = 'False'.toLowerCase() === 'true';
+
+    if (!header || !header.classList.contains("double")) return;
+
+    const ul = header.querySelector("ul");
+    const ol = header.querySelector("ol");
+    if (!ul && !ol) return;
+
+    function splitListItems(list) {
+      const items = Array.from(list.querySelectorAll("li"));
+      const half = Math.ceil(items.length / 2);
+      return [items.slice(0, half), items.slice(half)];
+    }
+    
+    if(ul) {
+      const [column1, column2] = splitListItems(ul);
+      const orderedItems = [];
+
+      for (let i = 0; i < Math.max(column1.length, column2.length); i++) {
+        if (column1[i]) orderedItems.push(column1[i]);
+        if (column2[i]) orderedItems.push(column2[i]);
+      }
+
+      ul.innerHTML = "";
+      orderedItems.forEach(item => {
+        if(!isCheckmarks) {
+          item.style.listStyleType = "disc";
+        }
+        return ul.appendChild(item)
+      });
+    }
+
+    if (ol) {
+      const [column1Items, column2Items] = splitListItems(ol);
+      const orderedItems = [];
+
+      ol.innerHTML = "";
+
+      const column1 = document.createElement('div');
+      const column2 = document.createElement('div');
+
+      column1Items.forEach((item, i) => {
+        item.insertAdjacentHTML('afterbegin', `<span>${i + 1}. </span>`);
+        column1.appendChild(item);
+      });
+
+      column2Items.forEach((item, i) => {
+        item.insertAdjacentHTML('afterbegin', `<span>${i + 1 + column1Items.length}. </span>`);
+        column2.appendChild(item);
+      });
+
+      ol.appendChild(column1);
+      ol.appendChild(column2);
+    }
+  })   
+</script>
+
+
+<div
+  class="ribbon-new theme-inverse "
+  role="region"
+  aria-label="Download the PPDirect app"
+  data-module-name="Download our app and get birth control, UTI treatment, emergency contraception (ella), and the abortion pill (available in select states) now through your phone."
+  data-section-name="Download our app and get birth control, UTI treatment, emergency contraception (ella), and the abortion pill (available in select states) now through your phone."
+  data-component-name="ribbon with action button"
+  data-component-type="ribbon"
+>
+  <div class="ribbon-new--container">
+    <header class="ribbon-new--header">
+      <h2 class="ribbon-new--heading font-heading-md"><span><span><span><span><span><span>Download our app and get birth control, UTI treatment, emergency contraception (ella), and the abortion pill (available in select states) now through your phone.</span></span></span></span></span></span></h2>
+      <div class="ppfa-typography"></div>
+    </header>
+    <section class="ribbon-new--content">
+      
+    
+
+      
+
+
+    <pp-button
+        variant="primary"
+        rel=" external noreferrer"
+        href="https://www.ppdirect.app/api/safelink?name=get_started_h"
+        data-cta-button-name="Get care on the app"
+        inner-aria-label="Get care on the PPDirect app,  "
+        
+        
+        data-cmslink="true"
+        data-interstitial-text="">
+        Get care on the app
+    </pp-button>
+
+    
+
+    </section>
+  </div>
+  <div class="logo-holder hide-for-small">
+    <div class="logo one"></div>
+    <div class="logo two"></div>
+    <div class="logo three"></div>
+  </div>
+</div>
+
+    
+      
+      
+
+
+
+
+
+  <section
+    class="get-care-ribbon-footer"
+    role="banner"
+    data-module-name="Book an Appointment"
+    data-section-name="Book an Appointment"
+    >
+    <div class="get-care-ribbon-footer-container">
+      <header class="get-care-ribbon-footer-header">
+        <h2 class="font-heading-md">Book an Appointment</h2>
+      </header>
+      <div class="get-care-ribbon-footer-content">
+          
+
+
+
+
+
+
+
+
+
+  
+
+
+<script id="data-search-form-service-choices" type="application/json">[{"slug": "abortion", "slug_en": "abortion", "slug_es": "aborto", "title": "Abortion", "title_en": "Abortion", "title_es": "Aborto", "class": "abortionservice", "ldjson-type": "MedicalProcedure"}, {"slug": "birth-control", "slug_en": "birth-control", "slug_es": "anticonceptivos-y-esterilizacion", "title": "Birth Control", "title_en": "Birth Control", "title_es": "Anticonceptivos y esterilizaci\u00f3n", "class": "birthcontrolservice", "ldjson-type": "MedicalTest"}, {"slug": "emergency-contraception", "slug_en": "emergency-contraception", "slug_es": "anticonceptivos-de-emergencia", "title": "Emergency Contraception (Morning-After Pill)", "title_en": "Emergency Contraception (Morning-After Pill)", "title_es": "Anticonceptivos de emergencia (pastilla del d\u00eda despu\u00e9s, etc.)", "class": "emergencycontraceptionservice", "ldjson-type": "MedicalTest"}, {"slug": "gender-affirming-care", "slug_en": "gender-affirming-care", "slug_es": "atencion-para-la-afirmacion-de-genero", "title": "Gender-Affirming Care", "title_en": "Gender-Affirming Care", "title_es": "Atenci\u00f3n para la afirmaci\u00f3n de g\u00e9nero", "class": "lgbtservice", "ldjson-type": "MedicalTherapy"}, {"slug": "hiv-testing", "slug_en": "hiv-testing", "slug_es": "servicios-de-vih", "title": "HIV Services", "title_en": "HIV Services", "title_es": "Servicios de VIH", "class": "hivtestingservice", "ldjson-type": "MedicalTest"}, {"slug": "menopause-perimenopause-care", "slug_en": "menopause-perimenopause-care", "slug_es": "menopausa-perimenopausa", "title": "Menopause and Perimenopause Care", "title_en": "Menopause and Perimenopause Care", "title_es": "Atenci\u00f3n para la perimenopausia y menopausia", "class": "menopauseperimenopausecareservice", "ldjson-type": "MedicalTherapy"}, {"slug": "menstrual-period-care", "slug_en": "menstrual-period-care", "slug_es": "menstrual-salud", "title": "Menstrual and Period Care", "title_en": "Menstrual and Period Care", "title_es": "Atenci\u00f3n para la salud menstrual", "class": "menstrualperiodcareservice", "ldjson-type": "MedicalTherapy"}, {"slug": "mental-health", "slug_en": "mental-health", "slug_es": "salud-mental", "title": "Mental Health", "title_en": "Mental Health", "title_es": "Salud mental", "class": "mentalhealthservice", "ldjson-type": "MedicalTherapy"}, {"slug": "pregnancy-testing-options", "slug_en": "pregnancy-testing-options", "slug_es": "atencion-para-el-embarazo", "title": "Pregnancy Testing and Planning", "title_en": "Pregnancy Testing and Planning", "title_es": "Atenci\u00f3n para el embarazo", "class": "pregnancyservice", "ldjson-type": "MedicalTest"}, {"slug": "prenatal-postpartum-services", "slug_en": "prenatal-postpartum-services", "slug_es": "atencion-prenatal-y-posparto", "title": "Prenatal and Postpartum Services", "title_en": "Prenatal and Postpartum Services", "title_es": "Atenci\u00f3n prenatal y posparto", "class": "prenatalpostpartumservice", "ldjson-type": "MedicalTest"}, {"slug": "std-testing-treatment", "slug_en": "std-testing-treatment", "slug_es": "pruebas-y-tratamiento-de-ets", "title": "STD Testing and Treatment", "title_en": "STD Testing and Treatment", "title_es": "Pruebas y tratamiento de las ETS", "class": "stdservice", "ldjson-type": "MedicalTest"}, {"slug": "sexual-reproductive-concerns", "slug_en": "sexual-reproductive-concerns", "slug_es": "problemas-de-salud-sexual-y-reproductiva", "title": "Sexual and Reproductive Concerns", "title_en": "Sexual and Reproductive Concerns", "title_es": "Problemas de salud sexual y reproductiva", "class": "sexualhealthservice", "ldjson-type": "MedicalTest"}, {"slug": "vaccines", "slug_en": "vaccines", "slug_es": "vacunas", "title": "Vaccines", "title_en": "Vaccines", "title_es": "Vacunas", "class": "vaccinesservice", "ldjson-type": "MedicalProcedure"}, {"slug": "wellness-preventive-care", "slug_en": "wellness-preventive-care", "slug_es": "bienestar-y-chequeos-medicos", "title": "Wellness and Preventive Care", "title_en": "Wellness and Preventive Care", "title_es": "Bienestar y chequeos m\u00e9dicos", "class": "generalhealthservice", "ldjson-type": "MedicalTest"}]</script>
+
+<form
+  id="search-form-21b43fe7-c334-405a-815b-985394439a6b"
+  class="search-form--v2"
+  method="get"
+>
+  <div class="search-form-field search-form-field-service">
+    <pp-dropdown label="Service" name="service" icon-placeholder="search-magnifying-glass" placeholder="Select a service" options=""></pp-dropdown>
+  </div>
+  
+    <div class="search-form--row">
+      <div class="location-search search-form-field search-form-field-location " role="group" aria-label="Zip, City, or State">
+        <pp-dropdown
+          data-id="location_search"
+          label="Zip, City, or State"
+          mode="dark"
+          placeholder="Zip, City, or State"
+          icon-placeholder="location"
+          name="location">
+        </pp-dropdown>
+      </div>
+      <div class="search-form-field search-form-field-appointment-type" id="appointment-type-radio-buttons-21b43fe7-c334-405a-815b-985394439a6b">
+        <label id="appt-type-legend-21b43fe7-c334-405a-815b-985394439a6b" class="font-label-sm label-caption-regular">Appointment Type</label>
+        <div
+          role="radiogroup"
+          aria-labelledby="appt-type-legend-21b43fe7-c334-405a-815b-985394439a6b"
+        >
+          <pp-radio name="appointmenttype" value="any" aria-label="All appointment types" label="All"></pp-radio>
+          <pp-radio name="appointmenttype" value="telehealth" label="Telehealth"></pp-radio>
+          <pp-radio name="appointmenttype" value="onsite" label="In-person"></pp-radio>
+        </div>
+      </div>
+    </div>
+  
+
+  <pp-button variant="primary" type="submit">Search</pp-button>
+</form>
+
+
+
+
+
+
+
+
+
+<!-- abortion service locator form -->
+<div id="asl-modal-21b43fe7-c334-405a-815b-985394439a6b" class="modal asl-modal">
+<div class="abortion-service-locator modal-content">
+    <button class="close" type="button" aria-label='Go back'>
+        <pp-icon name='arrow-left-mobile-regular' size='22' outline-color='#00286E' fill-color='#00286E' decorative='true' accessibility-title='Go back'>Icon</pp-icon>
+    </button>
+    <div class="abortion-service-locator--text-wrapper">
+        <h2 class="abortion-service-locator--title font-heading-lg">Just a couple more questions.</h2>
+        <p class="abortion-service-locator--text font-body-md-default">For more accurate abortion options, please enter your age and the first day of your last period. Your information is private and anonymous.</p>
+    </div>
+    <form 
+    id="abortion-service-locator-form-d299bc90-30bd-462b-8035-f6dead670e7d"
+    class="abortion-service-locator--form-v2"
+    method="get"
+    >
+        <div class="abortion-service-locator--form-field-container">
+            <div class="abortion-service-locator--form-field-lmp-container">
+                <div class="abortion-service-locator--form-field-wrapper">
+                    <div class="abortion-service-locator--form-field abortion-service-locator--form-field-lmp">
+                        <label for="lmp" class="font-label-sm">
+                            First day of your last period
+                            <pp-tooltip content='The first day of your last period helps estimate how far along you are in pregnancy so we can give you more personalized search results.' icon-size="14" icon-name="information-filled" variant="primary" content-fixed-position="bottom-center" icon-accessibility-title='More Information' aria-label='More info about first day of last period'></pp-tooltip>
+                        
+                        </label>
+                        <pp-datepicker max=2026-12-01 min=2026-03-01 identifier="asl-d299bc90-30bd-462b-8035-f6dead670e7d" name="lmp" locale="en" aria-label="Choose a date"></pp-datepicker>
+                    </div>
+                </div>
+
+                <div class="abortion-service-locator--form-field abortion-service-locator--form-field-checkbox">
+                    <pp-checkbox name="notSure" label="" aria-label="I'm not sure"></pp-checkbox>
+                    <label class="font-label-sm" for="notSure">I'm not sure</label>
+                </div>
+            </div>
+            <div class="abortion-service-locator--form-field abortion-service-locator--form-field-age">
+                <label for="ageField" class="font-label-sm">
+                    Age
+                    
+                    
+
+                    <pp-tooltip
+                        content="Some states have special requirements if you're under 18. Providing this helps us give you more personalized search results."
+                        icon-name="information-filled"
+                        icon-size="14"
+                        variant="primary"
+                        content-fixed-position="bottom-center"
+                        icon-accessibility-title="More Information"
+                        aria-label='More info about age'>
+                    </pp-tooltip>
+                </label>
+                <pp-input name="ageField" input-type="number" aria-label="Age"></pp-input>
+            </div>
+        </div>  
+        <div class="abortion-service-locator--form-submit">
+            <pp-button variant="tertiary" type="submit">Find an abortion Provider</pp-button>
+        </div>
+    </form>
+</div>
+</div>
+  
+<script src="/static/js/validator.bundle.0476d78a5296.js"></script>
+<script defer src="/static/js/utils.bundle.688d9c0262aa.js" type="module"></script>
+<script>
+    (function () {
+        // Modal JavaScript
+        let formValidationASL;
+        window.addEventListener('DOMContentLoaded', () => {
+            const modal = document.getElementById('asl-modal-21b43fe7-c334-405a-815b-985394439a6b');
+            const closeModalBtn = modal.querySelector('.close');
+
+            const closeModalFunction = () => {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+                document.body.style.overflowY = 'auto';
+                document.documentElement.style.position = 'unset';
+                document.documentElement.style.overflow = 'auto';
+                // Remove the 'unpinned' class to show the header and eliminate unnecessary space at the top
+                const header = document.getElementById('site-header');
+                if (header && header.classList.contains('unpinned')) {
+                    header.classList.remove('unpinned');
+                }
+            }
+
+            // Function to close the modal
+            closeModalBtn.onclick = function () {
+                closeModalFunction();
+            };
+
+            const handlePopState = () => {
+                window.history.pushState(null, '', window.location.href); // prevent back
+                if (!window.location.pathname.includes("learn/glossary") && !window.location.pathname.includes("temas-de-salud/glosario")) {
+                    closeModalFunction();
+                }
+            };
+            window.addEventListener('popstate', handlePopState);
+
+            const formElement = document.getElementById('abortion-service-locator-form-d299bc90-30bd-462b-8035-f6dead670e7d');
+            if (formElement) {
+                //If the LMP Not sure checkbox is checked, the datepicker needs to be disabled
+                const lmpNotSure = formElement.querySelector('[name="notSure"]');
+                const datepicker = formElement.querySelector(`[identifier="asl-d299bc90-30bd-462b-8035-f6dead670e7d"]`);
+                if (lmpNotSure) {
+                    lmpNotSure.addEventListener('change', function(event) {
+                        const lmpNotSure = event.srcElement.checked;
+                        if (lmpNotSure) {
+                            datepicker.setAttribute('disabled', '');
+                            // Push noLmp checkbox data to dataLayer for analytics
+                            window.dataLayer.push({
+                                event: "entry hcs to asl selected not sure lmp checkbox",
+                                eventType: "c3 aat",
+	                            notSureLMP: "checked",
+                                hcSearchWidget: window.formType,
+                            });
+                        } else {
+                            datepicker.removeAttribute('disabled');
+                            // Push noLmp checkbox data to dataLayer for analytics
+                            window.dataLayer.push({
+                                event: "entry hcs to asl selected not sure lmp checkbox",
+                                eventType: "c3 aat",
+	                            notSureLMP: "empty",
+                                hcSearchWidget: window.formType,
+                            });
+
+                        }
+                    });
+                }
+
+                // Generic function to handle field changes and push to dataLayer
+                const trackFormField = (key, value) => {
+                    window.dataLayer.push({
+                        event: 'entry hcs to asl form field entered',
+                        eventType: 'c3 aat',
+                        formField: key,
+                        formValue: value,
+                        hcSearchWidget: window.formType,
+                    });
+                };
+
+                if (datepicker) {
+                    datepicker.addEventListener('dateChange', function(event) {
+                        const date = event.detail.valueAsDate;
+                        trackFormField('lmp', `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`);
+                    });
+                }
+                const ageField = formElement.querySelector('[name="ageField"]')
+
+                if (ageField) {
+                    ageField.addEventListener('blur', function(event) {
+                        trackFormField('age', event.target.value)
+                    });
+                }
+                const aslSchema = {
+                    'lmp': {
+                        validator: (value, formFields) => PPForm.validation.lmpValidation(value, formFields?.notSure),
+                    },
+                    'ageField': {
+                            validator: (value) => PPForm.validation.ageValidation(value)
+                        },
+                };
+                formValidationASL = new PPForm(`abortion-service-locator-form-d299bc90-30bd-462b-8035-f6dead670e7d`, aslSchema, { onSubmit: aslSubmit, onError: (errors) => {
+                    // Focus the first field with error
+                    const firstErrorField = Object.keys(errors)[0];
+                    if (!firstErrorField) return;
+                    const errorElement = formElement.querySelector(`[name="${firstErrorField}"]`);
+                    const nativeInput = errorElement?.shadowRoot?.querySelector('input');
+                    nativeInput?.focus();
+                } });
+                
+                function searchParamsFormat(data) {
+                    const { age, year, day, month, location, entryForm = true, notSure} = data;
+
+                    const formValuesFormatted = {
+                        age: age,
+                        location: location,
+                        ...(!notSure && { lmp: `${year}-${month}-${day}` }),
+                        entryForm: entryForm,
+                    };
+
+                    return formValuesFormatted;
+                };
+
+                async function aslSubmit() {
+                    const formValues = formValidationASL.values;
+                    const lmpDateValue = !formValues?.notSure ? new Date(formValues?.lmp.valueAsDate) : null;
+                    const year = lmpDateValue?.getFullYear();
+                    const month = lmpDateValue?.getMonth() + 1;
+                    const day = lmpDateValue?.getDate();
+                    const data = {
+                        age: formValues?.ageField,
+                        location: window.aslModalLocation,
+                        notSure: formValues?.notSure,
+                        year: year,
+                        month: month,
+                        day: day,
+                    }
+                    const paramsObj = searchParamsFormat(data)
+                    const queryParams = new URLSearchParams(paramsObj).toString();
+                    // Push submission data to dataLayer for analytics
+                    window.dataLayer.push({
+                        event: 'entry hcs to asl cta find a health center',
+                        eventType: 'c3 aat',
+                        hcAddress: window.aslModalLocation,
+                        age: formValues?.ageField,
+                        mmlp: month || null,
+                        ddlp: day || null,
+                        uwp: !formValues?.notSure && month && day ? window.utils.calculateWeeksFromDate(day, month)[0] : null,
+                        notSureLMP: formValues?.notSure ? 'checked' : 'empty',
+                        searchResultsType: window.utils.determineSearchType(window.aslModalLocation),
+                        hcSearchWidget: window.formType,
+                        searchPluginType: sessionStorage.getItem('searchPluginType'),
+                    });
+                    let baseUrl = window.pageConfig.language === 'en' ? '/abortion-access?' : '/es/servicios-de-aborto?';
+                    document.body.style.overflow = 'auto';
+                    window.location = (baseUrl + queryParams);
+                }
+
+            }// closed if (formElement), if no Form is selected
+        });
+
+        const modalElement = document.getElementById('asl-modal-21b43fe7-c334-405a-815b-985394439a6b');
+        if (!modalElement) {
+            console.error('Modal element not found for visibility observer');
+            return;
+        }
+
+
+        const callback = (mutationsList, observer) => {
+            for (const mutation of mutationsList) {
+                if (mutation.type === 'attributes' && mutation.attributeName === 'style') {
+                    if (modalElement.style.display !== 'block' && formValidationASL) {
+                        formValidationASL.clearErrors();
+                    }
+                }
+            }
+        };
+
+        const observer = new MutationObserver(callback);
+        observer.observe(modalElement, { attributes: true, attributeFilter: ['style'] });
+    })();
+</script>
+
+
+
+
+
+
+
+
+
+<!-- abortion service locator form -->
+<div id="variant-onboarding-modal-21b43fe7-c334-405a-815b-985394439a6b" class="modal variant-onboarding-modal">
+<div class="variant-onboarding modal-content">
+    <button class="close" type="button" aria-label='Go back'>
+        <pp-icon name='arrow-left-mobile-regular' size='22' outline-color='#00286E' fill-color='#00286E' decorative='true' accessibility-title='Go back'>Icon</pp-icon>
+    </button>
+    <div class="variant-onboarding--text-wrapper">
+        <h2 class="variant-onboarding--title font-heading-lg">Select your appointment type</h2></div>
+    <form 
+    id="variant-onboarding-form-a8926601-c41b-4172-98e6-3a2079fd48fb"
+    class="variant-onboarding--form-v2"
+    method="get"
+    >
+        <div class="variant-onboarding--form-field-wrapper appointment-type-cards">
+        <label class="card">
+          <input type="radio" name="appointmenttypeonboarding" value="telehealth" required />
+          <div class="card-content">
+            <pp-icon name="mobile-hcsr" size="29" fill-color="#00286E"></pp-icon>
+            <div class="card-content--text">
+              <h3 class="font-body-md-bold">Telehealth</h3>
+              <p class="font-body-sm-default">Video, phone, or messaging for quick <br> consultations, prescription refills, and follow-ups.</p>
+            </div>
+          </div>
+        </label>
+
+        <label class="card">
+          <input type="radio" name="appointmenttypeonboarding" value="onsite" required />
+          <div class="card-content">
+            <pp-icon name="in-clinic-hcsr" size="24" fill-color="#00286E"></pp-icon>
+            <div class="card-content--text">
+              <h3 class="font-body-md-bold">In-person</h3>
+              <p class="font-body-sm-default">Full services and best for physical exams and <br> procedures.</p>
+            </div>
+          </div>
+        </label>
+
+        <label class="card">
+          <input type="radio" name="appointmenttypeonboarding" value="any" required checked />
+          <div class="card-content">
+            <pp-icon name="stethoscope-hcsr" size="29" fill-color="#00286E"></pp-icon>
+            <div class="card-content--text">
+              <h3 class="font-body-md-bold">All</h3>
+              <p class="font-body-sm-default">Explore all options and discover what's <br> available.</p>
+            </div>
+          </div>
+        </label>
+      </div>
+        <div class="variant-onboarding--form-submit">
+            <pp-button variant="inline" id="skip-button" type="button">Skip</pp-button>
+            <pp-button variant="primary" type="submit">Next</pp-button>
+        </div>
+    </form>
+</div>
+</div>
+  
+<script src="/static/js/validator.bundle.0476d78a5296.js"></script>
+<script defer src="/static/js/utils.bundle.688d9c0262aa.js" type="module"></script>
+<script>
+    (function () {
+        // Modal JavaScript
+        let formValidationOnboarding;
+        window.addEventListener('DOMContentLoaded', () => {
+            const modal = document.getElementById('variant-onboarding-modal-21b43fe7-c334-405a-815b-985394439a6b');
+            const closeModalBtn = modal.querySelector('.close');
+            const closeModalFunction = () => {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+                document.body.style.overflowY = 'auto';
+                document.documentElement.style.position = 'unset';
+                document.documentElement.style.overflow = 'auto';
+                // Remove the 'unpinned' class to show the header and eliminate unnecessary space at the top
+                const header = document.getElementById('site-header');
+                if (header && header.classList.contains('unpinned')) {
+                    header.classList.remove('unpinned');
+                }
+                resetOnboardingForm();
+            }
+
+            // Function to close the modal
+            closeModalBtn.onclick = function () {
+                closeModalFunction();
+            };
+
+            const handlePopState = () => {
+                window.history.pushState(null, '', window.location.href); // prevent back
+                if (!window.location.pathname.includes("learn/glossary") && !window.location.pathname.includes("temas-de-salud/glosario")) {
+                    closeModalFunction();
+                }
+            };
+            window.addEventListener('popstate', handlePopState);
+
+            const formElement = document.getElementById('variant-onboarding-form-a8926601-c41b-4172-98e6-3a2079fd48fb');
+            const searchFormSchema = {};
+
+            if (formElement) {
+                const radios = document.querySelectorAll('#variant-onboarding-form-a8926601-c41b-4172-98e6-3a2079fd48fb input[name="appointmenttypeonboarding"]');
+
+                radios.forEach(radio => {
+                    radio.addEventListener('change', (e) => {   
+                        const value = e.target.value;
+                        const appointment = value === 'onsite' ? 'in-person' : value === 'telehealth' ? 'virtual' : 'any';
+
+                         window.dataLayer.push({
+                            event: 'hcsAppointmentType',
+                            hcAppointmentType: appointment,
+                            searchPluginType: 'onboarding',
+                            searchPluginPage: '2'
+                        });
+                        return;
+                    });
+                });
+
+                formValidationOnboarding = new PPForm(`variant-onboarding-form-a8926601-c41b-4172-98e6-3a2079fd48fb`, searchFormSchema, { onSubmit: onboardingSubmit });
+
+                async function onboardingSubmit(values, isSkipped = false) {
+                    const formValues = formValidationOnboarding.values;
+                    const data = {
+                        location: window.onboardingLocation,
+                        service: window.onboardingService,
+                        channel: !isSkipped && formValues.appointmenttypeonboarding ? formValues.appointmenttypeonboarding : 'any'
+                    }
+                    const appointment = !isSkipped && formValues?.appointmenttypeonboarding === 'onsite' ? 'in-person' : !isSkipped && formValues?.appointmenttypeonboarding === 'telehealth' ? 'virtual' : 'any';
+                    const pageType = window.dataLayer[0].pageType === 'Health Center Search Results Page'
+                        ? 'Health Center Search Page'
+                        : window.dataLayer[0].pageType;
+                    const pagetopic = window.dataLayer[0].pageCategory;
+                    const pagesubtopic = window.dataLayer[0].pageSubCategory;
+                    window.dataLayer.push({
+                        event: 'pluginSearchInitial',
+                        hcAddress: window.onboardingLocation,
+                        hcServiceSelected: window.onboardingService === 'any'  || !window.onboardingService ? 'all' : window.onboardingService, 
+                        hcAppointmentType: appointment, 
+                        hcSearchWidget: 'get care search plugin variant onboarding', 
+                        hcSubmitPage: pageType,
+                        hcPageTopic: pagetopic,
+                        hcPageSubTopic: pagesubtopic,
+                        searchResultsType: window.utils.determineSearchType(window.onboardingLocation),
+                        searchPluginType: 'onboarding'
+                    });
+                    const queryParams = new URLSearchParams(data).toString();
+                    sessionStorage.setItem('searchPluginType', 'onboarding')
+                    let baseUrl = window.pageConfig.language === 'en' ? '/health-center?' : '/es/centro-de-salud?';
+                    if (window.pageConfig.language === 'en') {
+                        document.cookie = "searchPluginType=onboarding; path=/health-center";
+                    } else {
+                        document.cookie = "searchPluginType=onboarding; path=/es/centro-de-salud";
+                    }
+                    window.location = (baseUrl + queryParams);
+                }
+
+            document.addEventListener('click', (e) => {
+                const ppButton = e.target.closest('#variant-onboarding-form-a8926601-c41b-4172-98e6-3a2079fd48fb pp-button');
+
+                if (ppButton?.id === 'skip-button') {
+                    onboardingSubmit(formValidationOnboarding.values, true);
+                }
+            });
+            }
+        });
+
+        const modalElement = document.getElementById('variant-onboarding-modal-21b43fe7-c334-405a-815b-985394439a6b');
+        if (!modalElement) {
+            console.error('Modal element not found for visibility observer');
+            return;
+        }
+
+        function resetOnboardingForm() {
+            const form = document.getElementById('variant-onboarding-form-a8926601-c41b-4172-98e6-3a2079fd48fb');
+            if (!form) return;
+
+            const radios = form.querySelectorAll('input[name="appointmenttypeonboarding"]');
+            radios.forEach(radio => {
+                radio.checked = radio.value === 'any';
+                radio.closest('.card')?.classList.remove('selected');
+            });
+
+            if (formValidationOnboarding) {
+                formValidationOnboarding.clearErrors();
+            }
+        }
+
+
+        const callback = (mutationsList, observer) => {
+            for (const mutation of mutationsList) {
+                if (mutation.type === 'attributes' && mutation.attributeName === 'style') {
+                    if (modalElement.style.display !== 'block' && formValidationOnboarding) {
+                        formValidationOnboarding.clearErrors();
+                    } 
+                    if (modalElement.style.display === 'block') {
+                        resetOnboardingForm();
+                    }
+                }
+            }
+        };
+
+        const observer = new MutationObserver(callback);
+        observer.observe(modalElement, { attributes: true, attributeFilter: ['style'] });
+    })();
+</script>
+
+<script src="/static/js/validator.bundle.0476d78a5296.js"></script>
+<script defer src="/static/js/utils.bundle.688d9c0262aa.js" type="module"></script>
+
+<script>
+  (function () {
+    // add grouped service options
+    const services = JSON.parse(document.getElementById('data-search-form-service-choices').textContent);
+    const onboarding = "" === "True";
+
+    if (services) {
+        // Create an "All Services" option to appear first in the dropdown
+        const allServicesOption = {
+            label: 'All Services',
+            value: 'any',
+            isSelected: false
+        };
+
+        // Initialize an array to hold all service options
+        const allServicesList = [allServicesOption]; // Start with "All Services" option
+
+        // Loop through each service and transform it into the desired format
+        services.forEach(option => {
+            const transformedOption = {
+                label: window.pageConfig.language === 'es' ? option.title_es : option.title,
+                value: option.class,
+                isSelected: false
+            };
+
+            // Add each transformed service to the allServicesList array
+            allServicesList.push(transformedOption);
+        });
+
+        // Sort the list alphabetically by the label, except for the "All Services" option
+        allServicesList.slice(1).sort((a, b) => a.label.localeCompare(b.label));
+
+        // Select all dropdown elements and set the options for each instance
+        const dropdowns = document.querySelectorAll('pp-dropdown[name="service"]');
+
+        dropdowns.forEach(dropdown => {
+            dropdown.setAttribute('options', JSON.stringify(allServicesList)); // Set the options attribute with the sorted list
+        });
+    }
+
+    const formElement = document.getElementById('search-form-21b43fe7-c334-405a-815b-985394439a6b');
+
+    // Generic function to handle field changes and push to dataLayer
+    function trackFieldChanges(inputElement, field) {
+      const value = inputElement?.value;
+      if (!inputElement || typeof value === 'undefined') {
+          return;
+      }
+      window.dataLayer.push({
+          event: "entry hcs to asl form field entered",
+          eventType: "c3 aat",
+          formField: field,
+          formValue: value,
+          hcSearchWidget: "get care search footer ribbon plugin v2",
+      });
+    }
+
+    if (formElement) {
+      // Track Location field
+      const locationField = formElement.querySelector('[name="location"]');
+      if (locationField) {
+        locationField.addEventListener('blur', function() {
+          if ("Footer Ribbon" === 'Get Care Search') {
+            window.dataLayer.push({
+                event: "hcsAddressEntered",
+                hcAddress: this?.value,
+                searchPluginType: onboarding ? 'onboarding' : 'currentprod',
+                searchPluginPage: '1'
+            });
+          } else {
+            trackFieldChanges(this, 'zip city state');
+          }
+        });
+      }
+
+      // pre-select the channel
+      let channel = 'any';
+      const radioButtons = document.querySelectorAll('.search-form-field-appointment-type pp-radio');
+      radioButtons.forEach(function(radio) {
+        if (radio.getAttribute('value') === channel) {
+          radio.checked = true;
+        }
+      });
+
+      radioButtons.forEach(radio => {
+        radio.addEventListener('change', (e) => {
+          const target = e.target;
+
+          if (!(target instanceof HTMLInputElement)) return;
+          if ("Footer Ribbon" === 'Get Care Search') {
+            const value = target.value;
+            const appointment = value === 'onsite' ? 'in-person' : value === 'telehealth' ? 'virtual' : 'any';
+
+            window.dataLayer.push({
+              event: 'hcsAppointmentType',
+              hcAppointmentType: appointment,
+              searchPluginType: 'currentprod',
+              searchPluginPage: '1',
+            });
+          }
+        });
+      });
+
+      // When abortion is selected in the service dropdown, the appointment type field is removed.
+      const serviceField = formElement.querySelector('[name="service"]');
+      const appointmentTypeElement = document.getElementById('appointment-type-radio-buttons-21b43fe7-c334-405a-815b-985394439a6b');
+      if (serviceField) {
+        // Check on page load
+        if ("" === 'abortionservice' || "None" === 'abortionservice' || onboarding ) {
+          appointmentTypeElement.style.display = 'none';
+        } else {
+          appointmentTypeElement.style.display = 'flex';
+        }
+        serviceField.addEventListener('valueChange', function(event) {
+          if (event.detail === 'abortionservice' || onboarding ) {
+            appointmentTypeElement.style.display = 'none';
+          } else {
+            appointmentTypeElement.style.display = 'flex';
+          }
+          if ("Footer Ribbon" === 'Get Care Search') {
+            window.dataLayer.push({
+              event: 'hcsVisitReason',
+              hcServiceSelected: event.detail,
+              searchPluginType: onboarding ? 'onboarding' : 'currentprod',
+              searchPluginPage: '1'
+            });
+          }
+        });
+      }
+    }
+
+    const searchFormSchema = {
+              'location': {
+                validator: PPForm.validation.locationFieldValidation
+              },
+            };
+
+
+    const defaultValues = {
+      appointmenttype: "any",
+			service: ""
+    }
+    const formValidation = new PPForm(`search-form-21b43fe7-c334-405a-815b-985394439a6b`, searchFormSchema, { onSubmit: searchFormSubmit, defaultValues });
+
+    // To get the value of a specific cookie:
+    function getCookie(name) {
+      let cookies = document.cookie.split(';');
+      for (let i = 0; i < cookies.length; i++) {
+        let cookie = cookies[i].trim();
+        if (cookie.startsWith(name + '=')) {
+          return cookie.substring(name.length + 1);
+        }
+      }
+      return null;
+    }
+    // Function to delete a cookie by setting its expiration to the past
+    function deleteCookie(name) {
+      if (window.pageConfig.language === 'es') {
+        document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/es/centro-de-salud';
+      } else {
+        document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/health-center';
+      }
+    }
+    async function searchFormSubmit() {
+      const formValues = formValidation.values;
+      const data = {
+          location: formValues.location,
+          service: formValues.service === 'any' || !formValues.service ? '' : formValues.service,
+          channel: formValues.appointmenttype
+      }
+
+      // data we need to add to the dataLayer for analytics
+      const pageType = window.dataLayer[0].pageType === 'Health Center Search Results Page'
+          ? 'Health Center Search Page'
+          : window.dataLayer[0].pageType;
+      const pagetopic = window.dataLayer[0].pageCategory;
+      const pagesubtopic = window.dataLayer[0].pageSubCategory;
+      const appointment = formValues?.appointmenttype === 'onsite' ? 'in-person' : formValues?.appointmenttype === 'telehealth' ? 'virtual' : 'any';
+      // This helps us identify if the user began their search by clicking the 'Get Started' button on the homepage hero.
+      widget = getCookie('widget');
+      sessionStorage.setItem("searchPluginType", "Footer Ribbon");
+      // Push submission data to dataLayer for analytics
+      window.dataLayer.push({
+        event: 'pluginSearchInitial',
+        hcAddress: formValues?.location,
+        hcServiceSelected: formValues?.service === 'any'  || !formValues.service ? 'all' : formValues?.service,
+        hcAppointmentType: formValues?.service === 'abortionservice' ? 'any' : appointment,
+        hcSearchWidget: "get care search footer ribbon plugin v2",
+        hcSubmitPage: pageType,
+        hcPageTopic: pagetopic,
+        hcPageSubTopic: pagesubtopic,
+        searchResultsType: window.utils.determineSearchType(formValues?.location),
+        searchPluginType: "Footer Ribbon" === 'Get Care Search' && onboarding ? 'onboarding':  "Footer Ribbon" === 'Get Care Search' && !onboarding ? 'currentprod' : "Footer Ribbon",
+        hcReferringWidget: widget
+          ? widget
+          : pageType === 'Health Center Search Page'
+          ? 'get started to hc'
+          : null,
+      });
+      if (widget) {
+        // delete the cookie
+        deleteCookie('widget');
+      }
+      // When a user searches for abortion, they are navigated to asl modal to complete age and LMP.
+      if (data.service === 'abortionservice') {
+        // Store the location in a global variable for use in asl modal's script
+        window.aslModalLocation = data.location;
+        window.formType = "get care search footer ribbon plugin v2";
+        document.getElementById('asl-modal-21b43fe7-c334-405a-815b-985394439a6b').style.display = 'block';
+        document.body.style.overflow = 'hidden';
+        document.body.style.overflowY = 'hidden';
+        document.documentElement.style.position = 'fixed';
+        document.documentElement.style.overflow = 'hidden';
+
+        // Push an initial state (helps support modal history control)
+        window.history.pushState(null, '', window.location.href);
+        // Store the type of search plugin used in sessionStorage.
+        // This allows us to track which search plugin was used to perform the search when the user navigates to the ASL page
+        sessionStorage.setItem("searchPluginType", "Footer Ribbon");
+        if (window.pageConfig.language === 'en') {
+            document.cookie = "searchPluginType=Footer Ribbon; path=/abortion-access";
+        } else {
+            document.cookie = "searchPluginType=Footer Ribbon; path=/es/servicios-de-aborto";
+        }
+      } else if (onboarding ) {
+          window.onboardingLocation = data.location;
+          window.onboardingService = data.service;
+          window.formType = "get care search footer ribbon plugin v2";
+          document.getElementById('variant-onboarding-modal-21b43fe7-c334-405a-815b-985394439a6b').style.display = 'block';
+          document.body.style.overflow = 'hidden';
+          document.body.style.overflowY = 'hidden';
+          document.documentElement.style.position = 'fixed';
+          document.documentElement.style.overflow = 'hidden';
+          window.history.pushState(null, '', window.location.href);
+      }
+      else {
+        const queryParams = new URLSearchParams(data).toString();
+        let baseUrl = window.pageConfig.language === 'en' ? '/health-center?' : '/es/centro-de-salud?';
+        if (window.pageConfig.language === 'en') {
+            document.cookie = "searchPluginType=Footer Ribbon; path=/health-center";
+        } else {
+            document.cookie = "searchPluginType=Footer Ribbon; path=/es/centro-de-salud";
+        }
+        window.location = (baseUrl + queryParams);
+      }
+    }
+  })();
+</script>
+
+      </div>
+    </div>
+  </section>
+
+
+    
+  </main> <!-- End .main -->
+
+
+  
+  
+
+
+
+    
+
+
+
+  
+
+  
+  <footer class="site-footer" data-section-name="footer">
+    <div class="site-footer-wrapper">
+      <div class="site-footer-branding">
+        <div class="site-footer-branding-info">
+          <a
+            href="/planned-parenthood-direct"
+            class="site-footer-logo">
+              <span role="img" aria-labelledby="affiliate-footer-svg-title">
+                <?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 627">
+    <title id="affiliate-footer-svg-title">Planned Parenthood Direct</title>
+    <path d="M0 0 C1.99262995 0.00056564 3.98526031 0.00024459 5.97789001 -0.00088501 C11.33212195 -0.00145358 16.68626236 0.01021948 22.04047322 0.02426291 C27.65648881 0.03685387 33.27250702 0.03794731 38.88853455 0.04031372 C49.4986122 0.04650409 60.10864813 0.0628815 70.7187075 0.0830127 C85.07351313 0.1096518 99.42833034 0.12036411 113.78315449 0.13201714 C136.36450072 0.15076411 158.94575894 0.190626 181.52709961 0.22705078 C181.52709961 63.91705078 181.52709961 127.60705078 181.52709961 193.22705078 C202.31709961 193.22705078 223.10709961 193.22705078 244.52709961 193.22705078 C244.59339781 223.57156888 244.64872765 253.91603677 244.6802956 284.260606 C244.68404713 287.8536691 244.68793016 291.44673205 244.69189453 295.03979492 C244.69268146 295.75502456 244.69346839 296.4702542 244.69427917 297.20715747 C244.70728678 308.7454442 244.73091462 320.2836855 244.758558 331.82194539 C244.7867422 343.68604415 244.80330317 355.55011933 244.80936509 367.4142502 C244.81309037 374.06770422 244.82233185 380.72107582 244.84428978 387.37450218 C244.86483914 393.65271973 244.87089656 399.9307936 244.86642265 406.2090416 C244.86723968 408.49812288 244.87309427 410.78720959 244.88471603 413.07626152 C245.04950694 447.24558145 238.57506825 480.3719018 217.52709961 508.22705078 C216.87741211 509.09716797 216.22772461 509.96728516 215.55834961 510.86376953 C191.38688816 541.75453649 157.54492097 561.37610603 118.52709961 566.22705078 C116.19764502 566.31157005 113.86615819 566.34911367 111.53517151 566.3473053 C110.86765505 566.34815972 110.2001386 566.34901415 109.51239437 566.34989446 C107.29534421 566.35153003 105.07837121 566.34605969 102.86132812 566.34057617 C101.26425681 566.34029386 99.66718537 566.3404529 98.07011414 566.34101868 C93.74834099 566.34130493 89.42659575 566.33543604 85.10482907 566.32844472 C80.58314739 566.3221825 76.06146502 566.32160511 71.53977966 566.32041931 C62.98350893 566.31731445 54.42725102 566.30911246 45.87098593 566.29906982 C36.12735898 566.28788243 26.38373142 566.28239162 16.64009964 566.27737439 C-3.39757418 566.26692914 -23.43523648 566.24934607 -43.47290039 566.22705078 C-42.68758101 564.17027156 -41.90080095 562.11405003 -41.11341858 560.05805969 C-40.67543977 558.91294072 -40.23746096 557.76782175 -39.78621006 556.5880022 C-37.97205257 551.945308 -35.99393222 547.38633955 -33.96899414 542.83251953 C-33.56383072 541.91545731 -33.1586673 540.99839508 -32.7412262 540.05354309 C-31.8948969 538.13976998 -31.04706496 536.22666069 -30.19775391 534.31420898 C-28.9060263 531.40469851 -27.61978234 528.49280923 -26.33422852 525.58056641 C-25.50447116 523.70607542 -24.67440387 521.8317216 -23.84399414 519.95751953 C-23.46472275 519.09901901 -23.08545135 518.24051849 -22.69468689 517.35600281 C-22.33073318 516.53767471 -21.96677948 515.71934662 -21.59179688 514.8762207 C-21.27822739 514.16930588 -20.9646579 513.46239105 -20.6415863 512.73405457 C-18.99179514 509.19500901 -17.23172568 505.71292531 -15.47290039 502.22705078 C-14.83643522 502.22466243 -14.19997005 502.22227407 -13.54421806 502.21981335 C1.99957345 502.16047139 17.54318899 502.08480024 33.08680916 501.99133587 C40.60383825 501.94652245 48.12082149 501.90707522 55.63793945 501.88061523 C62.1959503 501.85751726 68.75381426 501.82398972 75.31170833 501.77834922 C78.77855793 501.75457456 82.2452635 501.73574338 85.71219254 501.72943687 C89.59873471 501.72217043 93.4849187 501.69160028 97.37133789 501.65942383 C98.49919708 501.66085892 99.62705627 501.66229401 100.78909302 501.66377258 C123.37565916 501.40141743 143.374708 492.84356973 159.13110352 476.73925781 C175.79312819 458.69018806 179.9853003 436.2393951 179.95947266 412.52978516 C179.96851583 410.82300622 179.97884918 409.11623371 179.99035645 407.4094696 C180.01765295 402.82996687 180.02717325 398.25058824 180.03321052 393.67101479 C180.04266631 388.86505961 180.06887482 384.05919458 180.09321594 379.2532959 C180.1366881 370.17673444 180.16535299 361.10019067 180.18853933 352.02355719 C180.21569508 341.67992054 180.25959969 331.33637547 180.30482805 320.99280453 C180.39739775 299.73760272 180.46920442 278.48237349 180.52709961 257.22705078 C158.63808256 257.26431813 136.74923109 257.32432626 114.86035156 257.41095352 C104.69555417 257.45065906 94.53083324 257.48309449 84.3659668 257.49804688 C75.49992917 257.51110755 66.6340604 257.5381841 57.7681179 257.58166385 C53.07939152 257.60417986 48.39087264 257.61996743 43.7020874 257.61893463 C39.27622244 257.61818214 34.85081444 257.63636609 30.4250679 257.66821861 C28.81280227 257.67664019 27.20048491 257.67852116 25.58820724 257.67285347 C2.60901282 257.60292132 -18.22688039 264.54174601 -35.22290039 280.41455078 C-50.82540522 296.84880678 -57.61122756 317.66936693 -57.63111877 339.96446228 C-57.63605675 341.14242278 -57.64099473 342.32038328 -57.64608234 343.53403956 C-57.65875475 346.79047769 -57.66706411 350.04689286 -57.673509 353.30334818 C-57.68153976 356.81997106 -57.69522826 360.33657252 -57.70822144 363.85317993 C-57.72994634 369.94157678 -57.74810534 376.02997584 -57.76382637 382.11839104 C-57.78656138 390.9211625 -57.81469912 399.7239102 -57.84414565 408.52666146 C-57.8917771 422.80934909 -57.9350533 437.09204645 -57.97558594 451.37475586 C-58.01496351 465.24715939 -58.05639515 479.11955429 -58.10058594 492.99194336 C-58.10467235 494.27508636 -58.10467235 494.27508636 -58.10884131 495.58415144 C-58.12252116 499.87568556 -58.13624136 504.16721954 -58.14998162 508.45875347 C-58.26387653 544.04816894 -58.36989809 579.63760178 -58.47290039 615.22705078 C-79.59290039 615.22705078 -100.71290039 615.22705078 -122.47290039 615.22705078 C-122.53914955 578.49580142 -122.59449849 541.76460882 -122.62609638 505.03331672 C-122.62984809 500.68790114 -122.6337311 496.3424857 -122.63769531 491.99707031 C-122.63848224 491.13204762 -122.63926918 490.26702493 -122.64007995 489.37578943 C-122.65310156 475.40541745 -122.67673734 461.43508285 -122.70435878 447.46473297 C-122.73250361 433.10896119 -122.74909575 418.75320887 -122.75516587 404.39741063 C-122.75926358 395.55309661 -122.77216256 386.70888828 -122.79664979 377.86460683 C-122.81261931 371.78361608 -122.81727565 365.70267924 -122.81340452 359.62166908 C-122.81150023 356.12350882 -122.81422846 352.62553203 -122.83051682 349.12740517 C-123.01013809 303.83522935 -111.50246597 265.25754029 -79.47290039 232.22705078 C-76.92740519 229.71995745 -74.26741512 227.45256744 -71.47290039 225.22705078 C-70.45067383 224.40591797 -69.42844727 223.58478516 -68.37524414 222.73876953 C-49.24704375 207.82525736 -27.31396679 198.38502848 -3.47290039 194.22705078 C-1.9924247 193.96626488 -1.9924247 193.96626488 -0.48204041 193.70021057 C4.59148311 192.98878705 9.67332285 193.09588242 14.78662109 193.11352539 C15.917454 193.11340486 17.04828691 193.11328432 18.21338749 193.11316013 C21.85834308 193.11390397 25.50324696 193.1215081 29.14819336 193.12939453 C31.40474422 193.13086559 33.66129541 193.13188529 35.91784668 193.13244629 C44.26676954 193.13768019 52.61568509 193.15164144 60.96459961 193.16455078 C79.63022461 193.18517578 98.29584961 193.20580078 117.52709961 193.22705078 C117.52709961 150.65705078 117.52709961 108.08705078 117.52709961 64.22705078 C96.34522461 64.33017578 75.16334961 64.43330078 53.33959961 64.53955078 C43.36769409 64.57689331 43.36769409 64.57689331 33.19433594 64.61499023 C27.14991278 64.65162418 27.14991278 64.65162418 21.10551453 64.69206238 C18.44714911 64.70804097 15.78915564 64.71954893 13.13078308 64.72416687 C-33.31350338 64.81715525 -74.54551409 75.41167804 -109.47290039 107.22705078 C-109.9738623 107.67741699 -110.47482422 108.1277832 -110.9909668 108.59179688 C-138.36673155 133.49261444 -156.89123137 172.51220482 -158.75092638 209.56486535 C-158.89516972 214.02882462 -158.88640543 218.49106536 -158.87162781 222.95681763 C-158.87708356 224.66352526 -158.88384181 226.37022913 -158.89176971 228.07692707 C-158.90960957 232.71094916 -158.90926103 237.34480952 -158.90564024 241.97885776 C-158.90501167 246.99701891 -158.9216803 252.01512797 -158.93615723 257.03326416 C-158.95886123 265.7090202 -158.97081412 274.3847363 -158.97528648 283.06052017 C-158.98176844 295.60395274 -159.00474164 308.14731339 -159.03162978 320.69071685 C-159.07482009 341.04575421 -159.10483105 361.40078852 -159.12646484 381.75585938 C-159.14749783 401.51889541 -159.17479313 421.28190658 -159.21044922 441.04492188 C-159.21264804 442.26486104 -159.21484687 443.4848002 -159.21711233 444.74170722 C-159.22818256 450.8623052 -159.23937526 456.98290296 -159.25062883 463.1035006 C-159.34370404 513.81132997 -159.41453439 564.51917058 -159.47290039 615.22705078 C-180.59290039 615.22705078 -201.71290039 615.22705078 -223.47290039 615.22705078 C-223.56347288 562.80108422 -223.63501805 510.37513657 -223.67716171 457.94910718 C-223.68216407 451.74878616 -223.6873414 445.54846531 -223.69262695 439.34814453 C-223.69367619 438.11385947 -223.69472544 436.87957441 -223.69580647 435.60788678 C-223.71317477 415.6664929 -223.74469261 395.72514552 -223.78151157 375.78377916 C-223.81902076 355.29653169 -223.84115726 334.80930844 -223.84925437 314.32202804 C-223.85472151 301.69738503 -223.87193979 289.07287347 -223.90456626 276.44827096 C-223.92583754 267.77137404 -223.93207214 259.09454429 -223.9269059 250.41762324 C-223.92436359 245.42405524 -223.92804315 240.43071566 -223.94972229 235.4371891 C-224.05357598 210.27323714 -223.54174305 185.68408846 -216.22290039 161.35205078 C-215.77466919 159.81895264 -215.77466919 159.81895264 -215.31738281 158.25488281 C-205.65038846 126.06496899 -189.26681714 97.36255413 -166.61352539 72.59033203 C-164.74437132 70.52675866 -162.94966677 68.42190465 -161.16040039 66.28955078 C-121.46469533 21.06544844 -58.74001496 -0.23691777 0 0 Z " transform="translate(223.472900390625,6.77294921875)"/>
+    <path d="M0 0 C90.81512605 0 90.81512605 0 110 9 C111.61068359 9.73669922 111.61068359 9.73669922 113.25390625 10.48828125 C130.20970737 18.87609786 141.1937436 32.4568224 148 50 C155.17781988 73.2371445 154.23074587 99.27667936 143 121 C140.88554129 124.53402489 138.56742566 127.78252401 136 131 C135.39414062 131.76957031 134.78828125 132.53914062 134.1640625 133.33203125 C119.33552969 151.09600832 97.23875049 158.82303564 75 162 C50.25 162 25.5 162 0 162 C0 108.54 0 55.08 0 0 Z M39 34 C39 65.02 39 96.04 39 128 C70.9706938 128.58566856 70.9706938 128.58566856 98.15625 114 C109.06949305 102.59810428 110.4927817 90.38889473 110.2734375 75.328125 C109.82087355 62.61152605 104.94621931 53.37545785 95.6875 44.75 C79.14148976 31.56432738 59.51780903 34 39 34 Z " transform="translate(518,460)"/>
+    <path d="M0 0 C96.60302457 0 96.60302457 0 113.125 16.06640625 C123.03741423 26.54368232 125.51824464 38.32487228 125.2421875 52.48046875 C124.39350601 64.81372713 119.78004652 74.68573619 110.875 83.3125 C105.55691354 87.782642 99.38728408 90.39375116 93 93 C97.38912078 101.25869601 102.11916707 109.2743746 107 117.25 C107.74594134 118.4733963 108.49162418 119.69695025 109.23706055 120.9206543 C111.12352205 124.01632552 113.01270105 127.11032732 114.902771 130.20379639 C117.26900526 134.07740756 119.63203107 137.95297387 121.99414062 141.82910156 C123.17268128 143.76274373 124.35230172 145.69572836 125.53320312 147.62792969 C126.06494141 148.4996582 126.59667969 149.37138672 127.14453125 150.26953125 C127.60190674 151.01823486 128.05928223 151.76693848 128.53051758 152.53833008 C130.39775907 155.66632409 132.19260069 158.83705121 134 162 C118.16 162 102.32 162 86 162 C83.793125 157.854375 81.58625 153.70875 79.3125 149.4375 C73.33194791 138.24087667 67.19685814 127.14501679 60.90234375 116.12109375 C58.7951119 112.41383335 56.69922113 108.70067717 54.62890625 104.97265625 C54.12560791 104.069104 53.62230957 103.16555176 53.10375977 102.23461914 C52 100 52 100 52 98 C47.71 98 43.42 98 39 98 C39 119.12 39 140.24 39 162 C26.13 162 13.26 162 0 162 C0 108.54 0 55.08 0 0 Z M39 32 C39 44.21 39 56.42 39 69 C61.23608435 70.54133927 61.23608435 70.54133927 81 62 C85.18689999 56.49092107 85.90546468 51.8362583 85 45 C83.21603443 39.43822499 80.00050681 36.68039881 75 34 C67.54839959 31.37441303 59.72509769 31.76819758 51.9375 31.875 C45.5334375 31.936875 45.5334375 31.936875 39 32 Z " transform="translate(762,460)"/>
+    <path d="M0 0 C35.97 0 71.94 0 109 0 C109 10.89 109 21.78 109 33 C85.57 33 62.14 33 38 33 C38 42.9 38 52.8 38 63 C60.44 63 82.88 63 106 63 C106 73.56 106 84.12 106 95 C83.56 95 61.12 95 38 95 C38 105.89 38 116.78 38 128 C63.08 128 88.16 128 114 128 C114 139.22 114 150.44 114 162 C76.38 162 38.76 162 0 162 C0 108.54 0 55.08 0 0 Z " transform="translate(916,460)"/>
+    <path d="M0 0 C24.62625 -0.12375 24.62625 -0.12375 49.75 -0.25 C54.91366211 -0.28641602 60.07732422 -0.32283203 65.39746094 -0.36035156 C71.75439453 -0.37841797 71.75439453 -0.37841797 74.74029541 -0.3817749 C76.80396993 -0.38787485 78.86763115 -0.40185436 80.93121338 -0.42230225 C96.17303801 -0.5656441 109.82043437 -0.48991491 122 10 C135.27453307 23.48907097 137.47142772 42.52465833 137.35571289 60.5703125 C137.17930482 68.36586904 136.3092566 75.51482345 134 83 C133.7215625 83.9075 133.443125 84.815 133.15625 85.75 C129.07071759 97.3021951 120.1974387 106.77537064 109.25 112.17578125 C100.7755906 115.28012219 92.68897651 115.2622148 83.78125 115.1953125 C82.31294956 115.19157633 80.84464661 115.18873222 79.37634277 115.18673706 C75.53602051 115.17914807 71.69585263 115.15954103 67.85559082 115.1373291 C63.23492625 115.11314466 58.61420968 115.10406711 53.99349976 115.09242249 C46.99555955 115.07311323 39.99795725 115.03475807 33 115 C33 133.81 33 152.62 33 172 C22.11 172 11.22 172 0 172 C0 115.24 0 58.48 0 0 Z M33 28 C33 47.47 33 66.94 33 87 C41.415 87.0825 49.83 87.165 58.5 87.25 C61.14193359 87.28641602 63.78386719 87.32283203 66.50585938 87.36035156 C68.61848133 87.37204271 70.73111236 87.38223353 72.84375 87.390625 C73.9255957 87.41108887 75.00744141 87.43155273 76.12207031 87.45263672 C82.54465241 87.45558016 87.72688888 86.91639403 93 83 C100.50524038 74.83171465 101.03635343 64.6489576 101 54 C100.49286588 45.83889725 98.76934642 37.31398169 92.4453125 31.59375 C88.32408543 28.72324358 84.80973061 27.87455271 79.88598633 27.88647461 C78.30291687 27.88665588 78.30291687 27.88665588 76.68786621 27.88684082 C75.58044067 27.89195679 74.47301514 27.89707275 73.33203125 27.90234375 C72.31282593 27.90335083 71.29362061 27.90435791 70.24353027 27.90539551 C66.43317542 27.91063087 62.62283659 27.92459212 58.8125 27.9375 C46.0353125 27.9684375 46.0353125 27.9684375 33 28 Z " transform="translate(518,6)"/>
+    <path d="M0 0 C24.62625 -0.12375 24.62625 -0.12375 49.75 -0.25 C54.91366211 -0.28641602 60.07732422 -0.32283203 65.39746094 -0.36035156 C71.75439453 -0.37841797 71.75439453 -0.37841797 74.74029541 -0.3817749 C76.80396993 -0.38787485 78.86763115 -0.40185436 80.93121338 -0.42230225 C96.17303801 -0.5656441 109.82043437 -0.48991491 122 10 C135.27453307 23.48907097 137.47142772 42.52465833 137.35571289 60.5703125 C137.17930482 68.36586904 136.3092566 75.51482345 134 83 C133.7215625 83.9075 133.443125 84.815 133.15625 85.75 C129.07071759 97.3021951 120.1974387 106.77537064 109.25 112.17578125 C100.7755906 115.28012219 92.68897651 115.2622148 83.78125 115.1953125 C82.31294956 115.19157633 80.84464661 115.18873222 79.37634277 115.18673706 C75.53602051 115.17914807 71.69585263 115.15954103 67.85559082 115.1373291 C63.23492625 115.11314466 58.61420968 115.10406711 53.99349976 115.09242249 C46.99555955 115.07311323 39.99795725 115.03475807 33 115 C33 133.81 33 152.62 33 172 C22.11 172 11.22 172 0 172 C0 115.24 0 58.48 0 0 Z M33 28 C33 47.47 33 66.94 33 87 C41.415 87.0825 49.83 87.165 58.5 87.25 C61.14193359 87.28641602 63.78386719 87.32283203 66.50585938 87.36035156 C68.61848133 87.37204271 70.73111236 87.38223353 72.84375 87.390625 C73.9255957 87.41108887 75.00744141 87.43155273 76.12207031 87.45263672 C82.54465241 87.45558016 87.72688888 86.91639403 93 83 C100.49611712 74.8416439 101.0595538 64.642006 101 54 C100.39503886 45.56895424 98.77089345 37.67420388 92.5625 31.625 C88.25682355 28.89457103 84.76123694 27.7481205 79.65893555 27.77294922 C78.60379761 27.77319092 77.54865967 27.77343262 76.46154785 27.77368164 C75.36435425 27.78391357 74.26716064 27.79414551 73.13671875 27.8046875 C72.11952759 27.80670166 71.10233643 27.80871582 70.05432129 27.81079102 C66.26533479 27.82123172 62.47641273 27.84915429 58.6875 27.875 C50.210625 27.91625 41.73375 27.9575 33 28 Z " transform="translate(518,233)"/>
+    <path d="M0 0 C2.08203125 2.05078125 2.08203125 2.05078125 3.08203125 5.05078125 C-10.28296875 18.41578125 -10.28296875 18.41578125 -23.91796875 32.05078125 C-25.56796875 30.40078125 -27.21796875 28.75078125 -28.91796875 27.05078125 C-39.1641362 18.47745747 -50.90694459 16.91970818 -63.86328125 17.82324219 C-74.24802768 18.97326401 -84.18284711 25.22347772 -90.91796875 33.05078125 C-97.05795919 40.97490504 -101.2095454 49.95574851 -101.91796875 60.05078125 C-102.01271484 61.30375 -102.01271484 61.30375 -102.109375 62.58203125 C-102.72808372 77.43104062 -98.31772343 91.23611426 -88.29296875 102.30078125 C-79.10737298 110.97704188 -67.21875037 114.60461886 -54.8046875 114.29296875 C-44.23392514 113.40611183 -34.74654659 109.85401744 -27.12109375 102.26171875 C-25.60072435 100.50689113 -25.60072435 100.50689113 -23.91796875 98.05078125 C-19.34063035 100.4625885 -16.15074665 103.62115708 -12.60546875 107.30078125 C-8.39267276 111.60474524 -4.15956488 115.75365954 0.49609375 119.5859375 C2.29581003 121.24823702 3.66671159 123.05646718 5.08203125 125.05078125 C-9.75302984 141.39278985 -29.78473142 150.97824552 -51.91796875 152.05078125 C-53.43583984 152.13005859 -53.43583984 152.13005859 -54.984375 152.2109375 C-79.9224526 152.87556761 -103.35570149 145.56229881 -121.73999023 128.32275391 C-137.59666877 112.80299994 -145.85408308 91.77458872 -146.2109375 69.78662109 C-146.33802191 46.69856032 -142.19187653 25.50711445 -125.91796875 8.05078125 C-125.25410156 7.29667969 -124.59023437 6.54257812 -123.90625 5.765625 C-92.85227138 -27.69919854 -34.25975829 -28.37825472 0 0 Z " transform="translate(1192.91796875,474.94921875)"/>
+    <path d="M0 0 C10.23 0 20.46 0 31 0 C31 57.09 31 114.18 31 173 C12.94229184 178.6430338 12.94229184 178.6430338 6.125 179.75 C5.14273437 179.91822266 5.14273437 179.91822266 4.140625 180.08984375 C-16.22132553 183.45709238 -43.42669199 185.86066316 -62 175 C-74.50545129 165.72356822 -80.58132524 154.36283946 -83.08984375 139.12890625 C-84.13454125 132.01222057 -84.33809851 124.97413905 -84.31567383 117.79907227 C-84.31251804 115.69950093 -84.33606962 113.60135152 -84.36132812 111.50195312 C-84.44695565 93.249573 -81.42333376 74.56582857 -68.12109375 61.09765625 C-55.92610602 49.80953649 -40.81167491 48.30007874 -24.80078125 48.70703125 C-16.04011388 49.11679604 -8.83172739 51.08413631 -1 55 C-0.67 36.85 -0.34 18.7 0 0 Z M-45.375 82.0625 C-51.28066252 92.73812071 -52.18034878 103.20921453 -52.1875 115.1875 C-52.19974609 116.24775391 -52.21199219 117.30800781 -52.22460938 118.40039062 C-52.24506986 129.59227655 -51.891144 141.7722192 -43.8125 150.3125 C-31.46846903 157.71891858 -17.27139678 155.65816385 -3.81640625 152.75390625 C-1.11591662 152.28265477 -1.11591662 152.28265477 0 151 C0.10450183 149.06308497 0.13855352 147.12233765 0.14526367 145.18261719 C0.15164352 143.9375238 0.15802338 142.69243042 0.16459656 141.40960693 C0.16612562 140.03869668 0.16723937 138.66778591 0.16796875 137.296875 C0.17118065 135.89780645 0.17454467 134.49873824 0.17805481 133.09967041 C0.1840543 130.16067731 0.18589401 127.22171364 0.18530273 124.28271484 C0.18520137 120.5221932 0.19882309 116.76186146 0.21607494 113.00138474 C0.2272149 110.10855245 0.22922129 107.21576566 0.22869301 104.32291412 C0.22987129 102.93707884 0.23428456 101.55124232 0.24202538 100.16542816 C0.25185956 98.22196395 0.24767413 96.27844422 0.24291992 94.33496094 C0.24434494 93.22989197 0.24576996 92.124823 0.24723816 90.98626709 C-0.10691272 86.70865431 -1.06776223 83.9604874 -4.0625 80.875 C-15.70511176 73.44354568 -34.57045147 72.67960259 -45.375 82.0625 Z " transform="translate(1698,226)"/>
+    <path d="M0 0 C10.23 0 20.46 0 31 0 C31 56.76 31 113.52 31 172 C26.28049358 174.02264561 23.00468428 175.40068944 18.19921875 176.3515625 C17.13896484 176.56296875 16.07871094 176.774375 14.98632812 176.9921875 C13.89771484 177.20101562 12.80910156 177.40984375 11.6875 177.625 C10.61048828 177.8415625 9.53347656 178.058125 8.42382812 178.28125 C-15.96521216 183.0674699 -44.54344737 184.83693604 -66.078125 170.62890625 C-76.21678668 162.84858544 -80.66859632 149.11007946 -82.62890625 136.94921875 C-83.33823475 131.31192384 -83.73167826 125.67402316 -84 120 C-84.04253906 119.11957031 -84.08507813 118.23914063 -84.12890625 117.33203125 C-84.58431393 97.74950082 -82.19820575 75.34278082 -68.25 60.5625 C-56.14690249 49.32390945 -40.78988023 47.19232264 -24.78515625 47.63671875 C-16.21150116 48.11525643 -7.68292877 50.15853561 0 54 C0 36.18 0 18.36 0 0 Z M-44.68359375 81.3515625 C-51.57233604 89.97782139 -51.21080528 101.6054717 -51.24023438 112.03808594 C-51.24987706 114.09872807 -51.28092289 116.15834382 -51.3125 118.21875 C-51.39537458 128.59102656 -51.02055107 139.74052815 -44 148 C-37.21894126 154.78105874 -28.64639336 154.2420363 -19.68359375 154.36328125 C-15.44022853 154.19410941 -11.35420452 153.3361476 -7.20727539 152.47729492 C-6.16582745 152.26512455 -6.16582745 152.26512455 -5.10334015 152.04866791 C-3.40171181 151.70162739 -1.70078334 151.35115831 0 151 C0.0927549 142.35071089 0.16379244 133.70159346 0.20724869 125.05191517 C0.22810753 121.03532635 0.25639332 117.01907827 0.30175781 113.00268555 C0.34527746 109.12528328 0.36914992 105.24820836 0.37950897 101.37058067 C0.38688947 99.89259374 0.40130214 98.41462437 0.42292023 96.93677711 C0.45203761 94.86346609 0.45595283 92.79150077 0.45410156 90.71801758 C0.46742523 88.94930046 0.46742523 88.94930046 0.48101807 87.14485168 C-0.10399786 83.32007163 -1.28857666 81.71518889 -4 79 C-15.97518155 72.90354394 -34.14625862 71.87657451 -44.68359375 81.3515625 Z " transform="translate(1313,0)"/>
+    <path d="M0 0 C10.23 0 20.46 0 31 0 C31.33 18.48 31.66 36.96 32 56 C36.62 54.35 41.24 52.7 46 51 C60.46539443 47.38365139 79.03030549 46.64927562 92.375 54.1875 C102.52159282 61.42896308 106.92854353 71.37370393 109.05297852 83.45703125 C110.44629366 92.78440873 110.24867079 102.10924255 110.1953125 111.51953125 C110.19157437 113.47393142 110.18873119 115.42833348 110.18673706 117.38273621 C110.17916351 122.48391043 110.15957021 127.58496765 110.1373291 132.68609619 C110.11673413 137.90855324 110.10770638 143.13102952 110.09765625 148.35351562 C110.07631735 158.56906964 110.04118767 168.78450671 110 179 C99.77 179 89.54 179 79 179 C78.98541748 176.69999023 78.97083496 174.39998047 78.95581055 172.03027344 C78.90524326 164.39069544 78.83861055 156.75131656 78.76428509 149.11193466 C78.71975141 144.48479743 78.68045887 139.8577448 78.65356445 135.23046875 C78.62736051 130.7563757 78.58684033 126.28261127 78.53681374 121.80872345 C78.52025967 120.11053843 78.50867464 118.41229672 78.50238609 116.71404266 C78.77831909 98.63054823 78.77831909 98.63054823 71 83 C63.47333054 77.60384951 55.19773782 77.55646629 46.3125 78.6875 C41.05339676 79.60023693 37.31274306 80.86345959 33 84 C31.33121557 87.33756887 31.81918235 91.09226197 31.79467773 94.76416016 C31.77982834 96.12522133 31.77982834 96.12522133 31.76467896 97.51377869 C31.73301391 100.5221798 31.70828676 103.53059673 31.68359375 106.5390625 C31.66302854 108.62129128 31.64203219 110.70351584 31.62062073 112.78573608 C31.5653553 118.27332145 31.51596576 123.76094476 31.46777344 129.24859619 C31.41759103 134.84545276 31.36188797 140.44225404 31.30664062 146.0390625 C31.19900436 157.02599624 31.09808153 168.0129768 31 179 C20.77 179 10.54 179 0 179 C0 119.93 0 60.86 0 0 Z " transform="translate(1226,226)"/>
+    <path d="M0 0 C12.81934907 13.33777863 11.92587651 31.86680508 11.8203125 49.16796875 C11.81657357 50.98784732 11.81373077 52.80772793 11.81173706 54.62760925 C11.80416978 59.37368514 11.78458221 64.11963491 11.7623291 68.86566162 C11.74172029 73.72617895 11.73270347 78.58671702 11.72265625 83.44726562 C11.7013285 92.95187775 11.66727798 102.45639706 11.625 111.9609375 C6.32371192 114.17479508 1.1918983 116.30300004 -4.46875 117.41015625 C-6.04462891 117.72243164 -6.04462891 117.72243164 -7.65234375 118.04101562 C-8.71582031 118.24146484 -9.77929688 118.44191406 -10.875 118.6484375 C-11.93847656 118.86048828 -13.00195312 119.07253906 -14.09765625 119.29101562 C-36.42606465 123.63341161 -64.72423702 126.10188564 -85.375 114.9609375 C-91.91814618 110.33099196 -95.36739155 103.6567699 -97.375 95.9609375 C-99.72630823 82.06055649 -100.23478659 65.40345529 -92.6875 53.0234375 C-85.57957329 43.48200879 -76.6934141 40.50687505 -65.3125 38.7734375 C-49.98926035 36.95542602 -34.47121769 37.70718961 -19.375 40.9609375 C-19.75838338 29.82316358 -19.75838338 29.82316358 -25.625 20.7109375 C-32.82261734 16.13063556 -40.53525447 16.61216272 -48.8125 16.6484375 C-50.06063477 16.65117676 -51.30876953 16.65391602 -52.59472656 16.65673828 C-61.87192589 16.76153137 -70.39479499 17.64140587 -79.375 19.9609375 C-80.84872963 20.32904183 -82.32269206 20.69621528 -83.796875 21.0625 C-85.56804688 21.50722656 -85.56804688 21.50722656 -87.375 21.9609375 C-88.21964056 18.58866513 -89.04866647 15.21273829 -89.875 11.8359375 C-90.11347656 10.88460937 -90.35195313 9.93328125 -90.59765625 8.953125 C-91.75285933 4.20028949 -92.70716612 -0.10639559 -92.375 -5.0390625 C-23.0665441 -19.80384214 -23.0665441 -19.80384214 0 0 Z M-62.875 65.8984375 C-65.86268463 70.00650387 -65.56552909 74.37011691 -65.625 79.3359375 C-65.65078125 80.62242187 -65.6765625 81.90890625 -65.703125 83.234375 C-65.23008202 88.60679174 -63.74930322 91.80527343 -59.625 95.2734375 C-55.95520555 97.1789077 -53.49984381 97.69045594 -49.375 97.9609375 C-48.61832031 98.0125 -47.86164062 98.0640625 -47.08203125 98.1171875 C-37.63630579 98.46014879 -27.35075398 96.95285549 -18.375 93.9609375 C-18.375 83.7309375 -18.375 73.5009375 -18.375 62.9609375 C-30.57795854 61.21708317 -30.57795854 61.21708317 -42.75 60.6484375 C-43.50748535 60.65262695 -44.2649707 60.65681641 -45.04541016 60.66113281 C-51.8281778 60.79845354 -57.41118187 61.66397845 -62.875 65.8984375 Z " transform="translate(819.375,59.0390625)"/>
+    <path d="M0 0 C12.53069335 13.03744933 11.9203163 30.50465993 11.8203125 47.41015625 C11.81657561 49.27773384 11.81373184 51.14531341 11.81173706 53.01289368 C11.80415377 57.89380443 11.7845517 62.77459342 11.7623291 67.65545654 C11.74175553 72.6498449 11.73271088 77.64425322 11.72265625 82.63867188 C11.7013001 92.41281349 11.6672293 102.18686531 11.625 111.9609375 C6.32371192 114.17479508 1.1918983 116.30300004 -4.46875 117.41015625 C-6.04462891 117.72243164 -6.04462891 117.72243164 -7.65234375 118.04101562 C-8.71582031 118.24146484 -9.77929688 118.44191406 -10.875 118.6484375 C-11.93847656 118.86048828 -13.00195312 119.07253906 -14.09765625 119.29101562 C-35.33976357 123.42214938 -64.66392171 126.70925108 -84.296875 115.45703125 C-92.80547102 109.33148186 -96.14546882 101.21105432 -98.125 91.1484375 C-98.23853984 89.75473601 -98.31728734 88.35806469 -98.375 86.9609375 C-98.4265625 85.93355469 -98.478125 84.90617187 -98.53125 83.84765625 C-98.87002054 71.15787652 -97.41751071 58.1649094 -88.8828125 48.22265625 C-77.87437232 37.60925579 -59.82434625 37.57935269 -45.515625 37.76171875 C-36.41337878 38.10491103 -27.34076807 39.41078134 -18.375 40.9609375 C-18.80040338 38.56238652 -19.2398024 36.16784009 -19.6875 33.7734375 C-19.86442383 32.76313477 -19.86442383 32.76313477 -20.04492188 31.73242188 C-20.84212298 27.5420058 -21.51396276 24.16507785 -24.375 20.9609375 C-31.93621579 16.33299336 -39.87991195 16.36945718 -48.5 16.5234375 C-49.78156982 16.5352002 -51.06313965 16.54696289 -52.38354492 16.55908203 C-61.70061403 16.72785027 -70.35936915 17.60715603 -79.375 19.9609375 C-80.84733011 20.32943056 -82.31999321 20.69659545 -83.79296875 21.0625 C-85.56607422 21.50722656 -85.56607422 21.50722656 -87.375 21.9609375 C-88.21964056 18.58866513 -89.04866647 15.21273829 -89.875 11.8359375 C-90.11347656 10.88460938 -90.35195313 9.93328125 -90.59765625 8.953125 C-91.75285933 4.20028949 -92.70716612 -0.10639559 -92.375 -5.0390625 C-65.03224989 -11.28363736 -23.44419035 -20.12807132 0 0 Z M-62.875 66.4609375 C-66.67287453 72.79072839 -66.31499659 81.19722597 -64.9140625 88.296875 C-63.25146759 92.77610128 -60.56774616 94.90411863 -56.375 96.9609375 C-53.5759042 97.5115793 -51.18604351 97.84142918 -48.375 97.9609375 C-47.70855469 98.00089844 -47.04210937 98.04085937 -46.35546875 98.08203125 C-36.82931087 98.38248521 -27.48782953 96.56460308 -18.375 93.9609375 C-18.375 83.7309375 -18.375 73.5009375 -18.375 62.9609375 C-30.30624505 61.20121435 -30.30624505 61.20121435 -42.1875 60.6484375 C-42.95513672 60.63232422 -43.72277344 60.61621094 -44.51367188 60.59960938 C-51.26334508 60.59392305 -57.96656382 61.55250132 -62.875 66.4609375 Z " transform="translate(762.375,286.0390625)"/>
+    <path d="M0 0 C10.63987709 9.33944767 14.72834129 25.97828458 15.8203125 39.48046875 C17.79577668 89.10351871 17.79577668 89.10351871 2.12109375 107.2578125 C-11.38246216 120.30284359 -28.95971606 121.83515888 -46.86279297 121.78491211 C-63.57012845 121.4884593 -79.43969566 118.08293818 -91.4453125 105.65234375 C-106.20744735 87.16642714 -105.52485441 58.67988582 -103.09375 36.41357422 C-101.5496294 23.54847612 -97.84995523 9.7209468 -88.1796875 0.48046875 C-64.76484057 -17.527894 -23.97397352 -16.71303889 0 0 Z M-65.4921875 20.73046875 C-71.43355629 30.41269937 -71.39157027 40.68232738 -71.41992188 51.74536133 C-71.429557 54.01226506 -71.46059258 56.27823302 -71.4921875 58.54492188 C-71.65711962 75.66810812 -71.65711962 75.66810812 -64.1796875 90.48046875 C-57.49747776 95.63133876 -52.07579022 95.70846561 -43.9296875 95.79296875 C-43.01316406 95.82197266 -42.09664062 95.85097656 -41.15234375 95.88085938 C-33.35302516 95.95317831 -28.09372033 94.20023272 -22.3671875 88.85546875 C-12.40945306 75.54496177 -14.91548642 50.53495466 -16.8671875 35.10546875 C-18.23665829 27.93250636 -20.56157336 21.67113568 -26.2421875 16.91796875 C-32.05693622 14.07245342 -37.55441327 14.23088264 -43.9296875 14.16796875 C-44.89390625 14.13896484 -45.858125 14.10996094 -46.8515625 14.08007812 C-54.41542546 14.0132777 -59.98402051 15.37117114 -65.4921875 20.73046875 Z " transform="translate(1453.1796875,286.51953125)"/>
+    <path d="M0 0 C12.33441394 11.87042344 16.54925938 27.11195823 17.01522827 43.93711853 C17.06375698 46.9075127 17.07429581 49.87666133 17.06567383 52.84741211 C17.06251859 55.11165827 17.08604891 57.3745864 17.11132812 59.63867188 C17.1907676 77.8115332 14.09348467 95.78326311 1.19921875 109.45703125 C-12.02440727 121.92321807 -31.54886358 122.50752144 -48.68359375 122.08984375 C-62.95777033 121.5046972 -77.13213942 118.45414985 -88.1875 108.75 C-100.55614464 94.78439112 -102.44402929 75.42399357 -102.49023438 57.63696289 C-102.49984079 55.41187698 -102.53087503 53.18775666 -102.5625 50.96289062 C-102.69670999 32.72323411 -100.03257381 15.53363792 -87.3203125 1.71484375 C-67.98833459 -17.22766208 -20.51363251 -17.50050251 0 0 Z M-64.5625 21 C-70.79890791 31.39401319 -70.45164865 43.18812094 -70.5 54.9375 C-70.520625 56.16726563 -70.54125 57.39703125 -70.5625 58.6640625 C-70.60655332 69.14875364 -70.14433276 81.43347735 -63.80615234 90.27783203 C-58.85702221 95.15863404 -52.13025701 96.32004071 -45.43359375 96.359375 C-44.54800781 96.34390625 -43.66242188 96.3284375 -42.75 96.3125 C-41.42162109 96.33570313 -41.42162109 96.33570313 -40.06640625 96.359375 C-33.36974299 96.32004071 -26.64297779 95.15863404 -21.69384766 90.27783203 C-14.60910978 80.39172427 -14.76704162 66.44801409 -14.875 54.8125 C-14.86339844 53.56210937 -14.85179687 52.31171875 -14.83984375 51.0234375 C-14.87162995 40.78827994 -14.93214079 27.75760428 -22.25 19.8125 C-29.07114423 14.55453466 -34.67836962 14.58212135 -43 14.5 C-43.96421875 14.47099609 -44.9284375 14.44199219 -45.921875 14.41210938 C-53.48254887 14.34533712 -58.99368641 15.73220336 -64.5625 21 Z " transform="translate(1584.25,286.1875)"/>
+    <path d="M0 0 C43.56 0 87.12 0 132 0 C132 11.22 132 22.44 132 34 C116.82 34 101.64 34 86 34 C86 76.24 86 118.48 86 162 C72.8 162 59.6 162 46 162 C46 119.76 46 77.52 46 34 C30.82 34 15.64 34 0 34 C0 22.78 0 11.56 0 0 Z " transform="translate(1212,460)"/>
+    <path d="M0 0 C11.93654625 10.46094671 14.62706186 27.37251458 15.76953125 42.30078125 C16.64719893 59.35261052 16.64719893 59.35261052 15.08203125 65.61328125 C-11.31796875 65.61328125 -37.71796875 65.61328125 -64.91796875 65.61328125 C-63.43111615 79.27469915 -63.43111615 79.27469915 -56.3515625 90.90234375 C-49.45769496 95.18980499 -42.10525973 95.97365393 -34.16796875 95.92578125 C-32.80273071 95.92276001 -32.80273071 95.92276001 -31.40991211 95.91967773 C-22.73857896 95.79448428 -14.36301919 94.58356051 -5.85595703 92.97705078 C-3.21663667 92.48163791 -0.56820305 92.04588685 2.08203125 91.61328125 C6.48977612 108.3217095 6.48977612 108.3217095 7.08203125 116.61328125 C-13.36216466 125.55761696 -43.68629027 127.54143285 -64.81689453 119.92919922 C-77.29679 114.91850342 -86.6997416 106.40664778 -92.03515625 94.01953125 C-100.82444498 71.18021163 -100.90315625 41.48183139 -91.91796875 18.61328125 C-87.25539929 8.1710684 -80.33172471 0.48073722 -69.91796875 -4.38671875 C-48.88089701 -12.21621156 -18.98685662 -13.72776803 0 0 Z M-59.91796875 23.61328125 C-63.16901858 29.65689953 -64.05156995 34.68209082 -64.91796875 41.61328125 C-48.08796875 41.61328125 -31.25796875 41.61328125 -13.91796875 41.61328125 C-13.91796875 32.92794211 -14.24401754 25.68441637 -20.23046875 19.05078125 C-32.25990353 12.61643241 -50.35890965 13.16500735 -59.91796875 23.61328125 Z " transform="translate(968.91796875,284.38671875)"/>
+    <path d="M0 0 C10.03221753 8.94412452 13.22910835 22.79125842 15.05078125 35.54296875 C15.05078125 45.44296875 15.05078125 55.34296875 15.05078125 65.54296875 C-11.34921875 65.54296875 -37.74921875 65.54296875 -64.94921875 65.54296875 C-63.57516309 79.20526401 -63.57516309 79.20526401 -56.94921875 90.54296875 C-42.01003599 100.78524821 -18.8598911 95.47950527 -2.42578125 92.41796875 C-0.93308178 92.12893366 0.55932526 91.83835324 2.05078125 91.54296875 C4.25670157 99.82893049 5.88588444 108.04607435 7.05078125 116.54296875 C1.85116505 118.81780084 -3.31625209 120.12968266 -8.88671875 121.16796875 C-9.54220703 121.29083252 -10.19769531 121.41369629 -10.87304688 121.5402832 C-33.38516769 125.57101954 -56.95171574 125.80676909 -76.94921875 113.54296875 C-89.15749397 104.56787615 -94.32098382 90.98409519 -96.76171875 76.48046875 C-100.20989902 53.55641278 -99.38541066 26.82608673 -85.42578125 7.42578125 C-67.83503427 -14.45942039 -21.92999388 -16.39256056 0 0 Z M-59.94921875 23.54296875 C-63.20026858 29.58658703 -64.08281995 34.61177832 -64.94921875 41.54296875 C-48.11921875 41.54296875 -31.28921875 41.54296875 -13.94921875 41.54296875 C-13.94921875 32.94628803 -14.0174055 27.50953961 -19.07421875 20.66796875 C-30.63771848 12.12103417 -50.03858172 12.710412 -59.94921875 23.54296875 Z " transform="translate(1200.94921875,57.45703125)"/>
+    <path d="M0 0 C11.19095856 10.02066224 13.77235816 25.42394282 14.83277893 39.65818787 C15.22935502 46.98780656 15.16452746 54.31806014 15.140625 61.65625 C15.13875515 63.36402851 15.13733393 65.07180755 15.13633728 66.77958679 C15.13255667 71.22970108 15.12276557 75.67978166 15.1116333 80.12988281 C15.10132225 84.68879745 15.09681909 89.24771764 15.09179688 93.80664062 C15.08113836 102.71876704 15.06357881 111.63085979 15.04296875 120.54296875 C4.48296875 120.54296875 -6.07703125 120.54296875 -16.95703125 120.54296875 C-16.97161377 118.11131348 -16.98619629 115.6796582 -17.0012207 113.17431641 C-17.05171151 105.11164295 -17.11833172 97.04915969 -17.19274616 88.98667336 C-17.23734384 84.1016469 -17.27662301 79.21670181 -17.3034668 74.33154297 C-17.32960595 69.61108025 -17.37008245 64.89093243 -17.42021751 60.17066574 C-17.43681477 58.37592888 -17.44837328 56.58113764 -17.45464516 54.78633499 C-17.17938002 39.11741883 -17.17938002 39.11741883 -23.26953125 25.04296875 C-29.27900969 19.45275625 -37.14559624 19.80776316 -44.95703125 19.54296875 C-51.55703125 20.20296875 -58.15703125 20.86296875 -64.95703125 21.54296875 C-64.95703125 54.21296875 -64.95703125 86.88296875 -64.95703125 120.54296875 C-75.18703125 120.54296875 -85.41703125 120.54296875 -95.95703125 120.54296875 C-95.95703125 81.27296875 -95.95703125 42.00296875 -95.95703125 1.54296875 C-84.68830121 -2.96452327 -84.68830121 -2.96452327 -80.73046875 -3.87109375 C-79.85261719 -4.07387939 -78.97476563 -4.27666504 -78.0703125 -4.4855957 C-77.16667969 -4.68241943 -76.26304687 -4.87924316 -75.33203125 -5.08203125 C-74.36910156 -5.2936792 -73.40617188 -5.50532715 -72.4140625 -5.72338867 C-49.64374693 -10.59922272 -19.99041256 -14.88308161 0 0 Z " transform="translate(1094.95703125,284.45703125)"/>
+    <path d="M0 0 C13.66001276 14.1300347 13.39755435 36.06591388 13.234375 54.41015625 C13.2287633 56.29300596 13.22450067 58.17586012 13.22151184 60.05871582 C13.21018675 64.95770876 13.18082946 69.85642476 13.1473999 74.75531006 C13.11642932 79.77693946 13.10294948 84.79861464 13.08789062 89.8203125 C13.05594486 99.6316502 13.00328151 109.44271162 12.94140625 119.25390625 C2.71140625 119.25390625 -7.51859375 119.25390625 -18.05859375 119.25390625 C-18.08832275 115.84933105 -18.08832275 115.84933105 -18.11865234 112.37597656 C-18.18587135 104.83621978 -18.26350425 97.29659532 -18.34612083 89.75699234 C-18.39584588 85.19040146 -18.44217592 80.62383109 -18.48046875 76.05712891 C-18.51762473 71.64145512 -18.56406229 67.22596361 -18.61665726 62.81044769 C-18.63504159 61.13458233 -18.6502069 59.45867814 -18.66193771 57.78275299 C-18.48295035 40.18312079 -18.48295035 40.18312079 -24.25390625 23.875 C-30.25884684 18.48095163 -37.92062449 18.84598116 -45.49609375 19.00390625 C-46.48158203 19.0090625 -47.46707031 19.01421875 -48.48242188 19.01953125 C-54.46513508 19.08296625 -60.05150557 19.58645201 -66.05859375 20.25390625 C-66.05859375 52.92390625 -66.05859375 85.59390625 -66.05859375 119.25390625 C-76.28859375 119.25390625 -86.51859375 119.25390625 -97.05859375 119.25390625 C-97.05859375 79.98390625 -97.05859375 40.71390625 -97.05859375 0.25390625 C-71.62208659 -12.46434733 -23.38545756 -19.83548298 0 0 Z " transform="translate(1074.05859375,58.74609375)"/>
+    <path d="M0 0 C10.91947477 11.72115773 13.354671 28.62381451 13.28149414 44.02539062 C13.28164017 44.84585876 13.28178619 45.6663269 13.28193665 46.51165771 C13.28124581 49.1952997 13.27349264 51.8788703 13.265625 54.5625 C13.26375787 56.43436648 13.26233536 58.30623344 13.26133728 60.17810059 C13.25753534 65.08367279 13.24772507 69.98921497 13.2366333 74.89477539 C13.22636905 79.9090128 13.22182895 84.9232551 13.21679688 89.9375 C13.20610055 99.76043192 13.18852275 109.58333376 13.16796875 119.40625 C2.93796875 119.40625 -7.29203125 119.40625 -17.83203125 119.40625 C-17.86176025 116.05496948 -17.86176025 116.05496948 -17.89208984 112.63598633 C-17.95935771 105.2079946 -18.0369891 97.78013628 -18.11955833 90.35229969 C-18.16924915 85.85411909 -18.21557874 81.35595893 -18.25390625 76.85766602 C-18.29110642 72.50682537 -18.33755429 68.15616814 -18.39009476 63.80548668 C-18.40845613 62.15556787 -18.42362939 60.50561004 -18.43537521 58.85563087 C-17.96677595 40.13981863 -17.96677595 40.13981863 -24.83203125 23.40625 C-29.34953966 20.0181187 -33.39026178 19.28050469 -38.9375 19.2734375 C-39.92169922 19.27214844 -40.90589844 19.27085938 -41.91992188 19.26953125 C-43.45422852 19.27533203 -43.45422852 19.27533203 -45.01953125 19.28125 C-46.52483398 19.27544922 -46.52483398 19.27544922 -48.06054688 19.26953125 C-49.05119141 19.27082031 -50.04183594 19.27210937 -51.0625 19.2734375 C-51.95348389 19.27456543 -52.84446777 19.27569336 -53.76245117 19.27685547 C-57.7996344 19.44703817 -61.8159771 19.96002176 -65.83203125 20.40625 C-65.83203125 53.07625 -65.83203125 85.74625 -65.83203125 119.40625 C-76.06203125 119.40625 -86.29203125 119.40625 -96.83203125 119.40625 C-96.83203125 80.13625 -96.83203125 40.86625 -96.83203125 0.40625 C-92.61035356 -1.70458885 -89.75510286 -3.0532211 -85.375 -4.12890625 C-83.84311035 -4.50571533 -83.84311035 -4.50571533 -82.28027344 -4.89013672 C-80.66620605 -5.26936279 -80.66620605 -5.26936279 -79.01953125 -5.65625 C-77.90094727 -5.91937988 -76.78236328 -6.18250977 -75.62988281 -6.45361328 C-52.50477362 -11.74438819 -19.45650125 -16.92591153 0 0 Z " transform="translate(945.83203125,58.59375)"/>
+    <path d="M0 0 C0 11.22 0 22.44 0 34 C13.53 34 27.06 34 41 34 C41 42.91 41 51.82 41 61 C27.47 61 13.94 61 0 61 C0.06767787 69.08633809 0.13815085 77.1718015 0.2355423 85.25769806 C0.28009951 89.02358448 0.31955565 92.78936231 0.34643555 96.55541992 C0.37255354 100.18663302 0.41301461 103.81743527 0.46318626 107.44839287 C0.47979788 108.82972519 0.49134757 110.21112848 0.49761391 111.59254646 C0.42966024 121.73506493 0.42966024 121.73506493 4 131 C9.28194927 135.26448836 15.45522716 135.1371659 22 135 C28.05424202 134.33245532 34.0292987 133.18609891 40 132 C40.86905722 135.57989022 41.71762696 139.16433193 42.5625 142.75 C42.9327832 144.27367187 42.9327832 144.27367187 43.31054688 145.828125 C43.65375977 147.29765625 43.65375977 147.29765625 44.00390625 148.796875 C44.21861572 149.69760742 44.4333252 150.59833984 44.65454102 151.52636719 C45.00600309 154.04298464 44.80151737 155.61250145 44 158 C41.50145233 158.65192688 39.0013863 159.29663064 36.5 159.9375 C35.45585938 160.21110352 35.45585938 160.21110352 34.390625 160.49023438 C17.87750826 164.69496317 -2.40365012 165.73905856 -17.7421875 157.46875 C-24.57318504 153.0250561 -27.73991134 146.65292597 -30 139 C-31.92639799 129.22199823 -32.27416721 119.567668 -32.1953125 109.6328125 C-32.19156909 108.21792809 -32.18872842 106.80304104 -32.18673706 105.38815308 C-32.1792049 101.71560137 -32.15964998 98.04321514 -32.1373291 94.37072754 C-32.11664222 90.60264319 -32.1076872 86.83453136 -32.09765625 83.06640625 C-32.07639091 75.71085435 -32.04129789 68.3554717 -32 61 C-38.6 61 -45.2 61 -52 61 C-52 52.09 -52 43.18 -52 34 C-45.4 34 -38.8 34 -32 34 C-32 27.07 -32 20.14 -32 13 C-25.33191658 9.44368884 -18.50697638 6.49827855 -11.5 3.6875 C-10.60313477 3.32591797 -9.70626953 2.96433594 -8.78222656 2.59179688 C-7.9362793 2.25599609 -7.09033203 1.92019531 -6.21875 1.57421875 C-5.0730957 1.11921997 -5.0730957 1.11921997 -3.90429688 0.6550293 C-2 0 -2 0 0 0 Z " transform="translate(1171,245)"/>
+    <path d="M0 0 C13.53 0 27.06 0 41 0 C41 53.46 41 106.92 41 162 C27.47 162 13.94 162 0 162 C0 108.54 0 55.08 0 0 Z " transform="translate(694,460)"/>
+    <path d="M0 0 C10.23 0 20.46 0 31 0 C31.01981934 4.32963867 31.03963867 8.65927734 31.06005859 13.12011719 C31.12704577 27.44520023 31.20458645 41.7702119 31.28752708 56.09521103 C31.33754415 64.77813728 31.38398787 73.46105461 31.421875 82.14404297 C31.45492554 89.71646544 31.49482785 97.28881633 31.54279006 104.86115956 C31.56792587 108.86671305 31.58974447 112.87221986 31.60334396 116.87783051 C31.61628262 120.65680344 31.63846088 124.43561519 31.66738319 128.21449852 C31.68061471 130.24465685 31.68435749 132.27487028 31.68769836 134.30506897 C31.77881405 144.39770326 32.03010542 154.54086171 37.125 163.5 C40 168.61722488 40 168.61722488 40 173 C36.28048329 174.7093778 32.54807827 176.38854861 28.8125 178.0625 C27.75740234 178.54783203 26.70230469 179.03316406 25.61523438 179.53320312 C24.59365234 179.98759766 23.57207031 180.44199219 22.51953125 180.91015625 C21.58214111 181.33433838 20.64475098 181.75852051 19.67895508 182.19555664 C16.62720249 183.11194457 15.0047734 182.99065181 12 182 C2.2227699 172.52830834 -0.03926389 157.42959585 -0.36076355 144.42567444 C-0.36931613 141.73054707 -0.36237107 139.03872094 -0.34057617 136.34399414 C-0.33972718 134.84426389 -0.34021033 133.34453239 -0.34190369 131.84480286 C-0.34275446 127.82504514 -0.32527995 123.80556324 -0.30418181 119.78586888 C-0.28525958 115.56587373 -0.28365246 111.34587027 -0.28010559 107.12583923 C-0.27083032 99.15768603 -0.24627863 91.18965825 -0.21605712 83.22155994 C-0.18237129 74.14038692 -0.16599167 65.05920749 -0.15097082 55.97798741 C-0.11972431 37.318573 -0.06476973 18.65933024 0 0 Z " transform="translate(669,0)"/>
+    <path d="M0 0 C0.91458984 -0.00386719 1.82917969 -0.00773437 2.77148438 -0.01171875 C3.64482422 -0.01042969 4.51816406 -0.00914062 5.41796875 -0.0078125 C6.21356201 -0.00668457 7.00915527 -0.00555664 7.82885742 -0.00439453 C9.8125 0.125 9.8125 0.125 11.8125 1.125 C11.8125 11.025 11.8125 20.925 11.8125 31.125 C9.1725 30.795 6.5325 30.465 3.8125 30.125 C-7.83720099 29.51739273 -19.73870798 29.37214501 -29.1875 37.125 C-31.76858614 40.99662921 -31.49466625 44.23477344 -31.50634766 48.72729492 C-31.51639328 49.60555435 -31.5264389 50.48381378 -31.53678894 51.38868713 C-31.56770214 54.29427429 -31.58467867 57.19976897 -31.6015625 60.10546875 C-31.6202676 62.11901144 -31.63984052 64.13254623 -31.6602478 66.14607239 C-31.71164448 71.44785923 -31.75122987 76.74967152 -31.78839111 82.05157471 C-31.82838354 87.46087983 -31.87949758 92.87007846 -31.9296875 98.27929688 C-32.02653608 108.894464 -32.1098846 119.5096748 -32.1875 130.125 C-42.4175 130.125 -52.6475 130.125 -63.1875 130.125 C-63.1875 88.545 -63.1875 46.965 -63.1875 4.125 C-52.9575 4.125 -42.7275 4.125 -32.1875 4.125 C-31.8575 6.105 -31.5275 8.085 -31.1875 10.125 C-30.40375 9.3825 -29.62 8.64 -28.8125 7.875 C-20.47151162 0.90106198 -10.41431933 -0.04460094 0 0 Z " transform="translate(855.1875,274.875)"/>
+    <path d="M0 0 C5.18421397 4.57318323 8.61721637 9.27453606 9.3359375 16.26953125 C9.4271634 24.54371997 9.17810264 30.58428015 3.3515625 36.7421875 C-3.14785764 42.67397269 -8.86061866 43.46296445 -17.55078125 43.30859375 C-23.915533 42.7391539 -27.90824421 40.4078472 -32.3125 35.875 C-36.67891069 30.27979067 -38.35712283 23.92005942 -38 16.875 C-37.02860856 10.22149088 -33.86018225 5.86018225 -29.1875 1.1875 C-19.69786264 -5.32499623 -10.03688355 -5.85892877 0 0 Z M-24 6 C-24 6.33 -24 6.66 -24 7 C-22.89140625 7.02578125 -21.7828125 7.0515625 -20.640625 7.078125 C-19.17704453 7.13441656 -17.71350438 7.19176367 -16.25 7.25 C-15.52039062 7.26417969 -14.79078125 7.27835938 -14.0390625 7.29296875 C-10.50828285 7.45345873 -8.37606523 7.71691468 -5.51953125 9.8671875 C-4 12 -4 12 -3.4375 14.875 C-4.208845 19.16025002 -6.02067311 20.87170676 -9 24 C-8.21718695 25.33855056 -7.42348123 26.67073644 -6.625 28 C-6.18414063 28.7425 -5.74328125 29.485 -5.2890625 30.25 C-4.86367187 30.8275 -4.43828125 31.405 -4 32 C-3.34 32 -2.68 32 -2 32 C1.65141087 27.61830696 2.13457047 22.52579994 2 17 C1.16837751 12.65625751 -0.22331938 9.79767198 -3.3125 6.625 C-11.00071232 1.97631348 -16.21275449 2.33541388 -24 6 Z M-25 7 C-28.94904417 12.55334336 -30.45692984 16.14605239 -30 23 C-28.47033564 27.37046959 -27.29448081 29.70551919 -24 33 C-24 24.42 -24 15.84 -24 7 C-24.33 7 -24.66 7 -25 7 Z M-17 12 C-17 13.65 -17 15.3 -17 17 C-14.69 17 -12.38 17 -10 17 C-10 15.68 -10 14.36 -10 13 C-12.31 12.67 -14.62 12.34 -17 12 Z M-17 23 C-17 26.3 -17 29.6 -17 33 C-18.98 33 -20.96 33 -23 33 C-21.2147863 35.27810098 -20.35802152 35.94916641 -17.44140625 36.36328125 C-16.49136719 36.34652344 -15.54132813 36.32976562 -14.5625 36.3125 C-13.61503906 36.30863281 -12.66757813 36.30476563 -11.69140625 36.30078125 C-8.99410823 35.99934156 -7.31514072 35.37375963 -5 34 C-5 33.67 -5 33.34 -5 33 C-6.98 33 -8.96 33 -11 33 C-11.2475 32.0925 -11.495 31.185 -11.75 30.25 C-13.03981342 26.89648511 -14.31971042 25.32291764 -17 23 Z " transform="translate(1791,230)"/>
+</svg>
+
+              </span>
+          </a>
+
+          <div class="site-footer-branding-info-text">
+            
+            
+              
+              <p>Planned Parenthood Federation of America, Inc. (PPFA) works to protect and expand access to sexual and reproductive health care and education, and provides support to its member affiliates. Planned Parenthood affiliates are separately incorporated public charities that operate health centers across the U.S. as trusted sources of health care and education for people of all genders in communities across the country.
+
+
+PPFA is tax-exempt under Internal Revenue Code section 501(c)(3) -  EIN 13-1644147. Donations are tax-deductible to the fullest extent allowable under the law.</p>
+              
+            
+            
+          </div>
+        </div>
+        <div class="site-footer-actions">
+          <a
+            href="tel:1-800-230-7526"
+            class="button hollow theme-white"
+            rel="noreferrer"
+            data-cta-button-name="Call Planned Parenthood">Call Planned Parenthood</a>
+
+          <a
+            
+              href="https://www.weareplannedparenthood.org/onlineactions/cOJVhOyrzkq4uBcxVekXFA2?sourceid=1000066&amp;affiliateID=0558500000&amp;affName=Planned+Parenthood+Direct"
+            
+            class="button hollow theme-white"
+            target="_blank"
+            rel="external noreferrer"
+            data-cta-button-name="Donate">Donate</a>
+        </div>
+
+        
+        
+        
+<nav class="social-follow" aria-label="Follow us on social media"
+  >
+  
+  <a
+    href="https://www.instagram.com/plannedparenthooddirect/"
+    class="social social-instagram"
+    data-dialog-target="true"
+    data-element="social-1"
+    rel="external noreferrer noopener "
+    target="_blank"
+    data-social-network="Instagram"
+    data-social-account="Instagram"
+    aria-label="Follow us on instagram"
+    >
+      
+
+
+
+
+  
+  <svg class="icon icon-small" aria-hidden="true">
+    <title>Follow us on</title>
+    <use xlink:href="/static/icons/sprite.1d585ec9e2de.svg#instagram"></use>
+  </svg>
+
+
+  </a>
+  
+  
+  <a
+    href="https://www.facebook.com/people/Planned-Parenthood-Direct/100076174478170/"
+    class="social social-facebook"
+    data-dialog-target="true"
+    data-element="social-2"
+    rel="external noreferrer noopener "
+    target="_blank"
+    data-social-network="Facebook"
+    data-social-account="Facebook"
+    aria-label="Follow us on facebook"
+    >
+      
+
+
+
+
+  
+  <svg class="icon icon-small" aria-hidden="true">
+    <title>Follow us on</title>
+    <use xlink:href="/static/icons/sprite.1d585ec9e2de.svg#facebook"></use>
+  </svg>
+
+
+  </a>
+  
+  
+  <a
+    href="https://www.tiktok.com/@plannedparenthooddirect"
+    class="social social-tiktok"
+    data-dialog-target="true"
+    data-element="social-3"
+    rel="external noreferrer noopener "
+    target="_blank"
+    data-social-network="TikTok"
+    data-social-account="TikTok"
+    aria-label="Follow us on tiktok"
+    >
+      
+
+
+
+
+  
+  <svg class="icon icon-small" aria-hidden="true">
+    <title>Follow us on</title>
+    <use xlink:href="/static/icons/sprite.1d585ec9e2de.svg#tiktok"></use>
+  </svg>
+
+
+  </a>
+  
+  
+</nav>
+
+      </div>
+
+      
+      
+        
+
+
+
+<nav class="site-footer-nav" data-test="footer-nav" aria-label="Secondary Navigation">
+  <ul
+    class="menu"
+    data-responsive-accordion-menu=""
+    data-media-queries="small,smedium"
+    >
+
+    
+      
+
+
+
+
+
+<li>
+  
+  
+    <a class="site-footer-nav-heading"
+       href="https://www.plannedparenthood.org/planned-parenthood-direct/terms-of-use"
+       rel="
+            "
+       
+       
+       data-footer-category="Terms of Use"
+       data-test="footer-nav-link">Terms of Use</a>
+  
+
+  
+  <a
+    href="#"
+    class="site-footer-nav-toggler">Toggle Navigation</a>
+  
+  
+</li>
+
+
+
+
+
+
+
+<li>
+  
+  
+    <a class="site-footer-nav-heading"
+       href="https://www.plannedparenthood.org/planned-parenthood-direct/privacy-notice"
+       rel="
+            "
+       
+       
+       data-footer-category="Privacy Notice"
+       data-test="footer-nav-link">Privacy Notice</a>
+  
+
+  
+  <a
+    href="#"
+    class="site-footer-nav-toggler">Toggle Navigation</a>
+  
+  
+</li>
+
+
+
+
+
+
+
+<li>
+  
+  
+    <a class="site-footer-nav-heading"
+       href="https://www.plannedparenthood.org/planned-parenthood-direct/careers"
+       rel="
+            "
+       
+       
+       data-footer-category="Careers"
+       data-test="footer-nav-link">Careers</a>
+  
+
+  
+  <a
+    href="#"
+    class="site-footer-nav-toggler">Toggle Navigation</a>
+  
+  
+</li>
+
+ 
+    
+  </ul>
+</nav>
+
+
+
+      
+
+      <div class="site-footer-aux">
+        <div class="site-footer-aux-inner">
+
+          
+          
+            
+
+
+
+<nav class="site-footer-aux-nav" aria-label="Auxilary Navigation">
+  <ul>
+    
+
+    
+    
+       
+    
+  </ul>
+</nav>
+
+
+
+          
+
+          <p class="site-footer-legal">
+            <small>
+              &copy; 2026 Planned Parenthood Direct
+            </small>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+
+</div> <!-- End .page-wrap -->
+
+
+
+
+
+<!-- <link rel="stylesheet" href="https://fast.fonts.net/cssapi/cb6b236d-f129-416d-8196-4f29ffe0c887.css"> -->
+
+
+
+
+<script src="/static/js/site.bundle.01377a8ec920.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/en_US/sdk.js#xfbml=1&version=v2.8&appId=no-facebook-app-id-set";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));
+</script>
+
+
+
+
+
+
+
+
+  
+
+
+
+  
+    <script>
+      //Adding GTM script load, based on dev environment
+      
+          (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://ppfa.plannedparenthood.org/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-MZJZ59');
+        
+    </script>
+      
+
+
+
+  
+
+
+
+
+
+
+
+
+  
+
+
+
+
+<pp-dialog
+  style="z-index:1100;position:relative;" 
+  id="affiliateNotice"
+  class="affiliate-notice"
+  open="false"
+  intrusive="true"
+  data-affiliate-id="206"
+  aria-label="Affiliate privacy notice"
+  heading="Welcome!"
+  caption="You've landed on Planned Parenthood Direct's page. This page is governed by Planned Parenthood Direct and may be subject to a slightly different policy or practice than those of Planned Parenthood Federation of America. For more information related to Planned Parenthood Direct's practices, you may review their policy on our webpage."
+  left-button-label="Close Window"
+  
+    right-button-label="View Privacy Policy"
+    href-right-button="/planned-parenthood-direct/privacy-notice"
+    right-button-target="_self"
+  
+></pp-dialog>
+<style>
+  @media (max-width: 992px) {
+    #affiliateNotice .dialog-footer {
+      flex-direction: column-reverse;
+    }
+  }
+  
+</style>
+
+<script src="/static/js/affiliateNotice.bundle.6d56bbcd9365.js" defer></script>
+
+
+
+<script src="/static/js/validator.bundle.0476d78a5296.js" defer></script>
+<script src="/static/js/locationSearch.bundle.76de320790e7.js" defer></script>
+
+</body>
+<script type="text/javascript">
+    ;window.NREUM||(NREUM={});NREUM.init={distributed_tracing:{enabled:true},privacy:{cookies_enabled:true},ajax:{deny_list:["bam.nr-data.net"]}};
+    
+    ;NREUM.loader_config={accountID:"3186157",trustKey:"3186157",agentID:"937516832",licenseKey:"NRJS-7e94bbea589881a23cc",applicationID:"937510878"}
+    ;NREUM.info={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net",licenseKey:"NRJS-7e94bbea589881a23cc",applicationID:"937510878",sa:1}
+    window.NREUM||(NREUM={}),__nr_require=function(t,e,n){function r(n){if(!e[n]){var o=e[n]={exports:{}};t[n][0].call(o.exports,function(e){var o=t[n][1][e];return r(o||e)},o,o.exports)}return e[n].exports}if("function"==typeof __nr_require)return __nr_require;for(var o=0;o<n.length;o++)r(n[o]);return r}({1:[function(t,e,n){function r(t){try{s.console&&console.log(t)}catch(e){}}var o,i=t("ee"),a=t(31),s={};try{o=localStorage.getItem("__nr_flags").split(","),console&&"function"==typeof console.log&&(s.console=!0,o.indexOf("dev")!==-1&&(s.dev=!0),o.indexOf("nr_dev")!==-1&&(s.nrDev=!0))}catch(c){}s.nrDev&&i.on("internal-error",function(t){r(t.stack)}),s.dev&&i.on("fn-err",function(t,e,n){r(n.stack)}),s.dev&&(r("NR AGENT IN DEVELOPMENT MODE"),r("flags: "+a(s,function(t,e){return t}).join(", ")))},{}],2:[function(t,e,n){function r(t,e,n,r,s){try{l?l-=1:o(s||new UncaughtException(t,e,n),!0)}catch(f){try{i("ierr",[f,c.now(),!0])}catch(d){}}return"function"==typeof u&&u.apply(this,a(arguments))}function UncaughtException(t,e,n){this.message=t||"Uncaught error with no additional information",this.sourceURL=e,this.line=n}function o(t,e){var n=e?null:c.now();i("err",[t,n])}var i=t("handle"),a=t(32),s=t("ee"),c=t("loader"),f=t("gos"),u=window.onerror,d=!1,p="nr@seenError";if(!c.disabled){var l=0;c.features.err=!0,t(1),window.onerror=r;try{throw new Error}catch(h){"stack"in h&&(t(14),t(13),"addEventListener"in window&&t(7),c.xhrWrappable&&t(15),d=!0)}s.on("fn-start",function(t,e,n){d&&(l+=1)}),s.on("fn-err",function(t,e,n){d&&!n[p]&&(f(n,p,function(){return!0}),this.thrown=!0,o(n))}),s.on("fn-end",function(){d&&!this.thrown&&l>0&&(l-=1)}),s.on("internal-error",function(t){i("ierr",[t,c.now(),!0])})}},{}],3:[function(t,e,n){var r=t("loader");r.disabled||(r.features.ins=!0)},{}],4:[function(t,e,n){function r(){U++,L=g.hash,this[u]=y.now()}function o(){U--,g.hash!==L&&i(0,!0);var t=y.now();this[h]=~~this[h]+t-this[u],this[d]=t}function i(t,e){E.emit("newURL",[""+g,e])}function a(t,e){t.on(e,function(){this[e]=y.now()})}var s="-start",c="-end",f="-body",u="fn"+s,d="fn"+c,p="cb"+s,l="cb"+c,h="jsTime",m="fetch",v="addEventListener",w=window,g=w.location,y=t("loader");if(w[v]&&y.xhrWrappable&&!y.disabled){var x=t(11),b=t(12),E=t(9),R=t(7),O=t(14),T=t(8),S=t(15),P=t(10),M=t("ee"),C=M.get("tracer"),N=t(23);t(17),y.features.spa=!0;var L,U=0;M.on(u,r),b.on(p,r),P.on(p,r),M.on(d,o),b.on(l,o),P.on(l,o),M.buffer([u,d,"xhr-resolved"]),R.buffer([u]),O.buffer(["setTimeout"+c,"clearTimeout"+s,u]),S.buffer([u,"new-xhr","send-xhr"+s]),T.buffer([m+s,m+"-done",m+f+s,m+f+c]),E.buffer(["newURL"]),x.buffer([u]),b.buffer(["propagate",p,l,"executor-err","resolve"+s]),C.buffer([u,"no-"+u]),P.buffer(["new-jsonp","cb-start","jsonp-error","jsonp-end"]),a(T,m+s),a(T,m+"-done"),a(P,"new-jsonp"),a(P,"jsonp-end"),a(P,"cb-start"),E.on("pushState-end",i),E.on("replaceState-end",i),w[v]("hashchange",i,N(!0)),w[v]("load",i,N(!0)),w[v]("popstate",function(){i(0,U>1)},N(!0))}},{}],5:[function(t,e,n){function r(){var t=new PerformanceObserver(function(t,e){var n=t.getEntries();s(v,[n])});try{t.observe({entryTypes:["resource"]})}catch(e){}}function o(t){if(s(v,[window.performance.getEntriesByType(w)]),window.performance["c"+p])try{window.performance[h](m,o,!1)}catch(t){}else try{window.performance[h]("webkit"+m,o,!1)}catch(t){}}function i(t){}if(window.performance&&window.performance.timing&&window.performance.getEntriesByType){var a=t("ee"),s=t("handle"),c=t(14),f=t(13),u=t(6),d=t(23),p="learResourceTimings",l="addEventListener",h="removeEventListener",m="resourcetimingbufferfull",v="bstResource",w="resource",g="-start",y="-end",x="fn"+g,b="fn"+y,E="bstTimer",R="pushState",O=t("loader");if(!O.disabled){O.features.stn=!0,t(9),"addEventListener"in window&&t(7);var T=NREUM.o.EV;a.on(x,function(t,e){var n=t[0];n instanceof T&&(this.bstStart=O.now())}),a.on(b,function(t,e){var n=t[0];n instanceof T&&s("bst",[n,e,this.bstStart,O.now()])}),c.on(x,function(t,e,n){this.bstStart=O.now(),this.bstType=n}),c.on(b,function(t,e){s(E,[e,this.bstStart,O.now(),this.bstType])}),f.on(x,function(){this.bstStart=O.now()}),f.on(b,function(t,e){s(E,[e,this.bstStart,O.now(),"requestAnimationFrame"])}),a.on(R+g,function(t){this.time=O.now(),this.startPath=location.pathname+location.hash}),a.on(R+y,function(t){s("bstHist",[location.pathname+location.hash,this.startPath,this.time])}),u()?(s(v,[window.performance.getEntriesByType("resource")]),r()):l in window.performance&&(window.performance["c"+p]?window.performance[l](m,o,d(!1)):window.performance[l]("webkit"+m,o,d(!1))),document[l]("scroll",i,d(!1)),document[l]("keypress",i,d(!1)),document[l]("click",i,d(!1))}}},{}],6:[function(t,e,n){e.exports=function(){return"PerformanceObserver"in window&&"function"==typeof window.PerformanceObserver}},{}],7:[function(t,e,n){function r(t){for(var e=t;e&&!e.hasOwnProperty(u);)e=Object.getPrototypeOf(e);e&&o(e)}function o(t){s.inPlace(t,[u,d],"-",i)}function i(t,e){return t[1]}var a=t("ee").get("events"),s=t("wrap-function")(a,!0),c=t("gos"),f=XMLHttpRequest,u="addEventListener",d="removeEventListener";e.exports=a,"getPrototypeOf"in Object?(r(document),r(window),r(f.prototype)):f.prototype.hasOwnProperty(u)&&(o(window),o(f.prototype)),a.on(u+"-start",function(t,e){var n=t[1];if(null!==n&&("function"==typeof n||"object"==typeof n)){var r=c(n,"nr@wrapped",function(){function t(){if("function"==typeof n.handleEvent)return n.handleEvent.apply(n,arguments)}var e={object:t,"function":n}[typeof n];return e?s(e,"fn-",null,e.name||"anonymous"):n});this.wrapped=t[1]=r}}),a.on(d+"-start",function(t){t[1]=this.wrapped||t[1]})},{}],8:[function(t,e,n){function r(t,e,n){var r=t[e];"function"==typeof r&&(t[e]=function(){var t=i(arguments),e={};o.emit(n+"before-start",[t],e);var a;e[m]&&e[m].dt&&(a=e[m].dt);var s=r.apply(this,t);return o.emit(n+"start",[t,a],s),s.then(function(t){return o.emit(n+"end",[null,t],s),t},function(t){throw o.emit(n+"end",[t],s),t})})}var o=t("ee").get("fetch"),i=t(32),a=t(31);e.exports=o;var s=window,c="fetch-",f=c+"body-",u=["arrayBuffer","blob","json","text","formData"],d=s.Request,p=s.Response,l=s.fetch,h="prototype",m="nr@context";d&&p&&l&&(a(u,function(t,e){r(d[h],e,f),r(p[h],e,f)}),r(s,"fetch",c),o.on(c+"end",function(t,e){var n=this;if(e){var r=e.headers.get("content-length");null!==r&&(n.rxSize=r),o.emit(c+"done",[null,e],n)}else o.emit(c+"done",[t],n)}))},{}],9:[function(t,e,n){var r=t("ee").get("history"),o=t("wrap-function")(r);e.exports=r;var i=window.history&&window.history.constructor&&window.history.constructor.prototype,a=window.history;i&&i.pushState&&i.replaceState&&(a=i),o.inPlace(a,["pushState","replaceState"],"-")},{}],10:[function(t,e,n){function r(t){function e(){f.emit("jsonp-end",[],l),t.removeEventListener("load",e,c(!1)),t.removeEventListener("error",n,c(!1))}function n(){f.emit("jsonp-error",[],l),f.emit("jsonp-end",[],l),t.removeEventListener("load",e,c(!1)),t.removeEventListener("error",n,c(!1))}var r=t&&"string"==typeof t.nodeName&&"script"===t.nodeName.toLowerCase();if(r){var o="function"==typeof t.addEventListener;if(o){var a=i(t.src);if(a){var d=s(a),p="function"==typeof d.parent[d.key];if(p){var l={};u.inPlace(d.parent,[d.key],"cb-",l),t.addEventListener("load",e,c(!1)),t.addEventListener("error",n,c(!1)),f.emit("new-jsonp",[t.src],l)}}}}}function o(){return"addEventListener"in window}function i(t){var e=t.match(d);return e?e[1]:null}function a(t,e){var n=t.match(l),r=n[1],o=n[3];return o?a(o,e[r]):e[r]}function s(t){var e=t.match(p);return e&&e.length>=3?{key:e[2],parent:a(e[1],window)}:{key:t,parent:window}}var c=t(23),f=t("ee").get("jsonp"),u=t("wrap-function")(f);if(e.exports=f,o()){var d=/[?&](?:callback|cb)=([^&#]+)/,p=/(.*)\.([^.]+)/,l=/^(\w+)(\.|$)(.*)$/,h=["appendChild","insertBefore","replaceChild"];Node&&Node.prototype&&Node.prototype.appendChild?u.inPlace(Node.prototype,h,"dom-"):(u.inPlace(HTMLElement.prototype,h,"dom-"),u.inPlace(HTMLHeadElement.prototype,h,"dom-"),u.inPlace(HTMLBodyElement.prototype,h,"dom-")),f.on("dom-start",function(t){r(t[0])})}},{}],11:[function(t,e,n){var r=t("ee").get("mutation"),o=t("wrap-function")(r),i=NREUM.o.MO;e.exports=r,i&&(window.MutationObserver=function(t){return this instanceof i?new i(o(t,"fn-")):i.apply(this,arguments)},MutationObserver.prototype=i.prototype)},{}],12:[function(t,e,n){function r(t){var e=i.context(),n=s(t,"executor-",e,null,!1),r=new f(n);return i.context(r).getCtx=function(){return e},r}var o=t("wrap-function"),i=t("ee").get("promise"),a=t("ee").getOrSetContext,s=o(i),c=t(31),f=NREUM.o.PR;e.exports=i,f&&(window.Promise=r,["all","race"].forEach(function(t){var e=f[t];f[t]=function(n){function r(t){return function(){i.emit("propagate",[null,!o],a,!1,!1),o=o||!t}}var o=!1;c(n,function(e,n){Promise.resolve(n).then(r("all"===t),r(!1))});var a=e.apply(f,arguments),s=f.resolve(a);return s}}),["resolve","reject"].forEach(function(t){var e=f[t];f[t]=function(t){var n=e.apply(f,arguments);return t!==n&&i.emit("propagate",[t,!0],n,!1,!1),n}}),f.prototype["catch"]=function(t){return this.then(null,t)},f.prototype=Object.create(f.prototype,{constructor:{value:r}}),c(Object.getOwnPropertyNames(f),function(t,e){try{r[e]=f[e]}catch(n){}}),o.wrapInPlace(f.prototype,"then",function(t){return function(){var e=this,n=o.argsToArray.apply(this,arguments),r=a(e);r.promise=e,n[0]=s(n[0],"cb-",r,null,!1),n[1]=s(n[1],"cb-",r,null,!1);var c=t.apply(this,n);return r.nextPromise=c,i.emit("propagate",[e,!0],c,!1,!1),c}}),i.on("executor-start",function(t){t[0]=s(t[0],"resolve-",this,null,!1),t[1]=s(t[1],"resolve-",this,null,!1)}),i.on("executor-err",function(t,e,n){t[1](n)}),i.on("cb-end",function(t,e,n){i.emit("propagate",[n,!0],this.nextPromise,!1,!1)}),i.on("propagate",function(t,e,n){this.getCtx&&!e||(this.getCtx=function(){if(t instanceof Promise)var e=i.context(t);return e&&e.getCtx?e.getCtx():this})}),r.toString=function(){return""+f})},{}],13:[function(t,e,n){var r=t("ee").get("raf"),o=t("wrap-function")(r),i="equestAnimationFrame";e.exports=r,o.inPlace(window,["r"+i,"mozR"+i,"webkitR"+i,"msR"+i],"raf-"),r.on("raf-start",function(t){t[0]=o(t[0],"fn-")})},{}],14:[function(t,e,n){function r(t,e,n){t[0]=a(t[0],"fn-",null,n)}function o(t,e,n){this.method=n,this.timerDuration=isNaN(t[1])?0:+t[1],t[0]=a(t[0],"fn-",this,n)}var i=t("ee").get("timer"),a=t("wrap-function")(i),s="setTimeout",c="setInterval",f="clearTimeout",u="-start",d="-";e.exports=i,a.inPlace(window,[s,"setImmediate"],s+d),a.inPlace(window,[c],c+d),a.inPlace(window,[f,"clearImmediate"],f+d),i.on(c+u,r),i.on(s+u,o)},{}],15:[function(t,e,n){function r(t,e){d.inPlace(e,["onreadystatechange"],"fn-",s)}function o(){var t=this,e=u.context(t);t.readyState>3&&!e.resolved&&(e.resolved=!0,u.emit("xhr-resolved",[],t)),d.inPlace(t,y,"fn-",s)}function i(t){x.push(t),m&&(E?E.then(a):w?w(a):(R=-R,O.data=R))}function a(){for(var t=0;t<x.length;t++)r([],x[t]);x.length&&(x=[])}function s(t,e){return e}function c(t,e){for(var n in t)e[n]=t[n];return e}t(7);var f=t("ee"),u=f.get("xhr"),d=t("wrap-function")(u),p=t(23),l=NREUM.o,h=l.XHR,m=l.MO,v=l.PR,w=l.SI,g="readystatechange",y=["onload","onerror","onabort","onloadstart","onloadend","onprogress","ontimeout"],x=[];e.exports=u;var b=window.XMLHttpRequest=function(t){var e=new h(t);try{u.emit("new-xhr",[e],e),e.addEventListener(g,o,p(!1))}catch(n){try{u.emit("internal-error",[n])}catch(r){}}return e};if(c(h,b),b.prototype=h.prototype,d.inPlace(b.prototype,["open","send"],"-xhr-",s),u.on("send-xhr-start",function(t,e){r(t,e),i(e)}),u.on("open-xhr-start",r),m){var E=v&&v.resolve();if(!w&&!v){var R=1,O=document.createTextNode(R);new m(a).observe(O,{characterData:!0})}}else f.on("fn-end",function(t){t[0]&&t[0].type===g||a()})},{}],16:[function(t,e,n){function r(t){if(!s(t))return null;var e=window.NREUM;if(!e.loader_config)return null;var n=(e.loader_config.accountID||"").toString()||null,r=(e.loader_config.agentID||"").toString()||null,f=(e.loader_config.trustKey||"").toString()||null;if(!n||!r)return null;var h=l.generateSpanId(),m=l.generateTraceId(),v=Date.now(),w={spanId:h,traceId:m,timestamp:v};return(t.sameOrigin||c(t)&&p())&&(w.traceContextParentHeader=o(h,m),w.traceContextStateHeader=i(h,v,n,r,f)),(t.sameOrigin&&!u()||!t.sameOrigin&&c(t)&&d())&&(w.newrelicHeader=a(h,m,v,n,r,f)),w}function o(t,e){return"00-"+e+"-"+t+"-01"}function i(t,e,n,r,o){var i=0,a="",s=1,c="",f="";return o+"@nr="+i+"-"+s+"-"+n+"-"+r+"-"+t+"-"+a+"-"+c+"-"+f+"-"+e}function a(t,e,n,r,o,i){var a="btoa"in window&&"function"==typeof window.btoa;if(!a)return null;var s={v:[0,1],d:{ty:"Browser",ac:r,ap:o,id:t,tr:e,ti:n}};return i&&r!==i&&(s.d.tk=i),btoa(JSON.stringify(s))}function s(t){return f()&&c(t)}function c(t){var e=!1,n={};if("init"in NREUM&&"distributed_tracing"in NREUM.init&&(n=NREUM.init.distributed_tracing),t.sameOrigin)e=!0;else if(n.allowed_origins instanceof Array)for(var r=0;r<n.allowed_origins.length;r++){var o=h(n.allowed_origins[r]);if(t.hostname===o.hostname&&t.protocol===o.protocol&&t.port===o.port){e=!0;break}}return e}function f(){return"init"in NREUM&&"distributed_tracing"in NREUM.init&&!!NREUM.init.distributed_tracing.enabled}function u(){return"init"in NREUM&&"distributed_tracing"in NREUM.init&&!!NREUM.init.distributed_tracing.exclude_newrelic_header}function d(){return"init"in NREUM&&"distributed_tracing"in NREUM.init&&NREUM.init.distributed_tracing.cors_use_newrelic_header!==!1}function p(){return"init"in NREUM&&"distributed_tracing"in NREUM.init&&!!NREUM.init.distributed_tracing.cors_use_tracecontext_headers}var l=t(28),h=t(18);e.exports={generateTracePayload:r,shouldGenerateTrace:s}},{}],17:[function(t,e,n){function r(t){var e=this.params,n=this.metrics;if(!this.ended){this.ended=!0;for(var r=0;r<p;r++)t.removeEventListener(d[r],this.listener,!1);return e.protocol&&"data"===e.protocol?void g("Ajax/DataUrl/Excluded"):void(e.aborted||(n.duration=a.now()-this.startTime,this.loadCaptureCalled||4!==t.readyState?null==e.status&&(e.status=0):i(this,t),n.cbTime=this.cbTime,s("xhr",[e,n,this.startTime,this.endTime,"xhr"],this)))}}function o(t,e){var n=c(e),r=t.params;r.hostname=n.hostname,r.port=n.port,r.protocol=n.protocol,r.host=n.hostname+":"+n.port,r.pathname=n.pathname,t.parsedOrigin=n,t.sameOrigin=n.sameOrigin}function i(t,e){t.params.status=e.status;var n=v(e,t.lastSize);if(n&&(t.metrics.rxSize=n),t.sameOrigin){var r=e.getResponseHeader("X-NewRelic-App-Data");r&&(t.params.cat=r.split(", ").pop())}t.loadCaptureCalled=!0}var a=t("loader");if(a.xhrWrappable&&!a.disabled){var s=t("handle"),c=t(18),f=t(16).generateTracePayload,u=t("ee"),d=["load","error","abort","timeout"],p=d.length,l=t("id"),h=t(24),m=t(22),v=t(19),w=t(23),g=t(25).recordSupportability,y=NREUM.o.REQ,x=window.XMLHttpRequest;a.features.xhr=!0,t(15),t(8),u.on("new-xhr",function(t){var e=this;e.totalCbs=0,e.called=0,e.cbTime=0,e.end=r,e.ended=!1,e.xhrGuids={},e.lastSize=null,e.loadCaptureCalled=!1,e.params=this.params||{},e.metrics=this.metrics||{},t.addEventListener("load",function(n){i(e,t)},w(!1)),h&&(h>34||h<10)||t.addEventListener("progress",function(t){e.lastSize=t.loaded},w(!1))}),u.on("open-xhr-start",function(t){this.params={method:t[0]},o(this,t[1]),this.metrics={}}),u.on("open-xhr-end",function(t,e){"loader_config"in NREUM&&"xpid"in NREUM.loader_config&&this.sameOrigin&&e.setRequestHeader("X-NewRelic-ID",NREUM.loader_config.xpid);var n=f(this.parsedOrigin);if(n){var r=!1;n.newrelicHeader&&(e.setRequestHeader("newrelic",n.newrelicHeader),r=!0),n.traceContextParentHeader&&(e.setRequestHeader("traceparent",n.traceContextParentHeader),n.traceContextStateHeader&&e.setRequestHeader("tracestate",n.traceContextStateHeader),r=!0),r&&(this.dt=n)}}),u.on("send-xhr-start",function(t,e){var n=this.metrics,r=t[0],o=this;if(n&&r){var i=m(r);i&&(n.txSize=i)}this.startTime=a.now(),this.listener=function(t){try{"abort"!==t.type||o.loadCaptureCalled||(o.params.aborted=!0),("load"!==t.type||o.called===o.totalCbs&&(o.onloadCalled||"function"!=typeof e.onload))&&o.end(e)}catch(n){try{u.emit("internal-error",[n])}catch(r){}}};for(var s=0;s<p;s++)e.addEventListener(d[s],this.listener,w(!1))}),u.on("xhr-cb-time",function(t,e,n){this.cbTime+=t,e?this.onloadCalled=!0:this.called+=1,this.called!==this.totalCbs||!this.onloadCalled&&"function"==typeof n.onload||this.end(n)}),u.on("xhr-load-added",function(t,e){var n=""+l(t)+!!e;this.xhrGuids&&!this.xhrGuids[n]&&(this.xhrGuids[n]=!0,this.totalCbs+=1)}),u.on("xhr-load-removed",function(t,e){var n=""+l(t)+!!e;this.xhrGuids&&this.xhrGuids[n]&&(delete this.xhrGuids[n],this.totalCbs-=1)}),u.on("xhr-resolved",function(){this.endTime=a.now()}),u.on("addEventListener-end",function(t,e){e instanceof x&&"load"===t[0]&&u.emit("xhr-load-added",[t[1],t[2]],e)}),u.on("removeEventListener-end",function(t,e){e instanceof x&&"load"===t[0]&&u.emit("xhr-load-removed",[t[1],t[2]],e)}),u.on("fn-start",function(t,e,n){e instanceof x&&("onload"===n&&(this.onload=!0),("load"===(t[0]&&t[0].type)||this.onload)&&(this.xhrCbStart=a.now()))}),u.on("fn-end",function(t,e){this.xhrCbStart&&u.emit("xhr-cb-time",[a.now()-this.xhrCbStart,this.onload,e],e)}),u.on("fetch-before-start",function(t){function e(t,e){var n=!1;return e.newrelicHeader&&(t.set("newrelic",e.newrelicHeader),n=!0),e.traceContextParentHeader&&(t.set("traceparent",e.traceContextParentHeader),e.traceContextStateHeader&&t.set("tracestate",e.traceContextStateHeader),n=!0),n}var n,r=t[1]||{};"string"==typeof t[0]?n=t[0]:t[0]&&t[0].url?n=t[0].url:window.URL&&t[0]&&t[0]instanceof URL&&(n=t[0].href),n&&(this.parsedOrigin=c(n),this.sameOrigin=this.parsedOrigin.sameOrigin);var o=f(this.parsedOrigin);if(o&&(o.newrelicHeader||o.traceContextParentHeader))if("string"==typeof t[0]||window.URL&&t[0]&&t[0]instanceof URL){var i={};for(var a in r)i[a]=r[a];i.headers=new Headers(r.headers||{}),e(i.headers,o)&&(this.dt=o),t.length>1?t[1]=i:t.push(i)}else t[0]&&t[0].headers&&e(t[0].headers,o)&&(this.dt=o)}),u.on("fetch-start",function(t,e){this.params={},this.metrics={},this.startTime=a.now(),this.dt=e,t.length>=1&&(this.target=t[0]),t.length>=2&&(this.opts=t[1]);var n,r=this.opts||{},i=this.target;if("string"==typeof i?n=i:"object"==typeof i&&i instanceof y?n=i.url:window.URL&&"object"==typeof i&&i instanceof URL&&(n=i.href),o(this,n),"data"!==this.params.protocol){var s=(""+(i&&i instanceof y&&i.method||r.method||"GET")).toUpperCase();this.params.method=s,this.txSize=m(r.body)||0}}),u.on("fetch-done",function(t,e){if(this.endTime=a.now(),this.params||(this.params={}),"data"===this.params.protocol)return void g("Ajax/DataUrl/Excluded");this.params.status=e?e.status:0;var n;"string"==typeof this.rxSize&&this.rxSize.length>0&&(n=+this.rxSize);var r={txSize:this.txSize,rxSize:n,duration:a.now()-this.startTime};s("xhr",[this.params,r,this.startTime,this.endTime,"fetch"],this)})}},{}],18:[function(t,e,n){var r={};e.exports=function(t){if(t in r)return r[t];if(0===(t||"").indexOf("data:"))return{protocol:"data"};var e=document.createElement("a"),n=window.location,o={};e.href=t,o.port=e.port;var i=e.href.split("://");!o.port&&i[1]&&(o.port=i[1].split("/")[0].split("@").pop().split(":")[1]),o.port&&"0"!==o.port||(o.port="https"===i[0]?"443":"80"),o.hostname=e.hostname||n.hostname,o.pathname=e.pathname,o.protocol=i[0],"/"!==o.pathname.charAt(0)&&(o.pathname="/"+o.pathname);var a=!e.protocol||":"===e.protocol||e.protocol===n.protocol,s=e.hostname===document.domain&&e.port===n.port;return o.sameOrigin=a&&(!e.hostname||s),"/"===o.pathname&&(r[t]=o),o}},{}],19:[function(t,e,n){function r(t,e){var n=t.responseType;return"json"===n&&null!==e?e:"arraybuffer"===n||"blob"===n||"json"===n?o(t.response):"text"===n||""===n||void 0===n?o(t.responseText):void 0}var o=t(22);e.exports=r},{}],20:[function(t,e,n){function r(){}function o(t,e,n,r){return function(){return u.recordSupportability("API/"+e+"/called"),i(t+e,[f.now()].concat(s(arguments)),n?null:this,r),n?void 0:this}}var i=t("handle"),a=t(31),s=t(32),c=t("ee").get("tracer"),f=t("loader"),u=t(25),d=NREUM;"undefined"==typeof window.newrelic&&(newrelic=d);var p=["setPageViewName","setCustomAttribute","setErrorHandler","finished","addToTrace","inlineHit","addRelease"],l="api-",h=l+"ixn-";a(p,function(t,e){d[e]=o(l,e,!0,"api")}),d.addPageAction=o(l,"addPageAction",!0),d.setCurrentRouteName=o(l,"routeName",!0),e.exports=newrelic,d.interaction=function(){return(new r).get()};var m=r.prototype={createTracer:function(t,e){var n={},r=this,o="function"==typeof e;return i(h+"tracer",[f.now(),t,n],r),function(){if(c.emit((o?"":"no-")+"fn-start",[f.now(),r,o],n),o)try{return e.apply(this,arguments)}catch(t){throw c.emit("fn-err",[arguments,this,t],n),t}finally{c.emit("fn-end",[f.now()],n)}}}};a("actionText,setName,setAttribute,save,ignore,onEnd,getContext,end,get".split(","),function(t,e){m[e]=o(h,e)}),newrelic.noticeError=function(t,e){"string"==typeof t&&(t=new Error(t)),u.recordSupportability("API/noticeError/called"),i("err",[t,f.now(),!1,e])}},{}],21:[function(t,e,n){function r(t){if(NREUM.init){for(var e=NREUM.init,n=t.split("."),r=0;r<n.length-1;r++)if(e=e[n[r]],"object"!=typeof e)return;return e=e[n[n.length-1]]}}e.exports={getConfiguration:r}},{}],22:[function(t,e,n){e.exports=function(t){if("string"==typeof t&&t.length)return t.length;if("object"==typeof t){if("undefined"!=typeof ArrayBuffer&&t instanceof ArrayBuffer&&t.byteLength)return t.byteLength;if("undefined"!=typeof Blob&&t instanceof Blob&&t.size)return t.size;if(!("undefined"!=typeof FormData&&t instanceof FormData))try{return JSON.stringify(t).length}catch(e){return}}}},{}],23:[function(t,e,n){var r=!1;try{var o=Object.defineProperty({},"passive",{get:function(){r=!0}});window.addEventListener("testPassive",null,o),window.removeEventListener("testPassive",null,o)}catch(i){}e.exports=function(t){return r?{passive:!0,capture:!!t}:!!t}},{}],24:[function(t,e,n){var r=0,o=navigator.userAgent.match(/Firefox[\/\s](\d+\.\d+)/);o&&(r=+o[1]),e.exports=r},{}],25:[function(t,e,n){function r(t,e){var n=[a,t,{name:t},e];return i("storeMetric",n,null,"api"),n}function o(t,e){var n=[s,t,{name:t},e];return i("storeEventMetrics",n,null,"api"),n}var i=t("handle"),a="sm",s="cm";e.exports={constants:{SUPPORTABILITY_METRIC:a,CUSTOM_METRIC:s},recordSupportability:r,recordCustom:o}},{}],26:[function(t,e,n){function r(){return s.exists&&performance.now?Math.round(performance.now()):(i=Math.max((new Date).getTime(),i))-a}function o(){return i}var i=(new Date).getTime(),a=i,s=t(33);e.exports=r,e.exports.offset=a,e.exports.getLastTimestamp=o},{}],27:[function(t,e,n){function r(t,e){var n=t.getEntries();n.forEach(function(t){"first-paint"===t.name?l("timing",["fp",Math.floor(t.startTime)]):"first-contentful-paint"===t.name&&l("timing",["fcp",Math.floor(t.startTime)])})}function o(t,e){var n=t.getEntries();if(n.length>0){var r=n[n.length-1];if(f&&f<r.startTime)return;var o=[r],i=a({});i&&o.push(i),l("lcp",o)}}function i(t){t.getEntries().forEach(function(t){t.hadRecentInput||l("cls",[t])})}function a(t){var e=navigator.connection||navigator.mozConnection||navigator.webkitConnection;if(e)return e.type&&(t["net-type"]=e.type),e.effectiveType&&(t["net-etype"]=e.effectiveType),e.rtt&&(t["net-rtt"]=e.rtt),e.downlink&&(t["net-dlink"]=e.downlink),t}function s(t){if(t instanceof w&&!y){var e=Math.round(t.timeStamp),n={type:t.type};a(n),e<=h.now()?n.fid=h.now()-e:e>h.offset&&e<=Date.now()?(e-=h.offset,n.fid=h.now()-e):e=h.now(),y=!0,l("timing",["fi",e,n])}}function c(t){"hidden"===t&&(f=h.now(),l("pageHide",[f]))}if(!("init"in NREUM&&"page_view_timing"in NREUM.init&&"enabled"in NREUM.init.page_view_timing&&NREUM.init.page_view_timing.enabled===!1)){var f,u,d,p,l=t("handle"),h=t("loader"),m=t(30),v=t(23),w=NREUM.o.EV;if("PerformanceObserver"in window&&"function"==typeof window.PerformanceObserver){u=new PerformanceObserver(r);try{u.observe({entryTypes:["paint"]})}catch(g){}d=new PerformanceObserver(o);try{d.observe({entryTypes:["largest-contentful-paint"]})}catch(g){}p=new PerformanceObserver(i);try{p.observe({type:"layout-shift",buffered:!0})}catch(g){}}if("addEventListener"in document){var y=!1,x=["click","keydown","mousedown","pointerdown","touchstart"];x.forEach(function(t){document.addEventListener(t,s,v(!1))})}m(c)}},{}],28:[function(t,e,n){function r(){function t(){return e?15&e[n++]:16*Math.random()|0}var e=null,n=0,r=window.crypto||window.msCrypto;r&&r.getRandomValues&&(e=r.getRandomValues(new Uint8Array(31)));for(var o,i="xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx",a="",s=0;s<i.length;s++)o=i[s],"x"===o?a+=t().toString(16):"y"===o?(o=3&t()|8,a+=o.toString(16)):a+=o;return a}function o(){return a(16)}function i(){return a(32)}function a(t){function e(){return n?15&n[r++]:16*Math.random()|0}var n=null,r=0,o=window.crypto||window.msCrypto;o&&o.getRandomValues&&Uint8Array&&(n=o.getRandomValues(new Uint8Array(t)));for(var i=[],a=0;a<t;a++)i.push(e().toString(16));return i.join("")}e.exports={generateUuid:r,generateSpanId:o,generateTraceId:i}},{}],29:[function(t,e,n){function r(t,e){if(!o)return!1;if(t!==o)return!1;if(!e)return!0;if(!i)return!1;for(var n=i.split("."),r=e.split("."),a=0;a<r.length;a++)if(r[a]!==n[a])return!1;return!0}var o=null,i=null,a=/Version\/(\S+)\s+Safari/;if(navigator.userAgent){var s=navigator.userAgent,c=s.match(a);c&&s.indexOf("Chrome")===-1&&s.indexOf("Chromium")===-1&&(o="Safari",i=c[1])}e.exports={agent:o,version:i,match:r}},{}],30:[function(t,e,n){function r(t){function e(){t(s&&document[s]?document[s]:document[i]?"hidden":"visible")}"addEventListener"in document&&a&&document.addEventListener(a,e,o(!1))}var o=t(23);e.exports=r;var i,a,s;"undefined"!=typeof document.hidden?(i="hidden",a="visibilitychange",s="visibilityState"):"undefined"!=typeof document.msHidden?(i="msHidden",a="msvisibilitychange"):"undefined"!=typeof document.webkitHidden&&(i="webkitHidden",a="webkitvisibilitychange",s="webkitVisibilityState")},{}],31:[function(t,e,n){function r(t,e){var n=[],r="",i=0;for(r in t)o.call(t,r)&&(n[i]=e(r,t[r]),i+=1);return n}var o=Object.prototype.hasOwnProperty;e.exports=r},{}],32:[function(t,e,n){function r(t,e,n){e||(e=0),"undefined"==typeof n&&(n=t?t.length:0);for(var r=-1,o=n-e||0,i=Array(o<0?0:o);++r<o;)i[r]=t[e+r];return i}e.exports=r},{}],33:[function(t,e,n){e.exports={exists:"undefined"!=typeof window.performance&&window.performance.timing&&"undefined"!=typeof window.performance.timing.navigationStart}},{}],ee:[function(t,e,n){function r(){}function o(t){function e(t){return t&&t instanceof r?t:t?f(t,c,a):a()}function n(n,r,o,i,a){if(a!==!1&&(a=!0),!l.aborted||i){t&&a&&t(n,r,o);for(var s=e(o),c=m(n),f=c.length,u=0;u<f;u++)c[u].apply(s,r);var p=d[y[n]];return p&&p.push([x,n,r,s]),s}}function i(t,e){g[t]=m(t).concat(e)}function h(t,e){var n=g[t];if(n)for(var r=0;r<n.length;r++)n[r]===e&&n.splice(r,1)}function m(t){return g[t]||[]}function v(t){return p[t]=p[t]||o(n)}function w(t,e){l.aborted||u(t,function(t,n){e=e||"feature",y[n]=e,e in d||(d[e]=[])})}var g={},y={},x={on:i,addEventListener:i,removeEventListener:h,emit:n,get:v,listeners:m,context:e,buffer:w,abort:s,aborted:!1};return x}function i(t){return f(t,c,a)}function a(){return new r}function s(){(d.api||d.feature)&&(l.aborted=!0,d=l.backlog={})}var c="nr@context",f=t("gos"),u=t(31),d={},p={},l=e.exports=o();e.exports.getOrSetContext=i,l.backlog=d},{}],gos:[function(t,e,n){function r(t,e,n){if(o.call(t,e))return t[e];var r=n();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(t,e,{value:r,writable:!0,enumerable:!1}),r}catch(i){}return t[e]=r,r}var o=Object.prototype.hasOwnProperty;e.exports=r},{}],handle:[function(t,e,n){function r(t,e,n,r){o.buffer([t],r),o.emit(t,e,n)}var o=t("ee").get("handle");e.exports=r,r.ee=o},{}],id:[function(t,e,n){function r(t){var e=typeof t;return!t||"object"!==e&&"function"!==e?-1:t===window?0:a(t,i,function(){return o++})}var o=1,i="nr@id",a=t("gos");e.exports=r},{}],loader:[function(t,e,n){function r(){if(!T++){var t=O.info=NREUM.info,e=m.getElementsByTagName("script")[0];if(setTimeout(f.abort,3e4),!(t&&t.licenseKey&&t.applicationID&&e))return f.abort();c(E,function(e,n){t[e]||(t[e]=n)});var n=a();s("mark",["onload",n+O.offset],null,"api"),s("timing",["load",n]);var r=m.createElement("script");0===t.agent.indexOf("http://")||0===t.agent.indexOf("https://")?r.src=t.agent:r.src=l+"://"+t.agent,e.parentNode.insertBefore(r,e)}}function o(){"complete"===m.readyState&&i()}function i(){s("mark",["domContent",a()+O.offset],null,"api")}var a=t(26),s=t("handle"),c=t(31),f=t("ee"),u=t(29),d=t(21),p=t(23),l=d.getConfiguration("ssl")===!1?"http":"https",h=window,m=h.document,v="addEventListener",w="attachEvent",g=h.XMLHttpRequest,y=g&&g.prototype,x=!1;NREUM.o={ST:setTimeout,SI:h.setImmediate,CT:clearTimeout,XHR:g,REQ:h.Requ

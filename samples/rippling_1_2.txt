@@ -1,0 +1,4 @@
+URL: https://ats.rippling.com/api/board/childrenscouncilsf/jobs
+FINAL: https://ats.rippling.com/api/board/childrenscouncilsf/jobs
+
+ERROR: <HTTPError 404: 'Not Found'>
