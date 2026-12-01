@@ -570,9 +570,14 @@ def read_applicantpro(board: Dict[str, str]) -> List[Dict[str, str]]:
 USAJOBS_API = "https://data.usajobs.gov/api/search"
 # Federal jobs are searched by keyword rather than read in full: USAJobs lists tens of thousands
 # of openings, most of them far from impact, data and evaluation work.
-USAJOBS_KEYWORDS = ["program evaluation", "evaluation", "impact", "performance measurement", "data",
-                    "research", "analytics", "statistician", "social science", "policy analyst",
-                    "program analyst", "learning", "grants"]
+# USAJobs searches the whole announcement, so single words like "data" match thousands of
+# unrelated jobs; phrases keep the results close to impact, data and evaluation work.
+USAJOBS_KEYWORDS = ["program evaluation", "evaluation", "impact", "performance measurement",
+                    "data analytics", "data scientist", "data analysis", "research analyst",
+                    "social science analyst", "statistician", "policy analyst", "program analyst",
+                    "learning", "grants management", "performance management"]
+# USAJobs is the whole federal government, not one employer's board, so it gets a higher cap.
+USAJOBS_MAX_JOBS = 20000
 # The most results USAJobs returns per page, and the most pages to read per keyword.
 USAJOBS_PAGE_SIZE = 500
 USAJOBS_MAX_PAGES = 10
@@ -720,7 +725,9 @@ def read_system(system: str, boards: List[Dict[str, str]], stop_at: Optional[flo
         if stop_at is not None and time.monotonic() > stop_at:
             return
         try:
-            rows = [tag_job(r, board) for r in reader(board)][:MAX_JOBS_PER_BOARD * 2]
+            # A cap per board keeps one huge board from swamping the file; USAJobs gets its own.
+            cap = USAJOBS_MAX_JOBS if system == "usajobs" else MAX_JOBS_PER_BOARD * 2
+            rows = [tag_job(r, board) for r in reader(board)][:cap]
             outcome = ("ok", rows)
         except Exception as err:  # Any failure: keep this board's earlier jobs, note the error.
             outcome = (f"error: {type(err).__name__}: {str(err)[:120]}", [])
