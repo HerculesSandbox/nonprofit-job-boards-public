@@ -13,6 +13,10 @@ on:
         description: "Stop starting new boards after this many minutes."
         required: false
         default: "150"
+      systems:
+        description: "Only these systems, comma-separated (e.g. usajobs). Blank: all."
+        required: false
+        default: ""
   # Daily at 02:37 UTC, after the reverse search (which writes job_boards.csv) has finished.
   schedule:
     - cron: "37 2 * * *"
@@ -99,12 +103,20 @@ jobs:
         env:
           MAX_MINUTES: ${{ github.event.inputs.max_minutes }}
           EVENT: ${{ github.event_name }}
+          # USAJobs credentials from the repo's secrets; GitHub hides their values in the log.
+          USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
+          USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
+          SYSTEMS: ${{ github.event.inputs.systems }}
         run: |
           set +e
           if [ "$EVENT" = "push" ]; then MAX_MINUTES=20; fi
+          # A run limited to some systems is a quick check: no samples, and keep the full jobs
+          # file from being replaced by a partial one (it goes to a separate file name).
+          EXTRA=""
+          if [ -n "$SYSTEMS" ]; then EXTRA="--systems $SYSTEMS --no-samples --out jobs_partial.csv.gz --relevant relevant_partial.csv"; fi
           # "timeout" kills the script 20 minutes past its own limit, so results are always saved.
           LIMIT=$(( ${MAX_MINUTES:-150} + 20 ))
-          timeout "${LIMIT}m" python -u pull_jobs.py --max-minutes "${MAX_MINUTES:-150}" 2>&1 | tee jobs_summary.txt
+          timeout "${LIMIT}m" python -u pull_jobs.py --max-minutes "${MAX_MINUTES:-150}" $EXTRA 2>&1 | tee jobs_summary.txt
           echo "${PIPESTATUS[0]}" > exit_code.txt
 
       - name: Write the run summary
@@ -129,7 +141,7 @@ jobs:
             echo "pull step: ${{ steps.pull.outcome }}"
             echo "finished: $(date -u)"
           } > "$OUT/run_info.txt"
-          for f in jobs.csv.gz relevant_jobs.csv jobs_summary.txt exit_code.txt; do
+          for f in jobs.csv.gz relevant_jobs.csv jobs_partial.csv.gz relevant_partial.csv jobs_summary.txt exit_code.txt; do
             if [ -f "$f" ]; then cp "$f" "$OUT"/; fi
           done
           if [ -d samples ]; then cp -r samples "$OUT"/; fi

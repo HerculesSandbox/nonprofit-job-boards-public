@@ -564,13 +564,76 @@ def read_applicantpro(board: Dict[str, str]) -> List[Dict[str, str]]:
     return rows
 
 
+# USAJobs search API. It needs a free key and the email it was requested with, both read from
+# environment variables (GitHub Actions fills them in from the repo's secrets). Without them,
+# USAJobs is skipped.
+USAJOBS_API = "https://data.usajobs.gov/api/search"
+# Federal jobs are searched by keyword rather than read in full: USAJobs lists tens of thousands
+# of openings, most of them far from impact, data and evaluation work.
+# USAJobs searches the whole announcement, so single words like "data" match thousands of
+# unrelated jobs; phrases keep the results close to impact, data and evaluation work.
+USAJOBS_KEYWORDS = ["program evaluation", "evaluation", "impact", "performance measurement",
+                    "data analytics", "data scientist", "data analysis", "research analyst",
+                    "social science analyst", "statistician", "policy analyst", "program analyst",
+                    "learning", "grants management", "performance management"]
+# USAJobs is the whole federal government, not one employer's board, so it gets a higher cap.
+USAJOBS_MAX_JOBS = 20000
+# The most results USAJobs returns per page, and the most pages to read per keyword.
+USAJOBS_PAGE_SIZE = 500
+USAJOBS_MAX_PAGES = 10
+# The board row for USAJobs; it matches the federal row in gov_orgs.csv.
+USAJOBS_BOARD = {"ats_platform": "usajobs", "board_id": "usajobs", "board_url": "https://www.usajobs.gov",
+                 "org_names": ["U.S. federal government (USAJobs)"], "ein": "GOV-usajobs.gov",
+                 "state": "US", "size_tier": "A", "name": "U.S. federal government (USAJobs)"}
+
+
+def read_usajobs(board: Dict[str, str]) -> List[Dict[str, str]]:
+    """USAJobs: search each keyword through the official API and keep each opening once."""
+    key, email = os.environ.get("USAJOBS_API_KEY", ""), os.environ.get("USAJOBS_EMAIL", "")
+    if not key or not email:
+        raise ValueError("USAJOBS_API_KEY or USAJOBS_EMAIL is not set")
+    # USAJobs wants the registered email as the User-Agent, and the key in its own header.
+    headers = {"Host": "data.usajobs.gov", "User-Agent": email, "Authorization-Key": key,
+               "Accept": "application/json"}
+    found: Dict[str, Dict[str, str]] = {}
+    for keyword in USAJOBS_KEYWORDS:
+        for page in range(1, USAJOBS_MAX_PAGES + 1):
+            query = urllib.parse.urlencode({"Keyword": keyword, "ResultsPerPage": USAJOBS_PAGE_SIZE, "Page": page})
+            data = json.loads(fetch_text(f"{USAJOBS_API}?{query}", headers=headers))
+            result = data.get("SearchResult") or {}
+            items = result.get("SearchResultItems") or []
+            for item in items:
+                d = item.get("MatchedObjectDescriptor") or {}
+                job_id = item.get("MatchedObjectId") or d.get("PositionID")
+                if job_id in found:
+                    continue
+                pay = (d.get("PositionRemuneration") or [{}])[0]
+                low, high = pay.get("MinimumRange"), pay.get("MaximumRange")
+                # "Per Year" -> "year"; pay ranges come as text like "98496.0".
+                per = (pay.get("Description") or "").replace("Per ", "").lower()
+                salary = f"{float(low):.0f}-{float(high):.0f} per {per}" if low and high and per else ""
+                details = (d.get("UserArea") or {}).get("Details") or {}
+                row = job("usajobs", "usajobs", job_id, d.get("PositionTitle"), d.get("PositionURI", ""),
+                          location=d.get("PositionLocationDisplay"), department=d.get("OrganizationName"),
+                          posted=d.get("PublicationStartDate"), salary=salary,
+                          remote=details.get("RemoteIndicator") is True)
+                # Each federal job names its own agency, e.g. "Department of Health and Human Services".
+                row["org_name"] = d.get("DepartmentName") or d.get("OrganizationName") or ""
+                found[job_id] = row
+            # The last page reached: fewer results than a full page.
+            if len(items) < USAJOBS_PAGE_SIZE:
+                break
+            time.sleep(1)
+    return list(found.values())
+
+
 # Which reader handles which system.
 READERS: Dict[str, Callable[[Dict[str, str]], List[Dict[str, str]]]] = {
     "workday": read_workday, "greenhouse": read_greenhouse, "lever": read_lever, "ashby": read_ashby,
     "bamboohr": read_bamboohr, "smartrecruiters": read_smartrecruiters, "adp": read_adp,
     "workable": read_workable, "recruitee": read_recruitee, "breezy": read_breezy,
     "paylocity": read_paylocity, "neogov": read_neogov, "ukg": read_ukg, "oracle": read_oracle,
-    "applicantpro": read_applicantpro, "isolved": read_applicantpro,
+    "applicantpro": read_applicantpro, "isolved": read_applicantpro, "usajobs": read_usajobs,
 }
 # Every system in LINK_SYSTEMS uses the link reader.
 READERS.update({system: read_links for system in LINK_SYSTEMS})
@@ -641,7 +704,7 @@ def boards_to_read(rows: List[Dict[str, str]]) -> List[Dict[str, str]]:
 def tag_job(row: Dict[str, str], board: Dict[str, str]) -> Dict[str, str]:
     """Add the board's organization details and the relevance flags to a job row."""
     ein = board.get("ein", "")
-    row.update(board_url=board["board_url"], org_name=" | ".join(board["org_names"][:3]), ein=ein,
+    row.update(board_url=board["board_url"], org_name=row.get("org_name") or " | ".join(board["org_names"][:3]), ein=ein,
                state=board.get("state", ""), size_tier=board.get("size_tier", ""),
                sector="government" if ein.startswith(("GOV-", "LEA-")) else "nonprofit")
     # The relevant words found in the title, e.g. "evaluat, data".
@@ -662,7 +725,9 @@ def read_system(system: str, boards: List[Dict[str, str]], stop_at: Optional[flo
         if stop_at is not None and time.monotonic() > stop_at:
             return
         try:
-            rows = [tag_job(r, board) for r in reader(board)][:MAX_JOBS_PER_BOARD * 2]
+            # A cap per board keeps one huge board from swamping the file; USAJobs gets its own.
+            cap = USAJOBS_MAX_JOBS if system == "usajobs" else MAX_JOBS_PER_BOARD * 2
+            rows = [tag_job(r, board) for r in reader(board)][:cap]
             outcome = ("ok", rows)
         except Exception as err:  # Any failure: keep this board's earlier jobs, note the error.
             outcome = (f"error: {type(err).__name__}: {str(err)[:120]}", [])
@@ -712,6 +777,12 @@ def main(argv: Optional[List[str]] = None) -> int:
 
     with open(args.boards, encoding="utf-8", newline="") as f:
         boards = boards_to_read(list(csv.DictReader(f)))
+    # USAJobs isn't in job_boards.csv (it's one site for the whole federal government):
+    # add it when its key is available.
+    if os.environ.get("USAJOBS_API_KEY") and os.environ.get("USAJOBS_EMAIL"):
+        boards.append(dict(USAJOBS_BOARD, org_names=list(USAJOBS_BOARD["org_names"])))
+    else:
+        print("USAJobs skipped: USAJOBS_API_KEY and USAJOBS_EMAIL aren't both set.")
     systems = [s.strip() for s in args.systems.split(",") if s.strip()] or list(READERS)
     print(f"Boards in job_boards.csv: {len(boards)}; with a reader: "
           f"{sum(b['ats_platform'] in READERS for b in boards)}")

@@ -140,6 +140,37 @@ class PullJobsTests(unittest.TestCase):
                          ("neogov:springfield:5550001", "Performance Management Analyst", "80000-95000 per year",
                           "2026-11-13", "City Manager's Office"))
 
+    def test_usajobs(self):
+        answer = {"SearchResult": {"SearchResultItems": [{
+            "MatchedObjectId": "800001",
+            "MatchedObjectDescriptor": {
+                "PositionTitle": "Supervisory Program Evaluation Analyst",
+                "PositionURI": "https://www.usajobs.gov/job/800001",
+                "PositionLocationDisplay": "Washington, District of Columbia",
+                "OrganizationName": "Office of the Secretary", "DepartmentName": "Department of Examples",
+                "PublicationStartDate": "2026-11-20T00:00:00.0000",
+                "PositionRemuneration": [{"MinimumRange": "139395.0", "MaximumRange": "181216.0",
+                                          "Description": "Per Year"}],
+                "UserArea": {"Details": {"RemoteIndicator": True}}}}]}}
+        seen_headers = []
+
+        def fake_fetch(url, body=None, headers=None):
+            seen_headers.append(headers)
+            return pj.json.dumps(answer)
+
+        env = {"USAJOBS_API_KEY": "test-key", "USAJOBS_EMAIL": "test@example.com"}
+        with mock.patch.dict(os.environ, env), mock.patch.object(pj, "fetch_text", fake_fetch), \
+                mock.patch.object(pj.time, "sleep", lambda s: None):
+            rows = pj.read_usajobs(dict(pj.USAJOBS_BOARD))
+        # One opening, though every keyword's search returned it.
+        self.assertEqual(len(rows), 1)
+        r = pj.tag_job(rows[0], dict(pj.USAJOBS_BOARD))
+        self.assertEqual((r["org_name"], r["salary"], r["remote"], r["sector"], r["posted"]),
+                         ("Department of Examples", "139395-181216 per year", "yes", "government", "2026-11-20"))
+        # The registered email goes in User-Agent, the key in Authorization-Key.
+        self.assertEqual((seen_headers[0]["User-Agent"], seen_headers[0]["Authorization-Key"]),
+                         ("test@example.com", "test-key"))
+
     def test_relevance_flags(self):
         board = {"board_url": "x", "org_names": ["X"], "ein": "1"}
         tagged = pj.tag_job(pj.job("x", "x", 1, "VP, Impact & Learning", ""), board)
