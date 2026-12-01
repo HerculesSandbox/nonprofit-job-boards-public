@@ -143,3 +143,15 @@ job feed the board's own page uses:
   The word list is broad on purpose; ranking comes later.
 
 Runs daily at 02:37 UTC, after the reverse search. Results land on the branch `results/jobs-main`.
+
+## Stage 4a: `shortlist.py` (hard filters)
+
+Narrows `jobs.csv.gz` to `shortlist.csv`: jobs that pass all four filters.
+1. **Topic:** a relevant title (impact, evaluation, data, research, learning...).
+2. **Level:** Senior Manager, Director or above, or a federal "Supervisory" title.
+3. **Location:** remote, or in an allowed state (from the job's location, else the employer's state).
+4. **Pay:** if pay is listed, the top of the range reaches the floor; unlisted pay passes.
+
+The allowed states and pay floor come from the `SHORTLIST_STATES` and `SHORTLIST_MIN_PAY` secrets.
+Without them, only remote jobs pass and there's no pay floor. Runs after each daily job pull;
+`shortlist.csv` lands on `results/jobs-main`, best matches first, with a column saying why each passed.
