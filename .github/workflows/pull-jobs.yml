@@ -99,6 +99,9 @@ jobs:
         env:
           MAX_MINUTES: ${{ github.event.inputs.max_minutes }}
           EVENT: ${{ github.event_name }}
+          # USAJobs credentials from the repo's secrets; GitHub hides their values in the log.
+          USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
+          USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
         run: |
           set +e
           if [ "$EVENT" = "push" ]; then MAX_MINUTES=20; fi
