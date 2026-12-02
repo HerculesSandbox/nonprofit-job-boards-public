@@ -1,0 +1,67 @@
+Downloading https://www.irs.gov/pub/irs-soi/eo1.csv
+Downloading https://www.irs.gov/pub/irs-soi/eo2.csv
+Downloading https://www.irs.gov/pub/irs-soi/eo3.csv
+Downloading https://www.irs.gov/pub/irs-soi/eo4.csv
+BMF organizations passing the first filter: 125758
+Downloading the 2026 e-file index
+Downloading the 2025 e-file index
+Downloading the 2024 e-file index
+Downloading the 2023 e-file index
+Downloading the 2022 e-file index
+Downloading the 2021 e-file index
+Downloading the 2020 e-file index
+Downloading the 2019 e-file index
+Organizations with an e-filed return since 2019: 125675
+Round 1: latest returns
+Returns to read: 21 (125654 already cached)
+  downloading 2022_TEOS_XML_01A.zip ...
+    read 0 returns; 21 still needed
+  downloading 2019_TEOS_XML_CT1.zip ...
+    read 0 returns; 21 still needed
+  downloading download990xml_2019_1.zip ...
+    read 0 returns; 21 still needed
+  downloading download990xml_2019_2.zip ...
+    read 0 returns; 21 still needed
+  downloading download990xml_2019_3.zip ...
+    read 0 returns; 21 still needed
+  downloading download990xml_2019_4.zip ...
+    read 0 returns; 21 still needed
+  downloading download990xml_2019_5.zip ...
+    read 0 returns; 21 still needed
+  downloading download990xml_2019_6.zip ...
+    read 0 returns; 21 still needed
+  downloading download990xml_2019_7.zip ...
+    read 0 returns; 21 still needed
+  downloading download990xml_2019_8.zip ...
+    read 0 returns; 21 still needed
+Round 2: older returns for organizations still without a website
+Returns to read: 9975 (0 already cached)
+  downloading 2022_TEOS_XML_01A.zip ...
+    read 0 returns; 9975 still needed
+  downloading 2019_TEOS_XML_CT1.zip ...
+    read 0 returns; 9975 still needed
+  downloading download990xml_2019_1.zip ...
+    read 0 returns; 9975 still needed
+  downloading download990xml_2019_2.zip ...
+    read 0 returns; 9975 still needed
+  downloading download990xml_2019_3.zip ...
+    read 0 returns; 9975 still needed
+  downloading download990xml_2019_4.zip ...
+    read 0 returns; 9975 still needed
+  downloading download990xml_2019_5.zip ...
+    read 0 returns; 9975 still needed
+  downloading download990xml_2019_6.zip ...
+    read 0 returns; 9975 still needed
+  downloading download990xml_2019_7.zip ...
+    read 0 returns; 9975 still needed
+  downloading download990xml_2019_8.zip ...
+    read 0 returns; 9975 still needed
+
+Organizations kept: 103232
+By tier: A 10376, B 21438, C 59922, funder 11496
+With a website: 81067 (78%)
+Top 10 states: CA 11409, NY 9003, TX 5699, FL 4996, PA 4953, IL 3966, OH 3686, MA 3620, NC 2915, VA 2751
+Texas: 5699
+Dropped at the final size check: 22526
+Dropped from the BMF: too small 739847, outside issue areas 374867, not 501(c)(3) 325783, church or hospital 299493, no recent filing 119142, excluded by name 1
+Return ZIPs downloaded this run: 20
