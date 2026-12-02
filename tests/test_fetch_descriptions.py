@@ -71,6 +71,13 @@ class FeedSourceTests(unittest.TestCase):
         self.assertEqual(rec["method"], "lever (failed: HTTPError 429)")
 
 
+class LimitTests(unittest.TestCase):
+    def test_workday_one_at_a_time_others_two(self):
+        # Workday gets a gate of 1; other systems get PER_SYSTEM.
+        self.assertEqual(fd.system_gate("workday")._value, 1)
+        self.assertEqual(fd.system_gate("lever")._value, fd.PER_SYSTEM)
+
+
 class TextTests(unittest.TestCase):
     def test_greenhouse_double_escaped_html(self):
         # Greenhouse's content is escaped HTML; the result should be plain words.

@@ -36,6 +36,9 @@ THIN_CHARS = 400
 PAUSE_SECONDS = 0.5
 # At most this many requests at once to any one system (Workday answered bursts of 8 with errors).
 PER_SYSTEM = 2
+# Systems that need gentler handling: one request at a time and a longer pause.
+# Workday still answered "429 Too Many Requests" at two at a time.
+SLOW_SYSTEMS = {"workday": (1, 2.0)}                                  # system -> (requests at once, pause seconds)
 LIMITS: Dict[str, threading.Semaphore] = {}                           # one gate per system, made on first use
 LIMITS_LOCK = threading.Lock()                                        # guards creating the gates
 
@@ -43,7 +46,7 @@ LIMITS_LOCK = threading.Lock()                                        # guards c
 def system_gate(platform: str) -> threading.Semaphore:
     """The shared gate for one system, so no more than PER_SYSTEM of its requests run at once."""
     with LIMITS_LOCK:
-        return LIMITS.setdefault(platform, threading.Semaphore(PER_SYSTEM))
+        return LIMITS.setdefault(platform, threading.Semaphore(SLOW_SYSTEMS.get(platform, (PER_SYSTEM, 0))[0]))
 
 
 # ---------------------------------------------------------------------------
@@ -209,7 +212,8 @@ def fetch_one(row: Dict[str, str]) -> Dict[str, str]:
         text = ""
     record["text"] = text[:MAX_CHARS]                                 # long postings are mostly boilerplate
     record["chars"] = len(record["text"])
-    time.sleep(PAUSE_SECONDS)                                         # be polite to the next request
+    slow_pause = SLOW_SYSTEMS.get(row.get("platform", ""), (0, 0.0))[1]   # longer pause for touchy systems
+    time.sleep(max(PAUSE_SECONDS, slow_pause) if PAUSE_SECONDS else 0)    # be polite to the next request
     return record
 
 
