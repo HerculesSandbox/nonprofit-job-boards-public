@@ -17,6 +17,11 @@ on:
         description: "Only these systems, comma-separated (e.g. usajobs). Blank: all."
         required: false
         default: ""
+      descriptions_only:
+        description: "Skip pulling jobs; fetch postings for the last saved relevant_jobs.csv."
+        type: boolean
+        required: false
+        default: false
   # Daily at 02:37 UTC, after the reverse search (which writes job_boards.csv) has finished.
   schedule:
     - cron: "37 2 * * *"
@@ -26,7 +31,9 @@ on:
     paths:
       - "pull_jobs.py"
       - "shortlist.py"
+      - "fetch_descriptions.py"
       - "tests/test_pull_jobs.py"
+      - "tests/test_fetch_descriptions.py"
       - "tests/test_shortlist.py"
       - ".github/workflows/pull-jobs.yml"
   # A pull request runs only the tests.
@@ -34,6 +41,7 @@ on:
     paths:
       - "pull_jobs.py"
       - "shortlist.py"
+      - "fetch_descriptions.py"
       - "tests/**"
       - ".github/workflows/pull-jobs.yml"
 
@@ -65,7 +73,7 @@ jobs:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     # The script stops starting boards at --max-minutes; this is a safety net past that.
-    timeout-minutes: 200
+    timeout-minutes: 250
     defaults:
       run:
         shell: bash
@@ -99,10 +107,15 @@ jobs:
           }
           restore job_boards.csv results/reverse
           restore jobs.csv.gz results/jobs || true
+          # The last run's saved postings, so only new jobs are fetched.
+          restore descriptions.jsonl.gz results/jobs || true
+          # A descriptions-only run works from the last saved list of relevant jobs.
+          if [ "${{ github.event.inputs.descriptions_only }}" = "true" ]; then restore relevant_jobs.csv results/jobs; fi
 
       # Push runs on work branches are tests of a change, so they stop after 20 minutes.
       - name: Pull jobs
         id: pull
+        if: github.event.inputs.descriptions_only != 'true'
         env:
           MAX_MINUTES: ${{ github.event.inputs.max_minutes }}
           EVENT: ${{ github.event_name }}
@@ -125,12 +138,19 @@ jobs:
       # Narrow the jobs to a shortlist with the personal settings from the repo's secrets.
       # Skipped on quick single-system runs, which don't produce a full jobs file.
       - name: Build the shortlist
-        if: always() && github.event.inputs.systems == ''
+        if: always() && github.event.inputs.systems == '' && github.event.inputs.descriptions_only != 'true'
         env:
           SHORTLIST_STATES: ${{ secrets.SHORTLIST_STATES }}
           SHORTLIST_MIN_PAY: ${{ secrets.SHORTLIST_MIN_PAY }}
         run: |
           if [ -f jobs.csv.gz ]; then python -u shortlist.py 2>&1 | tee -a jobs_summary.txt; fi
+
+      # Save the full posting text for the senior relevant jobs (reusing what the last run saved).
+      # Skipped on quick single-system runs, like the shortlist.
+      - name: Fetch job descriptions
+        if: always() && github.event.inputs.systems == ''
+        run: |
+          if [ -f relevant_jobs.csv ]; then python -u fetch_descriptions.py --max-minutes 40 2>&1 | tee -a jobs_summary.txt; fi
 
       - name: Write the run summary
         if: always()
@@ -154,7 +174,7 @@ jobs:
             echo "pull step: ${{ steps.pull.outcome }}"
             echo "finished: $(date -u)"
           } > "$OUT/run_info.txt"
-          for f in jobs.csv.gz relevant_jobs.csv shortlist.csv jobs_partial.csv.gz relevant_partial.csv jobs_summary.txt exit_code.txt; do
+          for f in jobs.csv.gz relevant_jobs.csv shortlist.csv descriptions.jsonl.gz jobs_partial.csv.gz relevant_partial.csv jobs_summary.txt exit_code.txt; do
             if [ -f "$f" ]; then cp "$f" "$OUT"/; fi
           done
           if [ -d samples ]; then cp -r samples "$OUT"/; fi
@@ -169,6 +189,8 @@ jobs:
       - name: Report the script's result
         if: always()
         run: |
+          # A descriptions-only run has no puller exit code; it counts as a success.
+          if [ "${{ github.event.inputs.descriptions_only }}" = "true" ]; then exit 0; fi
           CODE="$(cat exit_code.txt 2>/dev/null || echo 1)"
           echo "Job puller exit code: $CODE"
           exit "$CODE"
