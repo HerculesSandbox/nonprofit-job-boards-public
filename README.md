@@ -155,3 +155,17 @@ Narrows `jobs.csv.gz` to `shortlist.csv`: jobs that pass all four filters.
 The allowed states and pay floor come from the `SHORTLIST_STATES` and `SHORTLIST_MIN_PAY` secrets.
 Without them, only remote jobs pass and there's no pay floor. Runs after each daily job pull;
 `shortlist.csv` lands on `results/jobs-main`, best matches first, with a column saying why each passed.
+
+## Stage 4b: `fetch_descriptions.py` (posting text)
+
+Saves the full text of each senior relevant job to `descriptions.jsonl.gz` (one JSON object per
+line: `job_key`, `job_url`, `method`, `chars`, `fetched`, `text`), so jobs can be scored on their
+requirements rather than their titles. Workday, Greenhouse, Lever and SmartRecruiters are read
+through their public APIs; other systems through the posting page's structured job data, or its
+visible text. Postings saved by the last run are reused, so each day fetches only new jobs; pages
+that need a browser come back "thin" (under 400 characters) and are retried the next day.
+
+It runs in the Pull jobs workflow after the shortlist. To fetch postings without pulling jobs
+again, use **Run workflow** with "descriptions only" ticked.
+
+    python3 fetch_descriptions.py --max-minutes 40
