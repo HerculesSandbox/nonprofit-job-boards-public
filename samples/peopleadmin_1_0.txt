@@ -1,0 +1,176 @@
+URL: https://stfrancis.peopleadmin.com/postings
+FINAL: https://stfrancis.peopleadmin.com/postings
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+  <head><script src="/r-is-of-Vill-haue-breaten-theeleeuerland-to-spea" async></script>
+
+      <meta name="csp-nonce" content="qlISta3PVmtnwlUUUvv6XQ==" />
+
+
+    <title>University of St. Francis Employment Opportunities</title>
+      <!-- Original Portal -->
+      <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+
+<link rel="stylesheet" media="all" href="/assets/application-9168a9eee3ce8df5ff07fcf669699149596b742410dfdd34ac3da7daa145cd70.css" />
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="ieks5kdgUYeWhD395PVYTRsRdgsg6jsLGOdIk4IIA/Zc8e1iw+En5azRX4TiZ+JwsXJtAMBHlsh+llUCGGsohQ==" />
+<link href="https://pa-hrsuite-production.s3.amazonaws.com/856-legacy.css" media="all" rel="stylesheet" type="text/css" />
+
+
+
+
+      <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-192x192-a3287ee3c5499c16ba428f569fcb1949ca2bf00598ea119279f8b7376696414a.png" sizes="192x192" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-180x180-aca6ee064d5ee2105e7fffa672ad8f9df9136f194491adb7c85dc2159c07aec5.png" sizes="180x180" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-152x152-78d4aa836f86cae596a448201cb6750e073bcf737661e30ed72617617e8a31fa.png" sizes="152x152" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-144x144-a1a71c2c40cfaf673a230121655d171d71fbc87b05f1996160d10e903e3746ed.png" sizes="144x144" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-120x120-e6767333cbd4199a1d490a91eb0cf09b4725b7bdca6b7c60b7e89bcd3cf289dd.png" sizes="120x120" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-114x114-12eb9ffc9a189e9c3f086a238e858881c3097539060b6519a0685bf2deeae913.png" sizes="114x114" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-76x76-ef0de3cb33d271e0140ad4129a72f37d5c55c3e8a0c30b31e9e0f921290e4e91.png" sizes="76x76" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-72x72-c66a6ed23c4045f4568d13c4e7a511edea74bc82a3f908d6e5cf1bc3f5dfd45d.png" sizes="72x72" />
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-57x57-45bbabc7cbc15c6689066cb751a59252c08ee84bd423844a9e842624c4906287.png" sizes="57x57" />
+
+  <link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-45bbabc7cbc15c6689066cb751a59252c08ee84bd423844a9e842624c4906287.png" />
+  <link rel="apple-touch-icon-precomposed" type="image/png" href="/assets/apple-touch-icon-precomposed-45bbabc7cbc15c6689066cb751a59252c08ee84bd423844a9e842624c4906287.png" />
+
+  </head>
+  <body id="postings_index">
+      <!-- Original Portal -->
+      <div id="wrapperDiv" class="container">
+        <div id="skipToMainContent">
+          <a href="#content_inner" class="sr-only sr-only-focusable">Skip to Main Content</a>
+        </div>
+        <div id="mainBodyDiv">
+          <div id="header">
+            <p><img alt="header" height="100" src="https://pa-hrsuite-production.s3.amazonaws.com/856/docs/47996.jpg" width="960"></p>
+
+
+          </div>
+          <div id="contentWrapper">
+            <div id="nav" class="navBG collapse navbar-collapse navbar-ex1-collapse">
+  <ul id="navLinks" class="nav navbar-nav">
+  <li class="list-group-item">
+    <a href="/">Home</a>
+  </li>
+
+
+    <li class="list-group-item">
+      <a href="/postings/search">Search Jobs</a>
+    </li>
+
+
+
+
+      <li class="list-group-item">
+        <a href="/login">Log In /Create Account</a>
+      </li>
+
+  <li class="list-group-item">
+    <a target="_blank" class="help" href="https://help.powerschool.com/t5/PeopleAdmin-Applicant-Support/tkb-p/PeopleAdmin-Applicant-Support-Knowledge">Help</a>
+  </li>
+</ul>
+
+  <p>
+    <style nonce="qlISta3PVmtnwlUUUvv6XQ==">
+.inline-csp-applicant-portal-sidebar-1 { color:#000000; }
+.inline-csp-applicant-portal-sidebar-2 { color:#000000; }
+.inline-csp-applicant-portal-sidebar-3 { color:#000000; }
+.inline-csp-applicant-portal-sidebar-4 { color:#000000; }
+.inline-csp-applicant-portal-sidebar-5 { color:#000000; }
+.inline-csp-applicant-portal-sidebar-6 { color:#000000; }
+.inline-csp-applicant-portal-sidebar-7 { color:#000000; }
+.inline-csp-applicant-portal-sidebar-8 { color:#000000; }
+.inline-csp-applicant-portal-sidebar-9 { color:#000000; }
+.inline-csp-applicant-portal-sidebar-10 { color:#000000; }
+.inline-csp-applicant-portal-sidebar-11 { color:#000000; }
+.inline-csp-applicant-portal-sidebar-12 { color:#000000; }
+.inline-csp-applicant-portal-sidebar-13 { width: 200px; height: 180px; }
+</style>
+<p><span class="inline-csp-applicant-portal-sidebar-1">    </span><strong><a href="http://www.stfrancis.edu/">USF Website</a></strong></p>
+
+<p><strong><span class="inline-csp-applicant-portal-sidebar-2">    </span><a href="https://www.stfrancis.edu/about-us/">About Us</a></strong></p>
+
+<p><strong><span class="inline-csp-applicant-portal-sidebar-3">    </span><a href="https://www.stfrancis.edu/about-us/saint-stats/">Saints Stats</a></strong></p>
+
+<p><strong><span class="inline-csp-applicant-portal-sidebar-4">    </span><a href="https://www.stfrancis.edu/about-us/our-mission/">Mission &amp; History</a></strong></p>
+
+<p><strong><span class="inline-csp-applicant-portal-sidebar-5">    </span><a href="https://www.stfrancis.edu/nationally-ranked/"><span class="inline-csp-applicant-portal-sidebar-6">USF is Nationally Ranked</span></a></strong></p>
+
+<p><strong><span class="inline-csp-applicant-portal-sidebar-7">    </span><a href="https://www.stfrancis.edu/about-us/university-leadership/">Leadership</a></strong></p>
+
+<p><strong>    <a href="https://www.stfrancis.edu/virtual-tour/"><span class="inline-csp-applicant-portal-sidebar-8">Take a Virtual Tour</span></a></strong></p>
+
+<p><strong><span class="inline-csp-applicant-portal-sidebar-9">    </span><a href="https://www.stfrancis.edu/alumni/"><span class="inline-csp-applicant-portal-sidebar-10">USF Alumni &amp; Family Relations</span></a></strong></p>
+
+<p><strong><span class="inline-csp-applicant-portal-sidebar-11">    </span><a href="https://www.stfrancis.edu/titleix/"><span class="inline-csp-applicant-portal-sidebar-12">Notice of Nondiscrimination</span></a></strong></p>
+
+<p><a href="https://diversityjobs.com/employer/company/2247/University-Of-St-Francis" target="_blank"><img alt="" src="https://pa-hrsuite-production.s3.amazonaws.com/856/docs/58459.webp" class="inline-csp-applicant-portal-sidebar-13"></a></p>
+
+  </p>
+</div>
+
+            <div id="content" class="mainContent">
+              <div id="content_inner">
+                
+                <h2>Search Jobs (Postings)</h2>
+
+                <div class='clearfix'></div>
+              </div>
+              <div class='clearfix'></div>
+            </div>
+          </div>
+          <div id="footer" class="mainContent">
+            <style nonce="qlISta3PVmtnwlUUUvv6XQ==">
+.inline-csp-applicant-portal-footer-1 { margin-left: 200px; }
+.inline-csp-applicant-portal-footer-2 { font-size:11px; color:black }
+</style>
+<p class="inline-csp-applicant-portal-footer-1"><span class="inline-csp-applicant-portal-footer-2">The Annual Security &amp; Fire Safety Report is published in compliance with the Jeanne Clery Disclosure of Campus Security Policy and Campus Crime Statistics Act.<br>
+<a href="https://www.stfrancis.edu/safety/safety-report/" rel="nofollow" target="_blank">Clery - 2021 University of St. Francis Annual Security and Fire Safety Report</a><br>
+A paper copy of this report is available by contacting the Safety &amp; Security office at 815-740-3200.</span></p>
+
+
+          </div>
+        </div>
+      </div>
+    <form id="check_session_timeout" action="/session/check_timeout_callback" accept-charset="UTF-8" method="post"><input name="utf8" type="hidden" value="&#x2713;" /><input type="hidden" name="authenticity_token" value="tNsCc8nxrHnaJPKmqkFOaR6C/LdWUzKsItJDmHWZtpchdPsH8amUYKyNmFd9/Os/eFhTIeNiOfQIlDTGEjWaVg==" />
+</form>
+    
+<script type="text/javascript" nonce="qlISta3PVmtnwlUUUvv6XQ==">
+//<![CDATA[
+
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+    ga('create', 'UA-52617323-2', 'auto', 'paTracker');
+    ga('paTracker.set', 'dimension1', 'stfrancis.peopleadmin.com');
+    ga('paTracker.send', 'pageview');
+
+
+//]]>
+</script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=app_portal" nonce = "qlISta3PVmtnwlUUUvv6XQ=="></script>
+<script nonce = "qlISta3PVmtnwlUUUvv6XQ==">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){window.dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'app_portal');
+</script>
+
+
+
+
+    <div id="timeout-message" class="hidden">
+      To ensure the security of your data, you will be logged out due to inactivity in 3 minutes at<br>
+      <span id="timeout-at"></span>.<br><br>
+      Any data not saved will be lost.<br><br>
+      Click 'OK' to keep your session active.
+    </div>
+
+    <link rel="stylesheet" media="screen" href="/assets/svg-2752e8a56ecf198be7590e4a240900e4c255280448319c25d6695d9583d286c7.css" />
+    <script src="/assets/application-fc4ba4218cc2772779afc433c8ae0e207c9ae8f0faf3512e12dbd8d11f566d47.js"></script>
+    
+    <!-- no push timestamp -->
+  <script type="text/javascript" src="/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=1&cb=1274967667" async></script></body>
+</html>

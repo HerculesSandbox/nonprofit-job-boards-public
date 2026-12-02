@@ -1,0 +1,4 @@
+URL: https://ats.rippling.com/api/board/lpfch/jobs
+FINAL: https://ats.rippling.com/api/board/lpfch/jobs
+
+ERROR: <HTTPError 404: 'Not Found'>

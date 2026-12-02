@@ -1,0 +1,423 @@
+URL: https://www.applitrack.com/prospectridgeacademy/onlineapp/
+FINAL: https://www.applitrack.com/prospectridgeacademy/onlineapp/
+
+<script type="text/javascript" src="https://ws.audioeye.com/ae.js"></script><script type="text/javascript" src="https://ws.audioeye.com/ae.js"></script>
+<!DOCTYPE html>
+<html lang="en">
+<head><title>
+	Prospect Ridge Academy - Frontline Recruitment
+</title><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta name="Description" content="Frontline Recruiting and Hiring, Applicant Tracking for Educators. Online Job Employment Applications, Web Based Employment Applications for School Districts and Educational Institutions." /><script type="text/javascript" src="/prospectridgeacademy/ruxitagentjs_ICA7NVfghjoqrux_10305250107141607.js" data-dtconfig="rid=RID_-1781822611|rpid=-1609322513|domain=applitrack.com|reportUrl=/prospectridgeacademy/rb_bf28599crd|app=7927f457c7a0685b|srtbv=4|owasp=1|featureHash=ICA7NVfghjoqrux|vcv=1|rdnt=1|uxrgce=1|cuc=xvf2dww8|mel=100000|dpvc=1|md=mdcc1=a#sk--user-info-title ^rb span.sk--user-name.fa-angle-up-after,mdcc2=cAdminUserID,mdcc3=cAPPLICANT|lastModification=1795111261274|tp=500,50,0|srbbv=3|agentUri=/prospectridgeacademy/ruxitagentjs_ICA7NVfghjoqrux_10305250107141607.js"></script><link href="/OLA2Common/onlineapp/StyleSheets/AppLandingStyle.css?v=17" rel="stylesheet" type="text/css" /><link href="/OLA2Common/onlineapp/StyleSheets/ADA.css?v=1" rel="stylesheet" type="text/css" /><link href="/OLA2Common/onlineapp/StyleSheets/Announcement.css" rel="stylesheet" type="text/css" /><link href="/JavaScript/fonts/font-awesome.min.css" rel="stylesheet" type="text/css" /></head>
+<body id="default">
+    <!-- Provide a header for screen readers -->
+    <script type="text/javascript" src="/JavaScript/jQuery/jquery-1.8.2.min.js"></script>
+    <script type="text/javascript" src="/OLA2Common/onlineapp/JavaScript/Announcement.js"></script>
+    <h1 class="HiddenButReadable">Frontline Applicant Tracking - <span id="LblScreenReaderClientName">Prospect Ridge Academy</span></h1>
+    <a class="skip-main" href="#ApplicantMain" onclick="removeApplicantMainHashFromUrl();">Skip to main content</a>
+    <form name="frmMain" method="post" action="./" id="frmMain">
+<div>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwULLTE2NTAyMDc3MDEPFgIeD1BhZ2VMYW5ndWFnZUtleQUDZW5nFgQCAw8PFgIeBFRleHQFFlByb3NwZWN0IFJpZGdlIEFjYWRlbXlkZAIFD2QWGGYPFgIeBXN0eWxlBRliYWNrZ3JvdW5kLWNvbG9yOiMyMjIyQkQ7FgRmDxYEHgRocmVmBSRodHRwOi8vd3d3LnByb3NwZWN0cmlkZ2VhY2FkZW15Lm9yZy8eCWlubmVyaHRtbAUMT3VyIEhvbWVwYWdlZAIBDw8WAh8BBRZQcm9zcGVjdCBSaWRnZSBBY2FkZW15ZGQCAQ8WAh4HVmlzaWJsZWgWAgIBDxQrAAJkZGQCAw9kFgZmD2QWBAIFDxQrAAJkZGQCDw8UKwACZGRkAgEPZBYCAgEPZBYCAgEPFCsAAmRkZAICD2QWAgIBD2QWAgIBDxQrAAIPFgQeC18hRGF0YUJvdW5kZx4LXyFJdGVtQ291bnQCA2RkFgJmD2QWBgIBD2QWAmYPFCsCAwUEMTE3MWQFM0NvYWNoIC0gSFMgVHJhY2sgYW5kIEZpZWxkIEFzc2lzdGFudCBDb2FjaCAoVGhyb3dzKWQCAg9kFgJmDxQrAgMFBDExODNkBRRLOCBMdW5jaC9SZWNlc3MgUGFyYWQCAw9kFgJmDxQrAgMFBDExODRkBQhLLTggRGVhbmQCBA8WAh8FaGQCBQ8WAh8EBQhBbGwgSm9ic2QCBg9kFgICAQ8PFgQeC05hdmlnYXRlVXJsBTFodHRwOi8vd3d3LmFwcGxpdHJhY2suY29tL3BkZnMvZm1sYVBvc3RlcjIwMjMucGRmHwEFC0ZNTEEgbm90aWNlZGQCBw9kFgJmD2QWBgIBDxYCHwVoFgYCAQ8PZA8QFgJmAgEWAhYCHg5QYXJhbWV0ZXJWYWx1ZWQWAh8JZBYCAgMCA2RkAgMPDxYCHwEFEENob29zZSBMYW5ndWFnZTpkZAIFDxBkZBYAZAIFDxYCHwQFETxoMj5XZWxjb21lITwvaDI+ZAIHDxYCHwQFyhw8cCBkYXRhLWVuZD0iMTc4IiBkYXRhLXN0YXJ0PSIxMzUiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTp2ZXJkYW5hLGdlbmV2YSxzYW5zLXNlcmlmOyI+PHN0cm9uZyBkYXRhLWVuZD0iMTc4IiBkYXRhLXN0YXJ0PSIxMzUiPkpvaW4gdGhlIFRlYW0gYXQgUHJvc3BlY3QgUmlkZ2UgQWNhZGVteTwvc3Ryb25nPjwvc3Bhbj48YnIgLz4NCiZuYnNwOzwvcD4NCg0KPHAgZGF0YS1lbmQ9IjQzMCIgZGF0YS1zdGFydD0iMTgwIj48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6dmVyZGFuYSxnZW5ldmEsc2Fucy1zZXJpZjsiPlRoYW5rIHlvdSBmb3IgeW91ciBpbnRlcmVzdCBpbiBQcm9zcGVjdCBSaWRnZSBBY2FkZW15IChQUkEpISBXZSZyc3F1bztyZSB0aHJpbGxlZCB0aGF0IHlvdSZyc3F1bztyZSBjb25zaWRlcmluZyBqb2luaW5nIG91ciBjb21tdW5pdHkgb2YgcGFzc2lvbmF0ZSBlZHVjYXRvcnMgYW5kIHN0YWZmLiBUbyBiZSBjb25zaWRlcmVkIGZvciBhbnkgb3BlbiBwb3NpdGlvbiwgd2UgYXNrIHRoYXQgeW91IGNvbXBsZXRlIGEgZnVsbCBvbmxpbmUgYXBwbGljYXRpb24uPC9zcGFuPjwvcD4NCg0KPHAgZGF0YS1lbmQ9Ijc1NiIgZGF0YS1zdGFydD0iNDMyIj48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6dmVyZGFuYSxnZW5ldmEsc2Fucy1zZXJpZjsiPkF0IFBSQSwgd2UgYXJlIGNvbW1pdHRlZCB0byBidWlsZGluZyBhbmQgc3VzdGFpbmluZyBhIGRpdmVyc2UgYW5kIHRhbGVudGVkIHRlYW0gb2YgcHJvZmVzc2lvbmFscyB3aG8gc2VydmUgbm90IGp1c3QgYXMgZWR1Y2F0b3JzLCBidXQgYWxzbyBhcyBtZW50b3JzLCBhZHZpc29ycywgY29hY2hlcywgYW5kIHJvbGUgbW9kZWxzLiBPdXIgc3RhZmYgaXMgdGhlIGhlYXJ0IG9mIG91ciBzY2hvb2wmbWRhc2g7YW5kIHdlIHByaWRlIG91cnNlbHZlcyBvbiB0aGUgY29sbGFib3JhdGl2ZSwgc3VwcG9ydGl2ZSwgYW5kIGluc3BpcmluZyBjdWx0dXJlIHdlJiMzOTt2ZSBidWlsdCB0b2dldGhlci48L3NwYW4+PGJyIC8+DQombmJzcDs8L3A+DQoNCjxwIGRhdGEtZW5kPSI3OTkiIGRhdGEtc3RhcnQ9Ijc1OCI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5OnZlcmRhbmEsZ2VuZXZhLHNhbnMtc2VyaWY7Ij48c3Ryb25nIGRhdGEtZW5kPSI3OTciIGRhdGEtc3RhcnQ9Ijc1OCI+V2h5IFdvcmsgYXQgUHJvc3BlY3QgUmlkZ2UgQWNhZGVteT88L3N0cm9uZz48L3NwYW4+PGJyIC8+DQombmJzcDs8L3A+DQoNCjx1bCBkYXRhLWVuZD0iMTAyNyIgZGF0YS1zdGFydD0iODAwIj4NCgk8bGkgZGF0YS1lbmQ9IjgzNiIgZGF0YS1zdGFydD0iODAwIj4NCgk8cCBkYXRhLWVuZD0iODM2IiBkYXRhLXN0YXJ0PSI4MDIiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTp2ZXJkYW5hLGdlbmV2YSxzYW5zLXNlcmlmOyI+TW9kZXJuLCB3ZWxsLWVxdWlwcGVkIGZhY2lsaXRpZXM8L3NwYW4+PC9wPg0KCTwvbGk+DQoJPGxpIGRhdGEtZW5kPSI4ODgiIGRhdGEtc3RhcnQ9IjgzNyI+DQoJPHAgZGF0YS1lbmQ9Ijg4OCIgZGF0YS1zdGFydD0iODM5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6dmVyZGFuYSxnZW5ldmEsc2Fucy1zZXJpZjsiPkEgc3Ryb25nIGNvbW1pdG1lbnQgdG8gcHJvZmVzc2lvbmFsIGRldmVsb3BtZW50PC9zcGFuPjwvcD4NCgk8L2xpPg0KCTxsaSBkYXRhLWVuZD0iOTY2IiBkYXRhLXN0YXJ0PSI4ODkiPg0KCTxwIGRhdGEtZW5kPSI5NjYiIGRhdGEtc3RhcnQ9Ijg5MSI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5OnZlcmRhbmEsZ2VuZXZhLHNhbnMtc2VyaWY7Ij5TdXBwb3J0aXZlIGxlYWRlcnNoaXAgYW5kIGEgY29sbGFib3JhdGl2ZSBjdWx0dXJlIGFjcm9zcyBhbGwgZ3JhZGUgbGV2ZWxzPC9zcGFuPjwvcD4NCgk8L2xpPg0KCTxsaSBkYXRhLWVuZD0iMTAyNyIgZGF0YS1zdGFydD0iOTY3Ij4NCgk8cCBkYXRhLWVuZD0iMTAyNyIgZGF0YS1zdGFydD0iOTY5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6dmVyZGFuYSxnZW5ldmEsc2Fucy1zZXJpZjsiPk9wcG9ydHVuaXRpZXMgdG8gZ3JvdyBib3RoIHByb2Zlc3Npb25hbGx5IGFuZCBwZXJzb25hbGx5PC9zcGFuPjxiciAvPg0KCSZuYnNwOzwvcD4NCgk8L2xpPg0KPC91bD4NCg0KPHAgZGF0YS1lbmQ9IjE0MTQiIGRhdGEtc3RhcnQ9IjEwMjkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTp2ZXJkYW5hLGdlbmV2YSxzYW5zLXNlcmlmOyI+TG9jYXRlZCBpbiBiZWF1dGlmdWwgQnJvb21maWVsZCwgQ29sb3JhZG8sIFBSQSBpcyBhIHB1YmxpYyBjaGFydGVyIHNjaG9vbCBzZXJ2aW5nIEtpbmRlcmdhcnRlbiB0aHJvdWdoIDEydGggZ3JhZGUgYXMgcGFydCBvZiB0aGUgQWRhbXMgMTIgRml2ZSBTdGFyIFNjaG9vbCBEaXN0cmljdC4gTmVzdGxlZCBuZWFyIHRoZSBJLTI1IGNvcnJpZG9yIHdpdGggc3R1bm5pbmcgdmlld3Mgb2YgdGhlIFJvY2t5IE1vdW50YWlucywgb3VyIGNhbXB1cyBpcyBzdXJyb3VuZGVkIGJ5IHNjZW5pYyBvcGVuIHNwYWNlIGFuZCBtaWxlcyBvZiB3YWxraW5nIHRyYWlscyZtZGFzaDt5b3UgbWF5IGV2ZW4gY2F0Y2ggc2lnaHQgb2YgaG90IGFpciBiYWxsb29ucyBkcmlmdGluZyBhYm92ZSB0aGUgc2Nob29sITwvc3Bhbj48YnIgLz4NCiZuYnNwOzwvcD4NCg0KPHAgZGF0YS1lbmQ9IjE2OTAiIGRhdGEtc3RhcnQ9IjE0MTYiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTp2ZXJkYW5hLGdlbmV2YSxzYW5zLXNlcmlmOyI+PHN0cm9uZyBkYXRhLWVuZD0iMTQ0NCIgZGF0YS1zdGFydD0iMTQxNiI+T3VyIENvbW1pdG1lbnQgdG8gRXF1aXR5PC9zdHJvbmc+PGJyIC8+DQo8YnIgZGF0YS1lbmQ9IjE0NDciIGRhdGEtc3RhcnQ9IjE0NDQiIC8+DQpQcm9zcGVjdCBSaWRnZSBBY2FkZW15IGlzIGFuIGVxdWFsIG9wcG9ydHVuaXR5IGVtcGxveWVyLiBXZSB3ZWxjb21lIGFwcGxpY2FudHMgZnJvbSBhbGwgYmFja2dyb3VuZHMgYW5kIGRvIG5vdCBkaXNjcmltaW5hdGUgb24gdGhlIGJhc2lzIG9mIGFnZSwgcmFjZSwgY29sb3IsIHJlbGlnaW9uLCBzZXgsIG5hdGlvbmFsIG9yaWdpbiBvciBhbmNlc3RyeSwgc2V4dWFsIG9yaWVudGF0aW9uLCBkaXNhYmlsaXR5LCBvciBjcmVlZC48L3NwYW4+PC9wPg0KDQo8cCBkYXRhLWVuZD0iMTk0MSIgZGF0YS1zdGFydD0iMTY5MiI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5OnZlcmRhbmEsZ2VuZXZhLHNhbnMtc2VyaWY7Ij5UbyBiZSBjb25zaWRlcmVkIGZvciBlbXBsb3ltZW50LCBwbGVhc2Ugc3VibWl0IGEgY29tcGxldGUgb25saW5lIGFwcGxpY2F0aW9uLiBBcHBsaWNhdGlvbnMgcmVtYWluIGFjdGl2ZSBmb3Igb25lIGZ1bGwgc2Nob29sIHllYXIuIElmIHlvdXIgcXVhbGlmaWNhdGlvbnMgYWxpZ24gd2l0aCBvdXIgbmVlZHMsIHdlIHdpbGwgY29udGFjdCB5b3UgZm9yIG5leHQgc3RlcHMgYW5kIHBvdGVudGlhbCBpbnRlcnZpZXcgb3Bwb3J0dW5pdGllcy48L3NwYW4+PGJyIC8+DQombmJzcDs8L3A+DQoNCjxwIGRhdGEtZW5kPSIyMDMyIiBkYXRhLXN0YXJ0PSIxOTQzIj48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6dmVyZGFuYSxnZW5ldmEsc2Fucy1zZXJpZjsiPldlIGxvb2sgZm9yd2FyZCB0byBsZWFybmluZyBtb3JlIGFib3V0IHlvdSZtZGFzaDthbmQgaG9wZWZ1bGx5IHdlbGNvbWluZyB5b3UgdG8gdGhlIFBSQSBmYW1pbHkuPC9zcGFuPjxiciAvPg0KPGJyIC8+DQombmJzcDs8L3A+ZAIIDxYCHwIFCndpZHRoOjQ5JTsWCgIBDw8WAh8BBRNFeHRlcm5hbCBBcHBsaWNhbnRzZGQCBQ9kFgICAQ8WBB8DBUFqYXZhc2NyaXB0OnZvaWQob3BlbkFwcFdpbmRvdygnX2FwcGxpY2F0aW9uLmFzcHg/c3RhcnRpbmc9dHJ1ZScpKR8EBSNTdGFydCBhbiBhcHBsaWNhdGlvbiBmb3IgZW1wbG95bWVudGQCBw8WAh8FaBYCAgEPFgIfBAUTSm9iIEZhaXIgUXVpY2sgRm9ybWQCCQ9kFgICAQ8WAh8EBRhVc2UgcGFzc2NvZGVzIHNlbnQgdG8gbWVkAgsPFgQfAwU+amF2YXNjcmlwdDp2b2lkKG9wZW5BcHBXaW5kb3coJ19hcHBsaWNhdGlvbi5hc3B4P2xvZ2luPXRydWUnKSkfBAUGTG9nIGluZAIJDxYCHwIFCndpZHRoOjQ5JTsWCAIBDw8WAh8BBRNJbnRlcm5hbCBBcHBsaWNhbnRzZGQCBw8WBB8DBShkZWZhdWx0LmFzcHg/aW50ZXJuYWw9aW50ZXJuYWwmZGlzdHJpY3Q9HwQFF1ZpZXcgaW50ZXJuYWwgcG9zaXRpb25zZAIJDxYEHwMFT2phdmFzY3JpcHQ6dm9pZChvcGVuQXBwV2luZG93KCdfYXBwbGljYXRpb24uYXNweD9zdGFydGluZz10cnVlJmlzSW50ZXJuYWw9MSYnKSkfBAUsU3VibWl0IGFuIGludGVybmFsIGFwcGxpY2F0aW9uL3RyYW5zZmVyIGZvcm1kAgsPFgQfAwVMamF2YXNjcmlwdDp2b2lkKG9wZW5BcHBXaW5kb3coJ19hcHBsaWNhdGlvbi5hc3B4P2xvZ2luPXRydWUmaXNJbnRlcm5hbD0xJicpKR8EBQZMb2cgaW5kAgoPFgIfBAXOAjxoMj5OZWVkIEhlbHA/PC9oMj48YnIvPldlJ3JlIGhlcmUgdG8gaGVscCEgIEZvciBxdWVzdGlvbnMgcmVnYXJkaW5nIHBvc2l0aW9uIHF1YWxpZmljYXRpb25zIG9yIGFwcGxpY2F0aW9uIHByb2NlZHVyZXMsIHBsZWFzZSBjb250YWN0IFByb3NwZWN0IFJpZGdlIEFjYWRlbXkgZGlyZWN0bHkuPGJyLz48YnIvPkZvciB0ZWNobmljYWwgcXVlc3Rpb25zIHJlZ2FyZGluZyB0aGUgQXBwbGljYW50IFRyYWNraW5nIHN5c3RlbSwgcGxlYXNlIGNvbnRhY3QgdGhlIEFwcGxpY2FudCBUcmFja2luZyBoZWxwIGRlc2sgdXNpbmcgdGhlIFJlcXVlc3QgVGVjaG5pY2FsIEhlbHAgbGluayBiZWxvdy5kAgsPDxYEHwEFFlJlcXVlc3QgVGVjaG5pY2FsIEhlbHAfCAU3aHR0cHM6Ly9mcm9udGxpbmVlZC5teS5zaXRlLmNvbS9yZWNydWl0aW5naGlyaW5nY2xhc3NpY2RkAg0PFgIfBAXoA1Bvd2VyZWQgYnkgRnJvbnRsaW5lIFRlY2hub2xvZ2llcyAtIEFwcGxpVHJhY2ssIEFwcGxpY2FudCBUcmFja2luZyBmb3IgRWR1Y2F0b3JzLiBPbmxpbmUgSm9iIEVtcGxveW1lbnQgQXBwbGljYXRpb25zLCBXZWIgQmFzZWQgRW1wbG95bWVudCBBcHBsaWNhdGlvbnMgZm9yIFNjaG9vbCBEaXN0cmljdHMgYW5kIEVkdWNhdGlvbmFsIEluc3RpdHV0aW9ucyAtIDxhIGhyZWY9J2h0dHA6Ly93d3cuYXNwZXhzb2x1dGlvbnMuY29tLyc+d3d3LmFzcGV4c29sdXRpb25zLmNvbTwvYT48YnIgLz5Zb3UgY2FuIGFsc28gdmlldyA8YSBocmVmPSdodHRwOi8vd3d3LmsxMmpvYnNwb3QuY29tL0NPLXRlYWNoaW5nLWpvYnMnPkNPIFRlYWNoaW5nIEpvYnM8L2E+IGF0IHd3dy5rMTJqb2JzcG90LmNvbS4gSzEySm9iU3BvdCBpcyBhIHNpdGUgdGhhdCBoYXMgdGhvdXNhbmRzIG9mIHRlYWNoaW5nIGpvYnMgLSBhbGwgZnJvbSBBcHBsaVRyYWNrIHNjaG9vbCBkaXN0cmljdHMuZBgHBRdNdWx0aVZpZXdMZWZ0TmF2aWdhdGlvbg8PZAICZAUSTGlzdFZpZXdBbGxBbGxKb2JzDxQrAA5kZGRkZGRkFCsAA2RkZAIDZGRkZgL/////D2QFFExpc3RWaWV3Sm9iTG9jYXRpb25zD2dkBRtMaXN0Vmlld0pvYkNhdGVnb3JpZXNOb0xpbmsPZ2QFFExpc3RWaWV3RmVhdHVyZWRKb2JzD2dkBRFNdWx0aVZpZXdQYWdlTWFpbg8PZGZkBRVMaXN0Vmlld0pvYkNhdGVnb3JpZXMPZ2RxfhYsiGBuAwy154SPczol1917EhzQpDZY9daUF2AyLA==" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['frmMain'];
+if (!theForm) {
+    theForm = document.frmMain;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="DEEE010F" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAANzuQg0k8gXPvR22mjbiqEovIcK0sl++1dnc5pNZ0fzucg6PccOveGWEsJ81cISLcy5XvnW7HAGz40bFbxGEetMGwqhMNsb8BG1bvKQe9roDA==" />
+</div>
+    <div id="main">
+        
+        <!--header -->
+        <div id="header" style="background-color:#2222BD;">
+            <div class="container">
+                <div class="left">
+                    <img class="link-arrow" src="/OLA2Common/OnlineApp/images/left-facing-arrow.png" alt='' style="margin-top:.3%;width:1.5em;"/>
+                    <h2 style="display: inline; font-size: 18px;">
+                        <a href="http://www.prospectridgeacademy.org/" id="HrefClientHomePage">Our Homepage</a>
+                    </h2>
+                    <br />
+                    <div class="logo" role="banner">
+                        <a href="default.aspx">
+                            <img src='/OLA2Common/OnlineApp/images/atLogo.png' id='HeaderLogoLeft' alt='Frontline Education logo, home page' style='float: left; margin-top: 5px; padding-right: 10px;'/>
+                            </a><span id="LbLHeaderClientName" style="padding-top: 15px; float: left; display: block;">Prospect Ridge Academy</span><br />
+
+                    </div>
+                </div>
+                <div class="right">
+                    <div id="SearchFormDiv" role="search">
+                        <div class="right-bg">
+                            <div class="left-bg">
+                                <div class="rowi">
+                                    <label for="AppliTrackPostingSearch">Job Search:</label>
+                                    <input name="AppliTrackPostingSearch" type="text" id="AppliTrackPostingSearch" class="input" />
+                                    <a id="LnkBtnSearch" class="button" href="javascript:__doPostBack(&#39;LnkBtnSearch&#39;,&#39;&#39;)"><span><span>search</span></span></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--header end-->
+        <div id="content">
+            <div class="container">
+                <div class="sidebar">
+                    <div class="box">
+                        <div class="corner-bottom-left">
+                            <div class="corner-top-right">
+                                <div class="corner-top-left">
+                                    <div class="indent">
+                                        <div class="container2"  role="navigation">
+                                            <!-- featured job section - shown when there are featured jobs -->
+                                            
+                                            <h2 class="title1">
+                                                <span id="VacanciesHeader">Vacancies</span></h2>
+                                            
+                                                    <!-- show list of all jobs when there are less than five jobs -->
+                                                    <div id="DivAllJobsSection">
+                                                        <div id="DivAllJobsSectionHeader"><h3>
+                                                            All Jobs</h3>
+                                                             </div>
+                                                        
+                                                                <ul>
+                                                                    
+                                                                <li type="circle"><a href="default.aspx?AppliTrackJobID=1171&ref=">
+                                                                    Coach - HS Track and Field Assistant Coach (Throws)</a></li>
+                                                            
+                                                                <li type="circle"><a href="default.aspx?AppliTrackJobID=1183&ref=">
+                                                                    K8 Lunch/Recess Para</a></li>
+                                                            
+                                                                <li type="circle"><a href="default.aspx?AppliTrackJobID=1184&ref=">
+                                                                    K-8 Dean</a></li>
+                                                            
+                                                                </ul>
+                                                            
+                                                    </div>
+                                                
+                                            <!-- left section footer -->
+                                             <a href="default.aspx?all=1" id="HrefAllJob" class="link">All Jobs</a>
+                                            <img class="link-arrow" src='/OLA2Common/OnlineApp/images/right-facing-arrow.png' alt='' style="margin-top:14.5%;width:1.4em"/>
+                                            <div id="FMLANotice" style="margin-top: 10px; border-top: 1px dashed #999; padding-top: 10px;">
+                                                <a id="FmlaNoticeLink" href="https://www.applitrack.com/pdfs/fmlaPoster2023.pdf">FMLA notice</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="site-content">
+                    <div class="indent" role="main">
+                        <div class="box2">
+                            <div class="tail-right">
+                                <div class="tail-left">
+                                    <div class="tail-top">
+                                        <div class="corner-bottom-right">
+                                            <div class="corner-bottom-left">
+                                                <div class="corner-top-right">
+                                                    <div class="corner-top-left">
+                                                        <div class="box-indent">
+                                                            
+                                                                    <div class="container">
+                                                                        <div style="float: right;">
+                                                                            
+                                                                        </div>
+                                                                        <div id="DivWelcomeImage" class="imgindent2">
+                                                                            <div id="WelcomeImageOverlay">
+                                                                            </div>
+                                                                        </div>
+                                                                        <div id="DivWelcomeTextContainer" style="margin-left: 200px">
+                                                                            <div id="DivWelcomeTitle"><h2>Welcome!</h2></div>
+                                                                            <div id="DivWelcomeText"><p data-end="178" data-start="135"><span style="font-family:verdana,geneva,sans-serif;"><strong data-end="178" data-start="135">Join the Team at Prospect Ridge Academy</strong></span><br />
+&nbsp;</p>
+
+<p data-end="430" data-start="180"><span style="font-family:verdana,geneva,sans-serif;">Thank you for your interest in Prospect Ridge Academy (PRA)! We&rsquo;re thrilled that you&rsquo;re considering joining our community of passionate educators and staff. To be considered for any open position, we ask that you complete a full online application.</span></p>
+
+<p data-end="756" data-start="432"><span style="font-family:verdana,geneva,sans-serif;">At PRA, we are committed to building and sustaining a diverse and talented team of professionals who serve not just as educators, but also as mentors, advisors, coaches, and role models. Our staff is the heart of our school&mdash;and we pride ourselves on the collaborative, supportive, and inspiring culture we&#39;ve built together.</span><br />
+&nbsp;</p>
+
+<p data-end="799" data-start="758"><span style="font-family:verdana,geneva,sans-serif;"><strong data-end="797" data-start="758">Why Work at Prospect Ridge Academy?</strong></span><br />
+&nbsp;</p>
+
+<ul data-end="1027" data-start="800">
+	<li data-end="836" data-start="800">
+	<p data-end="836" data-start="802"><span style="font-family:verdana,geneva,sans-serif;">Modern, well-equipped facilities</span></p>
+	</li>
+	<li data-end="888" data-start="837">
+	<p data-end="888" data-start="839"><span style="font-family:verdana,geneva,sans-serif;">A strong commitment to professional development</span></p>
+	</li>
+	<li data-end="966" data-start="889">
+	<p data-end="966" data-start="891"><span style="font-family:verdana,geneva,sans-serif;">Supportive leadership and a collaborative culture across all grade levels</span></p>
+	</li>
+	<li data-end="1027" data-start="967">
+	<p data-end="1027" data-start="969"><span style="font-family:verdana,geneva,sans-serif;">Opportunities to grow both professionally and personally</span><br />
+	&nbsp;</p>
+	</li>
+</ul>
+
+<p data-end="1414" data-start="1029"><span style="font-family:verdana,geneva,sans-serif;">Located in beautiful Broomfield, Colorado, PRA is a public charter school serving Kindergarten through 12th grade as part of the Adams 12 Five Star School District. Nestled near the I-25 corridor with stunning views of the Rocky Mountains, our campus is surrounded by scenic open space and miles of walking trails&mdash;you may even catch sight of hot air balloons drifting above the school!</span><br />
+&nbsp;</p>
+
+<p data-end="1690" data-start="1416"><span style="font-family:verdana,geneva,sans-serif;"><strong data-end="1444" data-start="1416">Our Commitment to Equity</strong><br />
+<br data-end="1447" data-start="1444" />
+Prospect Ridge Academy is an equal opportunity employer. We welcome applicants from all backgrounds and do not discriminate on the basis of age, race, color, religion, sex, national origin or ancestry, sexual orientation, disability, or creed.</span></p>
+
+<p data-end="1941" data-start="1692"><span style="font-family:verdana,geneva,sans-serif;">To be considered for employment, please submit a complete online application. Applications remain active for one full school year. If your qualifications align with our needs, we will contact you for next steps and potential interview opportunities.</span><br />
+&nbsp;</p>
+
+<p data-end="2032" data-start="1943"><span style="font-family:verdana,geneva,sans-serif;">We look forward to learning more about you&mdash;and hopefully welcoming you to the PRA family.</span><br />
+<br />
+&nbsp;</p></div>
+                                                                        </div>
+                                                                    </div>
+                                                                
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="padding2">
+                            <div class="container">
+                                <div id="ExternalApplicantsContainer" class="col-1" style="width:49%;">
+                                    <div class="box3 col-pad maxheight">
+                                        <div class="tail-right maxheight">
+                                            <div class="tail-left maxheight">
+                                                <div class="tail-top maxheight">
+                                                    <div class="corner-bottom-right maxheight">
+                                                        <div class="corner-bottom-left maxheight">
+                                                            <div class="corner-top-right maxheight">
+                                                                <div class="corner-top-left maxheight">
+                                                                    <div class="box-indent">
+                                                                        <div class="container2" id="ApplicantMain" tabindex="-1">
+                                                                            <h2 class="title2">
+                                                                                <span id="ExternalApplicantsTitle">External Applicants</span></h2>
+                                                                            <div id="DivExternalImage">
+                                                                                <img alt="" src="/OLA2Common/onlineapp/images/page1-img2.jpg" class="imgindent" />
+                                                                            </div>
+                                                                            <div id="ExternalStartDiv">
+                                                                                <a href="javascript:void(openAppWindow('_application.aspx?starting=true'))" id="ExternalStartLink">Start an application for employment</a><br />
+                                                                                <br />
+                                                                            </div>
+                                                                            
+                                                                            <div id="PasscodesDiv">
+                                                                                <a href="javascript:void(openAppWindow('0usePasscodes.asp'))" id="PasscodesLink">Use passcodes sent to me</a></div>
+                                                                            <div class="clear">
+                                                                            </div>
+                                                                            <a href="javascript:void(openAppWindow('_application.aspx?login=true'))" id="ExternalLoginLink" class="link">Log in</a>
+                                                                            <img class="link-arrow" src='/OLA2Common/OnlineApp/images/right-facing-arrow.png' alt=''/>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div id="InternalApplicantsContainer" class="col-2" style="width:49%;">
+                                    <div class="box3 maxheight">
+                                        <div class="tail-right maxheight">
+                                            <div class="tail-left maxheight">
+                                                <div class="tail-top maxheight">
+                                                    <div class="corner-bottom-right maxheight">
+                                                        <div class="corner-bottom-left maxheight">
+                                                            <div class="corner-top-right maxheight">
+                                                                <div class="corner-top-left maxheight">
+                                                                    <div class="box-indent">
+                                                                        <div class="container2">
+                                                                            <h2 class="title2">
+                                                                                <span id="InternalApplicantsTitle">Internal Applicants</span></h2>
+                                                                            <div id="DivInternalImage">
+                                                                                <img alt="" src="/OLA2Common/onlineapp/images/page1-img3.jpg" class="imgindent" />
+                                                                            </div>
+                                                                            <div id="PanelInternalApplicant">
+	
+                                                                            Internal applicants only.<br/><br/>
+</div>
+                                                                            <a href="default.aspx?internal=internal&district=" id="HREFInternalPostings">View internal positions</a><br />
+                                                                            <br />
+                                                                            <a href="javascript:void(openAppWindow('_application.aspx?starting=true&isInternal=1&'))" id="HREFInternalStartLink">Submit an internal application/transfer form</a>
+                                                                            <div class="clear">
+                                                                            </div>
+                                                                            <a href="javascript:void(openAppWindow('_application.aspx?login=true&isInternal=1&'))" id="HREFInternalContinueLink" class="link">Log in</a>
+                                                                            <img class="link-arrow" src='/OLA2Common/OnlineApp/images/right-facing-arrow.png' alt=''/>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="indent1">
+                            <div id="DivTechHelpText"><h2>Need Help?</h2><br/>We're here to help!  For questions regarding position qualifications or application procedures, please contact Prospect Ridge Academy directly.<br/><br/>For technical questions regarding the Applicant Tracking system, please contact the Applicant Tracking help desk using the Request Technical Help link below.</div>
+                            <a id="TechHelpLink" class="link" href="https://frontlineed.my.site.com/recruitinghiringclassic">Request Technical Help</a>
+                            <img class="link-arrow" src='/OLA2Common/OnlineApp/images/right-facing-arrow.png' alt='' style="margin-top:1.9em; width:1.5em;"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--footer -->
+        <div id="footer" role="contentinfo">
+            Powered by Frontline Recruiting and Hiring &copy;
+            <ul id="contactInfo" class="menu">
+            <li><a href='http://www.prospectridgeacademy.org/' target='_blank'>Prospect Ridge Academy</a></li><li><a href='https://maps.google.com/?q=loc:2555 Preble Creek Parkway  Broomfield, CO 80023' target='_blank'>2555 Preble Creek Parkway </a><li>Broomfield, CO 80023</li><li><a href='https://app.frontlineeducation.com' target='_blank'>Admin Login</a></ul>
+        </div>
+        <!--footer end-->
+    </div>
+    <script type="text/javascript">
+        $(document).ready(function load() {
+            setTabRoles();
+
+            var url = '' + window.location.search
+            if (url.indexOf("location") > 0) {
+                switchTabs($("#LocationsTabLink"), false);
+            } else {
+                switchTabs($("#CategoriesTabLink"), false);
+            }
+        });
+
+        function removeApplicantMainHashFromUrl() {
+            // Let the browser handle the anchor jump and hash update first
+            if (window.history && window.history.replaceState) {
+                setTimeout(function() {
+                    // Remove the hash from the URL after navigation
+                    window.history.replaceState(null, document.title, window.location.pathname + window.location.search);
+                }, 0);
+            }
+        }
+
+        function setTabRoles() {
+            // For each individual tab DIV, set aria-hidden attribute (hidden via CSS rule)
+            $(".tab-content").attr("aria-hidden", "true");
+
+            // Get the list of tab links
+            var tabList = $("#DivCatLocTabs ul")
+            tabList.attr("role", "tablist");
+
+            // For each item in the tabs list...
+            $(tabList).find("li > a").each(
+                function (a) {
+                    var tab = $(this)
+                    // Assign aria-selected attribute to the tab control, but do not remove the href
+                    tab.attr("aria-selected", "false").parent().attr("role", "presentation");
+
+                    // Assign aria attribute to the relevant tab panel
+                    $("#" + tab.attr("data-tab")).attr("aria-labelledby", tab.attr("id"));
+
+                    // Set the click event for each tab link
+                    tab.click(function (e) { e.preventDefault(); switchTabs(tab, true); });
+
+                });
+
+            // Set keydown events on tabList item for navigating tabs
+            $(tabList).delegate("a", "keydown",
+                function (e) {
+                    var tab = $(this);
+
+                    switch (e.which) {
+                        case 37: case 38:
+                            if (tab.parent().prev().length != 0) {
+                                tab.parent().prev().find("> a").click();
+                            } else {
+                                $(tabList).find("li:last > a").click();
+                            }
+                            break;
+                        case 39: case 40:
+                            if (tab.parent().next().length != 0) {
+                                tab.parent().next().find("> a").click();
+                            } else {
+                                $(tabList).find("li:first > a").click();
+                            }
+                            break;
+                    }
+                }
+            );
+        }
+
+        function switchTabs(tab, manualClick) {
+            // Change state of previously selected tabList item
+            $("#DivCatLocTabs ul").find("> li.active").removeClass("active").find("> a").attr("aria-selected", "false");
+
+            // Hide previously selected tab panel
+            $(".tab-content:visible").attr("aria-hidden", "true").removeClass("active");
+
+            // Show newly selected tab panel
+            $("#" + tab.attr("data-tab")).attr("aria-hidden", "false").addClass("active");
+
+            // Set state of newly selected tab list item
+            tab.attr("aria-selected", "true").parent().addClass("active");
+
+            //Set focus to the first heading in the newly revealed tab content
+            if(manualClick) {
+                $("#" + tab.attr("data-tab")).find("a, input").first().attr("tabindex", -1).focus();
+            }
+
+        }
+
+        function centerWin(zwidth, zheight) {
+            var winHeight
+            var winWidth
+            winHeight = screen.availHeight
+            winWidth = screen.width
+            if (zwidth > winWidth) { zwidth = winWidth }
+            if (zheight > winHeight) { zheight = winHeight }
+            zleft = parseInt((winWidth / 2) - (zwidth / 2))
+            if (zleft < 10) { zleft = 0 }
+            ztop = parseInt((winHeight / 2) - (zheight / 2))
+            if (ztop < 25) { ztop = 0 }
+            var x = "width=" + zwidth + ",height=" + zheight + ",left=" + zleft + ",top=" + ztop
+            return x
+        }
+
+        var win
+        function openAppWindow(URL) {
+            win = window.open(URL, "applyFor", "location=no,resizable=yes,scrollbars=yes," + centerWin(920, 650))
+            win.focus()
+        }
+
+        function ZipCode_OnKeyPress() {
+            if (window.event.keyCode == 13) {
+                if (Page_ClientValidate("Zip")) {
+                    document.getElementById("BtnZip").click()
+                }
+            }
+        }
+
+
+    </script>
+    <div id="DivHiddenFooter" style="display: none;">Powered by Frontline Technologies - AppliTrack, Applicant Tracking for Educators. Online Job Employment Applications, Web Based Employment Applications for School Districts and Educational Institutions - <a href='http://www.aspexsolutions.com/'>www.aspexsolutions.com</a><br />You can also view <a href='http://www.k12jobspot.com/CO-teaching-jobs'>CO Teaching Jobs</a> at www.k12jobspot.com. K12JobSpot is a site that has thousands of teaching jobs - all from AppliTrack school districts.</div>
+    </form>
+
+</body>
+</html>

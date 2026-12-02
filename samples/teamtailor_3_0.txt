@@ -1,0 +1,1419 @@
+URL: https://richmondamericanuniversitylondon.teamtailor.com/jobs
+FINAL: https://richmondamericanuniversitylondon.teamtailor.com/jobs
+
+<!DOCTYPE html>
+
+<html
+  lang="en-GB"
+  dir="ltr"
+  class="h-screen"
+>
+  <head>
+
+    <script src="https://assets-aws.teamtailor-cdn.com/assets/cookies-73b4b6b5.js" crossorigin="anonymous" type="module" data-turbo-track="reload" nonce="" integrity="sha384-tOmqCJmpja8yT9rDxPVnPZ33ZBX4Gw8s227lvAhlvxS7ZOVJCmhSdvMOsZgmhZ7k"></script>
+<script src="https://assets-aws.teamtailor-cdn.com/assets/careersite-8015efc1.js" crossorigin="anonymous" type="module" data-turbo-track="reload" nonce="" integrity="sha384-w1wx5dAjScKh8/RKXCXtOciMS/w1/sKSzGwmDa9U7CG/eoyT11Uv1PzA47I+3N/b"></script>
+<script src="https://assets-aws.teamtailor-cdn.com/assets/font-awesome-0f4a223f.js" crossorigin="anonymous" type="module" data-turbo-track="reload" nonce="" integrity="sha384-IQL8cUGzwYTgpK9aWgctQ5zqxEpWWRM08HlRUbxXd637yhZQjUaVp5UJzwtBlfQB"></script>
+
+    <link rel="stylesheet" crossorigin="anonymous" href="https://assets-aws.teamtailor-cdn.com/assets/careersite-10e6c606.css" data-turbo-track="reload" media="all" integrity="sha384-zzSNDaJmHR39+lJipia4AizR1t2xeTwBv/FYAYMc6OLFANJB/uI0qCuBizcKAMzc" />
+
+      
+      
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="turbo-cache-control" content="">
+
+    <meta name="turbo-prefetch" content="false">
+
+    <title>
+      Current job openings - Richmond American University London
+    </title>
+
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="4T49HPL0t6l6-HhGYcFFf5WuCzH-30oql4NYj59kvsR0bjOeV9wuahqS2aF6VFPIJgC_VZ_NZf78q-v2I7nmJw" />
+    
+
+    
+
+<link rel="icon" type="image/png" href="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/favicon-v3/image_uploads/9c607e00-a4b8-4d03-aa11-b7dfb4b401de/original.jpeg">
+<link rel="apple-touch-icon" href="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/favicon_apple-v3/image_uploads/9c607e00-a4b8-4d03-aa11-b7dfb4b401de/original.jpeg" sizes="180x180">
+
+<meta name="description" content="Job openings at Richmond American University London">
+<meta name="keywords" content="Job opportunities, Jobs, Career, Career site">
+
+
+<meta name="content-signal" content="search=yes, ai-train=no, ai-input=yes">
+
+
+
+<link rel="alternate" type="application/rss+xml" title="Jobs" href="https://richmondamericanuniversitylondon.teamtailor.com/jobs.rss" />
+
+
+    <meta property="og:locale" content="en_GB">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Current job openings">
+<meta property="og:site_name" content="Richmond American University London">
+<meta property="og:url" content="https://richmondamericanuniversitylondon.teamtailor.com/jobs">
+<meta property="og:description" content="Job openings at Richmond American University London">
+
+  <meta property="og:image" content="https://screenshots.teamtailor-cdn.com/91c5ab92-aa40-4a9e-b8c3-d61dcadf88fd-facebook.png?update=1786715560">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://screenshots.teamtailor-cdn.com/91c5ab92-aa40-4a9e-b8c3-d61dcadf88fd-twitter.png?update=1786715560">
+  <meta name="twitter:title" content="Current job openings - Richmond American University London">
+  <meta name="twitter:description" content="Job openings at Richmond American University London">
+
+
+
+
+    <style media="all">
+  :root {
+    --company-primary-bg-color: 255, 255, 255;
+    --company-primary-bg-contrast-color: #000000;
+    --company-secondary-bg-color: 31, 61, 91;
+    --company-secondary-bg-light-5-color: 37, 74, 110;
+    --company-secondary-bg-fallback-color: 31, 61, 91;
+    --company-primary-text-color: 37, 37, 37;
+    --company-primary-text-dark-5-color: 24, 24, 24;
+    --company-primary-text-dark-10-color: 11, 11, 11;
+    --company-primary-text-light-50-color: 164, 164, 164;
+    --company-primary-text-light-77-color: 233, 233, 233;
+    --company-secondary-text-color: 255, 255, 255;
+    --company-secondary-text-light-5-color: 255, 255, 255;
+    --company-secondary-text-light-15-color: 255, 255, 255;
+    --company-link-color: 203, 51, 59;
+    --company-link-color-on-white: 203, 51, 59;
+    --company-color: 203, 51, 59;
+
+    --company-button-text-color: 255, 255, 255;
+    --company-button-bg-color: 203, 51, 59;
+
+    --company-button-bg-light-5-color: 209, 71, 78;
+    --company-button-bg-light-15-color: 219, 112, 117;
+
+    --company-button-bg-color-on-white: 203, 51, 59;
+    --company-secondary-text-color-on-white: 77, 77, 77;
+
+    --company-border-radius: 40px;
+
+    --company-header-font-family: "Calibri";
+    --company-header-font-weight: 900;
+    --company-body-font-family: "Calibri";
+    --company-body-font-weight: 500;
+  }
+    .companies.show .header__logo img {
+    visibility: hidden;
+}
+
+.companies.show .header__logo {
+    background-image: url("https://images.teamtailor-cdn.com/images/s3/teamtailor-production/logotype-v3/image_uploads/7dcd9f92-282a-4d86-8bcf-4f00686b8018/original.png");
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: contain;
+}
+
+/* Tablet & Mobile */
+@media (max-width: 1024px) {
+    .companies.show .header__logo {
+        background-position: center center;
+    }
+}
+</style>
+
+  <meta name="theme-color" content="#cb333b">
+
+    
+
+    <script type="text/javascript" src="https://use.typekit.net/font-family: &quot;Calibri&quot;, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;.js"></script>
+    <script type="text/javascript">
+      try{Typekit.load();}catch(e){}
+    </script>
+
+  </head>
+
+  <body class="font-company-body min-h-dvh flex flex-col text-company-primary bg-company-primary overflow-x-clip @container print:block company-link-style--underline jobs index" data-controller="careersite--ready careersite--referrer-cookie careersite--preload" data-careersite--referrer-cookie-disabled-value="false" data-block-scripts="true">
+    <a href="#main-content" class="careersite-button min-w-[13.75rem] group 
+          absolute top-0 left-0 py-8 px-16 z-50 transform
+          -translate-y-full -translate-x-full focus:translate-y-8 focus:translate-x-8 transition">
+  <span class="flex items-center justify-center gap-x-12">
+    
+    <span class="truncate">Skip to main content</span>
+
+      <i class="transition duration-200 transform fas mt-[-1px] fa-chevron-right group-hover:translate-x-4 rtl:group-hover:-translate-x-4 rtl:-scale-x-100"></i>
+  </span>
+</a>
+
+    <div id="page-announcer" class="sr-only" role="status" aria-live="polite" aria-atomic="true" data-controller="common--page-announcer" data-turbo-permanent="true"></div>
+
+
+    
+
+      <dialog aria-label="This website uses cookies to ensure you get the best experience." data-controller="common--cookies--alert" data-common--cookies--alert-block-scripts-value="true" data-common--cookies--alert-takeover-modal-value="false" data-common--cookies--alert-show-cookie-widget-value="true" class="company-links fixed shadow-form w-auto items-center rounded p-16 bg-company-primary text-company-primary overflow-y-auto border-none max-h-[80vh] z-cookie-alert lg:gap-x-24 lg:max-h-[calc(100vh-40px)] print:hidden flex-col inset-x-16 bottom-16 mb-0 mt-auto justify-between translate-y-0! top-0! lg:p-40 lg:flex-row lg:inset-x-[40px] lg:mb-24">
+
+    <div class="w-full max-w-(--breakpoint-xl) overflow-y-auto">
+      <h2 class="font-bold block text-md mb-8">This website uses cookies to ensure you get the best experience.</h2>
+
+      <p class="mb-8">
+        Richmond American University London and our selected partners use cookies and similar technologies (together “cookies”) that are necessary to present this website, and to ensure you get the best experience of it.
+
+          If you consent to it, we will also use cookies for analytics purposes.
+      </p>
+
+      <p class="mb-8">See our <a class='company-link' href='https://richmondamericanuniversitylondon.teamtailor.com/cookie-policy'>Cookie Policy</a> to read more about the cookies we set.</p>
+
+      <p>You can withdraw and manage your consent at any time, by clicking “Manage cookies” at the bottom of each website page.</p>
+</div>
+    <div
+      class="
+        mt-24 mb-8 flex w-full shrink-0 flex-col items-center gap-[10px]
+        md:w-auto md:flex-row lg:flex-col
+      "
+    >
+      <button class="careersite-button w-full" aria-label="Accept all cookies" data-action="click-&gt;common--cookies--alert#acceptAll">Accept all cookies</button>
+
+        <button class="careersite-button w-full" aria-label="Decline all non-necessary cookies" data-action="click-&gt;common--cookies--alert#disableAll">Decline all non-necessary cookies</button>
+
+      <button class="careersite-button w-full" aria-label="Cookie preferences" data-action="click-&gt;common--cookies--alert#openPreferences">Cookie preferences</button>
+    </div>
+</dialog>
+
+      <dialog aria-modal="true" aria-label="Select which cookies you accept" data-controller="common--cookies--preferences" data-common--cookies--preferences-checked-categories-value="[]" data-action="open-cookie-preferences@window-&gt;common--cookies--preferences#open" class="company-links bg-company-primary text-company-primary shadow-form inset-x-16 mb-16 rounded max-w-(--breakpoint-sm) p-16 overflow-auto max-h-[80vh] z-cookie-alert backdrop:bg-[rgba(0,0,0,0.6)] sm:p-40 sm:mb-auto fixed top-8">
+  <div class="text-center; mb-20">
+    <h2 class="font-bold mb-8 text-lg">Select which cookies you accept</h2>
+    <p class="text-left mb-8">On this site, we always set cookies that are strictly necessary, meaning they are necessary for the site to function properly.</p>
+    <p class="text-left mb-8">If you consent to it, we will also set other types of cookies. You can provide or withdraw your consent to the different types of cookies using the toggles below. You can change or withdraw your consent at any time, by clicking the link “Manage Cookies”, which is always available at the bottom of the site.</p>
+    <p class="text-left">To learn more about what the different types of cookies do, how your data is used when they are set etc, see our <a href='https://richmondamericanuniversitylondon.teamtailor.com/cookie-policy'>Cookie Policy</a>.</p>
+  </div>
+
+  <div class="mb-40 text-sm leading-snug">
+    <div class="flex mb-12 items-start @sm:mb-20 cursor-default" data-preference-type="strictly_necessary">
+  <div class="label-switch label-switch--disabled">
+    <input type="checkbox" disabled="disabled" id="strictly_necessary" checked="checked" class="peer">
+
+    <div class="checkbox peer-focus:ring-2 peer-focus:ring-blue-600"></div>
+</div>
+  <div class="ml-16 flex flex-col">
+    <label class="font-semibold" for="strictly_necessary">Strictly necessary</label>
+
+    <p>These cookies are necessary to make the site work properly, and are always set when you visit the site.</p>
+
+      <span>
+        <strong>Vendors</strong>
+        <span>Teamtailor</span>
+      </span>
+</div></div>
+
+    <div class="flex mb-12 items-start @sm:mb-20" data-preference-type="analytics">
+  <div class="label-switch">
+    <input type="checkbox" id="analytics" class="peer" data-common--cookies--preferences-target="categoryInput" data-action="input-&gt;common--cookies--preferences#handleCategoryToggle">
+
+    <div class="checkbox peer-focus:ring-2 peer-focus:ring-blue-600"></div>
+</div>
+  <div class="ml-16 flex flex-col">
+    <label class="font-semibold cursor-pointer" for="analytics">Analytics</label>
+
+    <p>These cookies collect information to help us understand how the site is being used.</p>
+
+      <span>
+        <strong>Vendors</strong>
+        <span>Teamtailor</span>
+      </span>
+</div></div>
+
+    
+
+    
+  </div>
+
+  <div class="flex flex-col items-center gap-24">
+    <button class="careersite-button w-full" data-action="click-&gt;common--cookies--preferences#handleAccept">Accept these cookies</button>
+
+    <button class="careersite-button w-full" data-action="click-&gt;common--cookies--preferences#handleDecline">Decline all non-necessary cookies</button>
+  </div>
+</dialog>
+
+
+    
+  <header class="header z-career-header flex w-full h-80  print:static! print:mb-24 relative!" data-section-model="header" style="--header-background-color: #ffffff4d;">
+    <div
+  class="
+    header__logo absolute w-full @md:relative @md:inset-0 @md:mx-24 @md:flex
+    @md:items-center @md:justify-start
+  "
+>
+          
+<a class="relative h-[72px] flex items-center justify-center text-center focus-visible-header print:hidden" id="e22adf2d8475b68a9f1db77fdfe2aef53" data-test="company-logo" data-turbo-permanent="true" href="https://richmondamericanuniversitylondon.teamtailor.com/">
+    <img alt="Richmond American University London career site" class="mx-auto max-w-[180px] @sm:max-w-[200px] max-h-[90%]" src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/logotype-v3/image_uploads/a18a13b6-9fae-40d9-86a9-78ee0ac6df3a/original.png" />
+</a>
+        
+<a class="relative h-[72px] flex items-center justify-center text-center focus-visible-header hidden! print:flex!" id="ea5ed997c93d17dcbb5d119b3ec72aa84" data-test="company-logo" data-turbo-permanent="true" href="https://richmondamericanuniversitylondon.teamtailor.com/">
+    <img alt="Richmond American University London career site" class="mx-auto max-w-[180px] @sm:max-w-[200px] max-h-[90%] print:max-h-64 print:w-auto" src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/logotype-v3/image_uploads/7dcd9f92-282a-4d86-8bcf-4f00686b8018/original.png" />
+</a>
+
+</div>
+
+<div class="hidden grow @md:block"></div>
+
+<div class="flex h-full flex-row-reverse items-center print:hidden">
+              <div class="flex items-center h-full ltr:ml-8 rtl:mr-8" data-controller="common--header--menu" data-common--header--menu-open-value="false" data-test="header-menu">
+  <button
+    class="
+      z-career-header-menu-button focus-visible-header relative flex h-56
+      cursor-pointer items-center gap-16 px-16 no-underline @sm:w-auto
+      @sm:bg-transparent
+    "
+    aria-expanded="false"
+    data-action="click->common--header--menu#toggle"
+    data-common--header--menu-target="button"
+  >
+    <span class="header-menu-burger" data-common--header--menu-target="burger">
+        <span class="header-menu-burger__item"></span>
+        <span class="header-menu-burger__item"></span>
+        <span class="header-menu-burger__item"></span>
+        <span class="header-menu-burger__item"></span>
+    </span>
+
+    <span class="sr-only @sm:not-sr-only text-sm leading-normal tracking-wider uppercase whitespace-nowrap!">Career menu</span>
+  </button>
+
+  <div
+    class="
+      bottom header__nav z-career-header-menu-content absolute inset-0 m-0
+      hidden h-screen w-full flex-col overflow-y-auto overscroll-contain
+      pt-80 pb-32 @sm:flex-row @sm:py-80
+    "
+    data-common--header--menu-target="menu"
+  >
+    <nav class="main-nav-menu w-full @sm:h-full">
+      <ul class="w-full @sm:pb-80" data-common--header--menu-target="list">
+          <li>
+            <a class="text-xl @sm:text-4xl py-12 px-32 @sm:px-[20%] block font-bold w-full no-underline hover:bg-gradient-header focus-visible-header--inset focus-visible:bg-gradient-header rtl:degree-[90deg]" href="https://richmondamericanuniversitylondon.teamtailor.com/">Start</a>
+</li>          <li>
+            <a class="text-xl @sm:text-4xl py-12 px-32 @sm:px-[20%] block font-bold w-full no-underline hover:bg-gradient-header focus-visible-header--inset focus-visible:bg-gradient-header rtl:degree-[90deg]" href="https://richmondamericanuniversitylondon.teamtailor.com/jobs">Jobs</a>
+</li>
+      </ul>
+    </nav>
+
+    <div class="header-menu__secondary flex flex-col items-start @sm:items-end py-36 px-32 @md:max-h-full @sm:text-right ltr:pr-32 rtl:pl-32 @sm:px-0 @sm:pt-16">
+      <span class="text-lg font-bold">
+        Employee
+      </span>
+
+      <a class="hover:underline focus-visible-header whitespace-nowrap" href="https://app.teamtailor.com/companies/RAfLAwK0L1c@eu/dashboard">Log in as employee</a>
+
+
+        <span class="mt-48 text-lg font-bold">
+          Candidate
+        </span>
+        <a class="hover:underline focus-visible-header whitespace-nowrap" href="https://richmondamericanuniversitylondon.teamtailor.com/connect/login">Log in to Connect</a>
+
+        <span class="mt-48 text-lg font-bold">Homepage</span>
+        <a class="hover:underline focus-visible-header" href="https://www.richmond.ac.uk/">richmond.ac.uk</a>
+</div>  </div>
+</div>
+
+
+    <span class="header__separator hidden @md:block"></span>
+    <div class="header__secondary absolute right-0 mx-8 @md:relative @md:right-auto">
+                <div data-controller="common--share" data-common--share-url-placeholder-value="__SHARE_URL__" data-test="share-button">
+  <div class="relative" data-controller="common--dropdown" data-common--dropdown-use-stimulus-click-outside-value="false" data-common--dropdown-right-aligned-class="ltr:right-0 rtl:left-0" data-common--dropdown-validation-error-value="You must select an option">
+
+
+  <button type="button" role="button" id="trigger-dropdown-19df7a28" aria-required="false" aria-label="Share page" aria-haspopup="menu" aria-expanded="false" aria-controls="dropdown-19df7a28" class="text-current px-16 pt-[15px] pb-[17px] block flex items-center justify-center focus-visible-header" data-common--dropdown-target="button" data-action="click-&gt;common--dropdown#toggle">
+    <span class="sr-only">Share page</span>
+
+          <i class="far fa-arrow-up-from-bracket size-24"></i>
+
+</button>
+  <div id="dropdown-19df7a28" role="menu" aria-labelledby="trigger-dropdown-19df7a28" class="absolute flex-col hidden -mt-4 bg-white rounded min-w-[175px] shadow-form animate__animated animate__faster z-dropdown max-h-[70vh] overflow-y-auto ltr:right-0 rtl:left-0  p-8 top-full" data-common--dropdown-target="dropdown">
+
+
+        <button type="button" role="menuitem" class="block no-underline px-12 py-12 sm:py-4 text-gray-700 focus-visible:outline-company-button-bg-on-white hover:bg-company-secondary hover:text-company-secondary last:mb-0 text-unset mb-4 rounded-xs" data-common--dropdown-target="menuItem" data-action="click-&gt;common--share#handleClick" data-provider="Facebook">
+                <span class="flex items-center">
+        <i class="fab fa-facebook-square size-24"></i>
+        <span class="mx-12">Facebook</span>
+      </span>
+
+</button>        <button type="button" role="menuitem" class="block no-underline px-12 py-12 sm:py-4 text-gray-700 focus-visible:outline-company-button-bg-on-white hover:bg-company-secondary hover:text-company-secondary last:mb-0 text-unset mb-4 rounded-xs" data-common--dropdown-target="menuItem" data-action="click-&gt;common--share#handleClick" data-provider="Twitter">
+                <span class="flex items-center">
+        <i class="fab fa-square-x-twitter size-24"></i>
+        <span class="mx-12">X</span>
+      </span>
+
+</button>        <button type="button" role="menuitem" class="block no-underline px-12 py-12 sm:py-4 text-gray-700 focus-visible:outline-company-button-bg-on-white hover:bg-company-secondary hover:text-company-secondary last:mb-0 text-unset mb-4 rounded-xs" data-common--dropdown-target="menuItem" data-action="click-&gt;common--share#handleClick" data-provider="LinkedIn">
+                <span class="flex items-center">
+        <i class="fab fa-linkedin size-24"></i>
+        <span class="mx-12">LinkedIn</span>
+      </span>
+
+</button>
+
+
+
+</div></div></div>
+
+    </div>
+</div>
+</header>
+
+<main class="flex flex-col grow outline-hidden" id="main-content" tabindex="-1">
+  
+  
+  
+  <section id="section-59259081" style="--block-base-text-color: var(--company-secondary-text-color);--block-base-link-color: var(--company-secondary-text-color);--block-base-background-color: var(--company-secondary-bg-color);--block-base-highlight-color: var(--company-secondary-text-color);--block-title-color: rgba(var(--block-base-text-color), 1);--block-image-background: #1f3d5b;" class="block--jobs jobs-page bg-company-secondary text-company-secondary" data-section-route="section" data-section-model="59259081" data-section-name="jobs" data-section-label="Jobs">
+    <turbo-frame id="jobs_list">
+
+
+
+
+
+  <div class="w-full text-lg relative pb-80 @lg:pb-0 @lg:border-b @lg:border-block-base-text/15" data-layout="thick" data-controller="blocks--jobs" data-blocks--jobs-show-map-value="true" data-blocks--jobs-split-view-value="true" data-blocks--jobs-language-code-value="en-GB" data-blocks--jobs-first-block-value="true" data-blocks--jobs-overflow-auto-class="@lg:overflow-auto" data-blocks--jobs-overflow-hidden-class="@lg:overflow-hidden" data-blocks--jobs-sibling-element-padding-class="@lg:[&amp;.bg-block-preset-primary:not(.keep-block-padding)]:pt-80!" data-blocks--jobs-disabled-map-view-toggle-class="cursor-not-allowed" data-blocks--jobs-headquarter-value="{&quot;id&quot;:4961496,&quot;company_id&quot;:156749,&quot;name&quot;:&quot;Richmond American University London&quot;,&quot;email&quot;:null,&quot;address&quot;:&quot;Building 12, Chiswick Park, 566 Chiswick High Road &quot;,&quot;zip&quot;:&quot;W4 5AN&quot;,&quot;city&quot;:&quot;London&quot;,&quot;country&quot;:&quot;United Kingdom&quot;,&quot;phone&quot;:&quot;020 8332 8200&quot;,&quot;created_at&quot;:&quot;2026-07-30T20:18:58.447+01:00&quot;,&quot;updated_at&quot;:&quot;2026-08-04T10:04:05.482+01:00&quot;,&quot;contact_email&quot;:null,&quot;lat&quot;:&quot;51.4937909&quot;,&quot;long&quot;:&quot;-0.2755237&quot;,&quot;headquarters&quot;:true,&quot;hide_on_careersite&quot;:false,&quot;region_id&quot;:null,&quot;administrative_area&quot;:&quot;England&quot;,&quot;import_id&quot;:null,&quot;language_code&quot;:null,&quot;state&quot;:null,&quot;division_ids&quot;:[]}" data-blocks--jobs-locations-value="[{&quot;id&quot;:4961496,&quot;lat&quot;:&quot;51.4937909&quot;,&quot;long&quot;:&quot;-0.2755237&quot;,&quot;count&quot;:1}]" id="jobs">
+
+    <div class="relative @lg:grid @lg:grid-rows-[auto_1fr] @lg:grid-cols-[60%_40%] @2xl:grid-cols-[50%_50%] @lg:h-[calc(95vh-84px)]" data-blocks--jobs-target="jobsContainer">
+          <form id="blocks-jobs-filters-form" class="flex text-block-text flex-row block-padding-x @lg:py-12 @lg:items-start @lg:border-b @lg:border-t @lg:border-block-base-text/15 @lg:bg-company-primary col-span-2 sticky z-20 top-0" data-turbo-frame="jobs_list" data-turbo-action="replace" data-controller="blocks--jobs--filters" data-action="submit-&gt;blocks--jobs--filters#handleBefore jobs-map-changed@window-&gt;blocks--jobs--filters#handleMapChange jobs-filters-mobile-submit@window-&gt;blocks--jobs--filters#handleExternalSubmit" data-blocks--jobs--filters-common--options-widget-outlet=".options-widget" data-blocks--jobs--filters-using-map-value="true" data-blocks--jobs--filters-has-search-value="true" data-blocks--jobs--filters-visible-mobile-filters-value="{&quot;department&quot;:&quot;Departments&quot;,&quot;location&quot;:&quot;Locations&quot;,&quot;remote_status_id&quot;:&quot;Remote Statuses&quot;}" data-blocks--jobs--filters-default-mobile-filters-value="{&quot;department&quot;:&quot;Departments&quot;,&quot;location&quot;:&quot;Locations&quot;,&quot;remote_status_id&quot;:&quot;Remote Statuses&quot;}" data-blocks--jobs--filters-more-count-text-value="nbr more" data-blocks--jobs--filters-desktop-dropdown-options-divider-class="w-full bg-stone-100 pb-px mb-4" data-blocks--jobs-target="filtersForm" action="/jobs" accept-charset="UTF-8" method="get">
+
+      <input value="true" data-name="split_view" type="hidden" name="split_view" id="split_view" />
+        <input data-blocks--jobs--filters-target="geoboundTopLeftLat" type="hidden" name="geobound_coordinates[top_left_lat]" id="geobound_coordinates[top_left_lat]" />
+        <input data-blocks--jobs--filters-target="geoboundTopLeftLon" type="hidden" name="geobound_coordinates[top_left_lon]" id="geobound_coordinates[top_left_lon]" />
+        <input data-blocks--jobs--filters-target="geoboundBottomRightLat" type="hidden" name="geobound_coordinates[bottom_right_lat]" id="geobound_coordinates[bottom_right_lat]" />
+        <input data-blocks--jobs--filters-target="geoboundBottomRightLon" type="hidden" name="geobound_coordinates[bottom_right_lon]" id="geobound_coordinates[bottom_right_lon]" />
+
+      <div
+        role="search"
+        data-blocks--jobs--filters-target="searchContainer"
+        class="
+          hidden @lg:flex items-center pl-8 pr-12 rounded text-block-base-text/85 focus-within:company-colors-dependant-outline bg-company-secondary flex items-center pl-8 pr-12 rounded text-block-base-text/85 w-fit border border-block-base-text/15
+        "
+      >
+        <i class="text-block-base-text/85 fas fa-search text-xs"></i>
+
+        <label for="query" class="sr-only">
+          Search
+</label>
+        <input placeholder="Search" class="bg-transparent outline-hidden! ring-0! border-none text-sm text-block-base-text/85 pl-8 pr-0 leading-[19px] font-medium placeholder-block-base-text" data-name="query" data-action="input-&gt;blocks--jobs--filters#handleSearchInputChange" data-blocks--jobs--filters-target="searchInput" data-turbo-permanent="true" type="text" name="query" id="query" />
+      </div>
+
+    <input type="submit" value="search" class="sr-only" inert="inert" data-blocks--jobs--filters-target="submitButton" data-disable-with="search" />
+
+    <fieldset class="w-full @lg:flex @lg:flex-row @lg:flex-row @lg:items-center @lg:justify-end @lg:flex-wrap hidden gap-12">
+  <legend class="sr-only">
+    Job filters
+</legend>
+
+
+    <div class="relative focus-within:company-colors-dependant-outline common-select" data-controller="common--select" data-common--select-null-value="Departments" data-common--select-options-value="[{&quot;value&quot;:&quot;Business Development&quot;,&quot;label&quot;:&quot;Business Development&quot;},{&quot;value&quot;:&quot;Department of Communications and The Arts&quot;,&quot;label&quot;:&quot;Department of Communications and The Arts&quot;},{&quot;value&quot;:&quot;Department of Humanities and Social Sciences&quot;,&quot;label&quot;:&quot;Department of Humanities and Social Sciences&quot;},{&quot;value&quot;:&quot;Department of Science, Innovation and Technology&quot;,&quot;label&quot;:&quot;Department of Science, Innovation and Technology&quot;},{&quot;value&quot;:&quot;Estates and Facilities&quot;,&quot;label&quot;:&quot;Estates and Facilities&quot;},{&quot;value&quot;:&quot;Faculty Services&quot;,&quot;label&quot;:&quot;Faculty Services&quot;},{&quot;value&quot;:&quot;Finance&quot;,&quot;label&quot;:&quot;Finance&quot;},{&quot;value&quot;:&quot;Human Resources&quot;,&quot;label&quot;:&quot;Human Resources&quot;},{&quot;value&quot;:&quot;International Programmes&quot;,&quot;label&quot;:&quot;International Programmes&quot;},{&quot;value&quot;:&quot;IT&quot;,&quot;label&quot;:&quot;IT&quot;},{&quot;value&quot;:&quot;Library Services&quot;,&quot;label&quot;:&quot;Library Services&quot;},{&quot;value&quot;:&quot;London Sejong Institute Korean Language and Culture&quot;,&quot;label&quot;:&quot;London Sejong Institute Korean Language and Culture&quot;},{&quot;value&quot;:&quot;Marketing, Recruitment and Communications&quot;,&quot;label&quot;:&quot;Marketing, Recruitment and Communications&quot;},{&quot;value&quot;:&quot;President&#39;s Office&quot;,&quot;label&quot;:&quot;President&#39;s Office&quot;},{&quot;value&quot;:&quot;Registry, Admissions \u0026 Quality Assurance&quot;,&quot;label&quot;:&quot;Registry, Admissions \u0026 Quality Assurance&quot;},{&quot;value&quot;:&quot;Richmond Business School&quot;,&quot;label&quot;:&quot;Richmond Business School&quot;},{&quot;value&quot;:&quot;Richmond International Academic \u0026 Soccer Academy (RIASA)&quot;,&quot;label&quot;:&quot;Richmond International Academic \u0026 Soccer Academy (RIASA)&quot;},{&quot;value&quot;:&quot;School of Applied Liberal Arts&quot;,&quot;label&quot;:&quot;School of Applied Liberal Arts&quot;},{&quot;value&quot;:&quot;Senior Leadership Team&quot;,&quot;label&quot;:&quot;Senior Leadership Team&quot;},{&quot;value&quot;:&quot;Student Affairs&quot;,&quot;label&quot;:&quot;Student Affairs&quot;},{&quot;value&quot;:&quot;Student Roles for RAUL Students&quot;,&quot;label&quot;:&quot;Student Roles for RAUL Students&quot;}]">
+  <label for="department-select" class="sr-only">
+    Departments
+</label>
+  <select class="opacity-[0.0001] absolute inline-[100%]" id="department-select" data-name="department" data-action="change-&gt;common--select#handleChange change-&gt;blocks--jobs--filters#handleChange">
+    <option value="">
+      All
+</option>
+      <option value="Business Development">
+        Business Development
+</option>      <option value="Department of Communications and The Arts">
+        Department of Communications and The Arts
+</option>      <option value="Department of Humanities and Social Sciences">
+        Department of Humanities and Social Sciences
+</option>      <option value="Department of Science, Innovation and Technology">
+        Department of Science, Innovation and Technology
+</option>      <option value="Estates and Facilities">
+        Estates and Facilities
+</option>      <option value="Faculty Services">
+        Faculty Services
+</option>      <option value="Finance">
+        Finance
+</option>      <option value="Human Resources">
+        Human Resources
+</option>      <option value="International Programmes">
+        International Programmes
+</option>      <option value="IT">
+        IT
+</option>      <option value="Library Services">
+        Library Services
+</option>      <option value="London Sejong Institute Korean Language and Culture">
+        London Sejong Institute Korean Language and Culture
+</option>      <option value="Marketing, Recruitment and Communications">
+        Marketing, Recruitment and Communications
+</option>      <option value="President&#39;s Office">
+        President&#39;s Office
+</option>      <option value="Registry, Admissions &amp; Quality Assurance">
+        Registry, Admissions &amp; Quality Assurance
+</option>      <option value="Richmond Business School">
+        Richmond Business School
+</option>      <option value="Richmond International Academic &amp; Soccer Academy (RIASA)">
+        Richmond International Academic &amp; Soccer Academy (RIASA)
+</option>      <option value="School of Applied Liberal Arts">
+        School of Applied Liberal Arts
+</option>      <option value="Senior Leadership Team">
+        Senior Leadership Team
+</option>      <option value="Student Affairs">
+        Student Affairs
+</option>      <option value="Student Roles for RAUL Students">
+        Student Roles for RAUL Students
+</option></select>
+  <button type="button" inert="inert" class="rounded leading-[19px] text-sm font-medium py-8 px-12 flex items-center gap-12 border border-solid border-block-base-text/15 bg-white text-gray-700">
+    <span class="truncate inline-block max-w-[200px]" data-common--select-target="buttonText">
+      Departments
+</span>
+    <i class="fas fa-chevron-down size-12 opacity-50"></i>
+</button></div>
+
+
+
+
+    <div class="relative focus-within:company-colors-dependant-outline common-select" data-controller="common--select" data-common--select-null-value="Locations" data-common--select-options-value="[{&quot;value&quot;:&quot;RIASA&quot;,&quot;label&quot;:&quot;RIASA&quot;},{&quot;value&quot;:&quot;Richmond American University London&quot;,&quot;label&quot;:&quot;Richmond American University London&quot;}]">
+  <label for="location-select" class="sr-only">
+    Locations
+</label>
+  <select class="opacity-[0.0001] absolute inline-[100%]" id="location-select" data-name="location" data-action="change-&gt;common--select#handleChange change-&gt;blocks--jobs--filters#handleChange">
+    <option value="">
+      All
+</option>
+      <option value="RIASA">
+        RIASA
+</option>      <option value="Richmond American University London">
+        Richmond American University London
+</option></select>
+  <button type="button" inert="inert" class="rounded leading-[19px] text-sm font-medium py-8 px-12 flex items-center gap-12 border border-solid border-block-base-text/15 bg-white text-gray-700">
+    <span class="truncate inline-block max-w-[200px]" data-common--select-target="buttonText">
+      Locations
+</span>
+    <i class="fas fa-chevron-down size-12 opacity-50"></i>
+</button></div>
+
+
+    <div class="relative focus-within:company-colors-dependant-outline common-select" data-controller="common--select" data-common--select-null-value="Remote Statuses" data-common--select-options-value="[{&quot;value&quot;:&quot;none&quot;,&quot;label&quot;:&quot;No Remote Work&quot;},{&quot;value&quot;:&quot;temporary&quot;,&quot;label&quot;:&quot;Temporarily Remote&quot;},{&quot;value&quot;:&quot;hybrid&quot;,&quot;label&quot;:&quot;Hybrid&quot;},{&quot;value&quot;:&quot;fully&quot;,&quot;label&quot;:&quot;Fully Remote&quot;},{&quot;value&quot;:&quot;onsite&quot;,&quot;label&quot;:&quot;Onsite&quot;}]">
+  <label for="remote_status_id-select" class="sr-only">
+    Remote Statuses
+</label>
+  <select class="opacity-[0.0001] absolute inline-[100%]" id="remote_status_id-select" data-name="remote_status_id" data-action="change-&gt;common--select#handleChange change-&gt;blocks--jobs--filters#handleChange">
+    <option value="">
+      All
+</option>
+      <option value="none">
+        No Remote Work
+</option>      <option value="temporary">
+        Temporarily Remote
+</option>      <option value="hybrid">
+        Hybrid
+</option>      <option value="fully">
+        Fully Remote
+</option>      <option value="onsite">
+        Onsite
+</option></select>
+  <button type="button" inert="inert" class="rounded leading-[19px] text-sm font-medium py-8 px-12 flex items-center gap-12 border border-solid border-block-base-text/15 bg-white text-gray-700">
+    <span class="truncate inline-block max-w-[200px]" data-common--select-target="buttonText">
+      Remote Statuses
+</span>
+    <i class="fas fa-chevron-down size-12 opacity-50"></i>
+</button></div>
+
+
+
+</fieldset>
+
+      <div id="filters-mobile-modal" data-controller="common--modal" data-common--modal-turbo-value="true" data-common--modal-modal-name-value="filters-mobile-turbo-modal" style="display: none;" class="@lg:hidden absolute left-16 right-16 top-16 z-500">
+  <div data-common--modal-target="linkContainer">
+        <button type="button" class="bg-gray-300/50 w-full px-20 py-12 mb-0 @lg:mb-16 flex items-center text-left rounded-full backdrop-blur-2xl">
+          <i class="text-md fas fa-search text-gray-700"></i>
+
+          <div class="ml-16 w-full">
+            <span class="mb-4 text-base font-semibold text-gray-700">Looking for</span>
+
+            <div class="text-sm text-gray-600 flex gap-4">
+              <span class="max-w-[70%] text-ellipsis overflow-hidden whitespace-nowrap activeFiltersContent">
+</span>
+              <span class="extraActiveFiltersCount"></span>
+</div>          </div>
+</button>
+
+</div>
+
+  <template data-common--modal-target="spinnerTemplate">
+    <div class="flex h-full items-center justify-center" id="spinner">
+  <div
+    class="inline-block size-24 animate-[spin_3s_linear_infinite] rounded-full border-6 border-current border-t-transparent "
+    role="status"
+    aria-label="Loading"
+  ></div>
+</div>
+
+  </template>
+
+
+  <template data-common--modal-target="template">
+    <dialog aria-modal="true" aria-label="Job filters" class="text-company-primary bg-company-primary company-links company-links-on-white overflow-y-auto border-0 p-0 backdrop:bg-black/50 backdrop:backdrop-blur-md h-screen w-screen max-w-full max-h-full">
+      <div class="relative w-full h-full py-48 px-16 bg-[rgba(var(--company-link-color),0.03)]">
+                  <div
+            class="flex items-center justify-between pb-16"
+            data-controller="blocks--jobs--filters-mobile"
+          >
+            <button
+              tabindex="0"
+              type="button"
+              class="
+                company-link focus-within:outline-company-secondary-bg
+                cursor-pointer focus-visible:outline-offset-2
+              "
+              data-action="click->blocks--jobs--filters-mobile#resetAllWidgets"
+            >
+              Clear all
+            </button>
+
+            <button
+              type="button"
+              class="
+                company-link bg-company-link/15 flex size-32 cursor-pointer
+                items-center justify-center rounded-full
+              "
+              data-close="close"
+            >
+              <i class="fas fa-regular fa-xmark text-xl" aria-hidden="true"></i>
+              <span class="sr-only">Close modal</span>
+            </button>
+          </div>
+
+
+        <div class="modal-content default-style">
+                    <div id="jobs-filters-mobile" class="h-full" data-controller="blocks--jobs--filters-mobile" data-blocks--jobs--filters-mobile-common--modal-outlet="#filters-mobile-modal" data-blocks--jobs--filters-mobile-blocks--jobs--filters-outlet="#blocks-jobs-filters-form">
+  <div class="flex flex-col gap-20 pb-200">
+      <div class="bg-company-primary flex items-center px-16 py-20 rounded w-full cursor-pointer shadow-option">
+        <i class="fas fa-search text-company-primary text-sm"></i>
+
+        <input placeholder="Search" class="placeholder:opacity-50 placeholder:text-company-primary text-company-primary bg-company-primary outline-hidden! border-none font-medium focus:ring-0 p-0 pl-8 text-[16px] w-full" data-blocks--jobs--filters-mobile-target="searchField" data-action="input-&gt;blocks--jobs--filters-mobile#handleSearchInputChange jobs-filters-mobile-reset-all@window-&gt;blocks--jobs--filters-mobile#resetSearchField" type="text" name="query[]" id="query_" />
+</div>
+
+
+      <div class="options-widget py-20 text-md text-company-primary rounded bg-company-primary cursor-pointer shadow-option" tabindex="0" data-common--options-widget-blocks--jobs--filters-outlet="#blocks-jobs-filters-form" data-common--options-widget-target-field-value="department" data-controller="common--options-widget" data-action="click-&gt;common--options-widget#toggleWidget keydown.enter-&gt;common--options-widget#toggleWidget keydown.space-&gt;common--options-widget#toggleWidget jobs-filters-mobile-reset-all@window-&gt;common--options-widget#reset options-widget-open@window-&gt;common--options-widget#handleToggleOpenedEvent" data-common--options-widget-default-label-value="Any" data-common--options-widget-is-geobound-filter-present-value="false" data-common--options-widget-map-area-translation-value="(Map area)">
+  <div
+    class="labels flex hidden flex-col gap-12"
+    data-common--options-widget-target="labels"
+  >
+    <div class="px-20 font-semibold">Departments</div>
+
+    <div class="scrollbar-hide flex gap-12 overflow-auto p-4 px-20">
+        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Business Development" data-common--options-widget-value-param="Business Development">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Business Development"
+          >
+            Business Development
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Department of Communications and The Arts" data-common--options-widget-value-param="Department of Communications and The Arts">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Department of Communications and The Arts"
+          >
+            Department of Communications and The Arts
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Department of Humanities and Social Sciences" data-common--options-widget-value-param="Department of Humanities and Social Sciences">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Department of Humanities and Social Sciences"
+          >
+            Department of Humanities and Social Sciences
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Department of Science, Innovation and Technology" data-common--options-widget-value-param="Department of Science, Innovation and Technology">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Department of Science, Innovation and Technology"
+          >
+            Department of Science, Innovation and Technology
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Estates and Facilities" data-common--options-widget-value-param="Estates and Facilities">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Estates and Facilities"
+          >
+            Estates and Facilities
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Faculty Services" data-common--options-widget-value-param="Faculty Services">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Faculty Services"
+          >
+            Faculty Services
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Finance" data-common--options-widget-value-param="Finance">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Finance"
+          >
+            Finance
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Human Resources" data-common--options-widget-value-param="Human Resources">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Human Resources"
+          >
+            Human Resources
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="International Programmes" data-common--options-widget-value-param="International Programmes">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="International Programmes"
+          >
+            International Programmes
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="IT" data-common--options-widget-value-param="IT">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="IT"
+          >
+            IT
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Library Services" data-common--options-widget-value-param="Library Services">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Library Services"
+          >
+            Library Services
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="London Sejong Institute Korean Language and Culture" data-common--options-widget-value-param="London Sejong Institute Korean Language and Culture">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="London Sejong Institute Korean Language and Culture"
+          >
+            London Sejong Institute Korean Language and Culture
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Marketing, Recruitment and Communications" data-common--options-widget-value-param="Marketing, Recruitment and Communications">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Marketing, Recruitment and Communications"
+          >
+            Marketing, Recruitment and Communications
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="President&#39;s Office" data-common--options-widget-value-param="President&#39;s Office">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="President&#39;s Office"
+          >
+            President&#39;s Office
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Registry, Admissions &amp; Quality Assurance" data-common--options-widget-value-param="Registry, Admissions &amp; Quality Assurance">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Registry, Admissions &amp; Quality Assurance"
+          >
+            Registry, Admissions &amp; Quality Assurance
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Richmond Business School" data-common--options-widget-value-param="Richmond Business School">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Richmond Business School"
+          >
+            Richmond Business School
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Richmond International Academic &amp; Soccer Academy (RIASA)" data-common--options-widget-value-param="Richmond International Academic &amp; Soccer Academy (RIASA)">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Richmond International Academic &amp; Soccer Academy (RIASA)"
+          >
+            Richmond International Academic &amp; Soccer Academy (RIASA)
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="School of Applied Liberal Arts" data-common--options-widget-value-param="School of Applied Liberal Arts">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="School of Applied Liberal Arts"
+          >
+            School of Applied Liberal Arts
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Senior Leadership Team" data-common--options-widget-value-param="Senior Leadership Team">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Senior Leadership Team"
+          >
+            Senior Leadership Team
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Student Affairs" data-common--options-widget-value-param="Student Affairs">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Student Affairs"
+          >
+            Student Affairs
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Student Roles for RAUL Students" data-common--options-widget-value-param="Student Roles for RAUL Students">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Student Roles for RAUL Students"
+          >
+            Student Roles for RAUL Students
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>    </div>
+  </div>
+
+  <div
+    class="headline flex justify-between px-20"
+    data-common--options-widget-target="headline"
+  >
+    <div class="title text-company-primary text-sm leading-5 font-normal opacity-50">
+      Departments
+    </div>
+
+    <div
+      class="value text-company-primary text-sm leading-5 font-normal"
+      data-common--options-widget-target="selectedOptionLabelContainer"
+    ></div>
+  </div>
+</div>
+
+
+      <div class="options-widget py-20 text-md text-company-primary rounded bg-company-primary cursor-pointer shadow-option" tabindex="0" data-common--options-widget-blocks--jobs--filters-outlet="#blocks-jobs-filters-form" data-common--options-widget-target-field-value="location" data-controller="common--options-widget" data-action="click-&gt;common--options-widget#toggleWidget keydown.enter-&gt;common--options-widget#toggleWidget keydown.space-&gt;common--options-widget#toggleWidget jobs-filters-mobile-reset-all@window-&gt;common--options-widget#reset options-widget-open@window-&gt;common--options-widget#handleToggleOpenedEvent" data-common--options-widget-default-label-value="Any" data-common--options-widget-is-geobound-filter-present-value="false" data-common--options-widget-map-area-translation-value="(Map area)">
+  <div
+    class="labels flex hidden flex-col gap-12"
+    data-common--options-widget-target="labels"
+  >
+    <div class="px-20 font-semibold">Locations</div>
+
+    <div class="scrollbar-hide flex gap-12 overflow-auto p-4 px-20">
+        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="RIASA" data-common--options-widget-value-param="RIASA">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="RIASA"
+          >
+            RIASA
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Richmond American University London" data-common--options-widget-value-param="Richmond American University London">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Richmond American University London"
+          >
+            Richmond American University London
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>    </div>
+  </div>
+
+  <div
+    class="headline flex justify-between px-20"
+    data-common--options-widget-target="headline"
+  >
+    <div class="title text-company-primary text-sm leading-5 font-normal opacity-50">
+      Locations
+    </div>
+
+    <div
+      class="value text-company-primary text-sm leading-5 font-normal"
+      data-common--options-widget-target="selectedOptionLabelContainer"
+    ></div>
+  </div>
+</div>
+
+
+      <div class="options-widget py-20 text-md text-company-primary rounded bg-company-primary cursor-pointer shadow-option" tabindex="0" data-common--options-widget-blocks--jobs--filters-outlet="#blocks-jobs-filters-form" data-common--options-widget-target-field-value="remote_status_id" data-controller="common--options-widget" data-action="click-&gt;common--options-widget#toggleWidget keydown.enter-&gt;common--options-widget#toggleWidget keydown.space-&gt;common--options-widget#toggleWidget jobs-filters-mobile-reset-all@window-&gt;common--options-widget#reset options-widget-open@window-&gt;common--options-widget#handleToggleOpenedEvent" data-common--options-widget-default-label-value="Any" data-common--options-widget-is-geobound-filter-present-value="false" data-common--options-widget-map-area-translation-value="(Map area)">
+  <div
+    class="labels flex hidden flex-col gap-12"
+    data-common--options-widget-target="labels"
+  >
+    <div class="px-20 font-semibold">Remote Statuses</div>
+
+    <div class="scrollbar-hide flex gap-12 overflow-auto p-4 px-20">
+        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="No Remote Work" data-common--options-widget-value-param="none">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="No Remote Work"
+          >
+            No Remote Work
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Temporarily Remote" data-common--options-widget-value-param="temporary">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Temporarily Remote"
+          >
+            Temporarily Remote
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Hybrid" data-common--options-widget-value-param="hybrid">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Hybrid"
+          >
+            Hybrid
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Fully Remote" data-common--options-widget-value-param="fully">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Fully Remote"
+          >
+            Fully Remote
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>        <button name="button" type="submit" class="flex align-center rounded py-8 px-12 font-normal text-smcompany-link bg-company-link/3 shrink-0 border border-transparent" data-action="click-&gt;common--options-widget#toggleOption" data-label-value="Onsite" data-common--options-widget-value-param="onsite">
+          <span
+            data-common--options-widget-target="optionLabel"
+            data-label-value="Onsite"
+          >
+            Onsite
+          </span>
+
+          <span
+            class="pointer-events-none ml-4 opacity-50"
+            data-faceted-search-count
+          ></span>
+
+          <div class="icon-wrapper ml-8 hidden">
+            <i class="fa-regular fa-xmark"></i>
+</div></button>    </div>
+  </div>
+
+  <div
+    class="headline flex justify-between px-20"
+    data-common--options-widget-target="headline"
+  >
+    <div class="title text-company-primary text-sm leading-5 font-normal opacity-50">
+      Remote Statuses
+    </div>
+
+    <div
+      class="value text-company-primary text-sm leading-5 font-normal"
+      data-common--options-widget-target="selectedOptionLabelContainer"
+    ></div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+
+  <button name="button" type="submit" class="careersite-button rounded shadow-button p-16 fixed left-1/2 -translate-x-1/2 bottom-20" data-action="click-&gt;blocks--jobs--filters-mobile#handleSubmit">Show jobs</button>
+</div>
+
+</div></div></dialog>  </template>
+</div></form>
+
+        <template data-blocks--jobs-target="largeMarkerIcon">
+          <i
+            class="
+              fas fa-location-dot text-company-secondary-bg text-3xl
+              drop-shadow filter
+            "
+          ></i>
+        </template>
+        <template data-blocks--jobs-target="smallMarkerIcon">
+          <i
+            class="
+              fas fa-circle-small fa-xs text-company-secondary-bg
+              drop-shadow filter
+            "
+          ></i>
+        </template>
+        <div class="jobs-map-container sticky top-0 @lg:order-2" data-blocks--jobs-target="mapContainer">
+          <div id="jobs-map-59259081" class="jobs-map secondary block w-full z-career-jobs-map @lg:max-h-[600px] h-[calc(100svh-150px)] @lg:h-[calc(80dvh-40px)] @lg:max-h-[1440px]! @lg:h-full!" data-id="jobs-map-59259081" data-blocks--jobs-target="map" data-turbo-permanent="true">
+            <button class="bg-company-secondary group flex items-center justify-center absolute size-48 @lg:h-[35px] @lg:w-[35px] z-500 bottom-24 @lg:bottom-[95px] right-[10px] rounded @lg:rounded-b-0 text-company-primary/85" data-action="click-&gt;blocks--jobs#handleCurrentLocation" data-blocks--jobs-target="currentLocation">
+              <i
+                class="
+                  fa fa-location-arrow size-20 group-disabled:opacity-50
+                  @lg:h-[14px] @lg:w-[14px]
+                "
+                aria-hidden="true"
+              ></i>
+
+              <span class="sr-only">Use my location</span>
+</button>
+            <button class="bg-company-secondary group flex items-center justify-center absolute size-48 @lg:h-[35px] @lg:w-[35px] z-500 bottom-24 left-[10px] rounded text-company-primary/85 invisible @lg:visible" data-action="click-&gt;blocks--jobs#handleViewChange">
+              <i class="group-disabled:opacity-50 size-20 invisible @lg:visible @lg:w-[14px] @lg:h-[14px] far fa-map" aria-hidden="true"></i>
+
+              <span class="sr-only">Show map above jobs</span>
+</button></div></div>
+        <div class="bg-company-secondary relative z-career-jobs-list jobs-list-container pt-32 @lg:pt-40 shadow-[1px_-40px_38px_0px_rgba(0,0,0,0.1)] block-padding-x @lg:basis-[60%] @2xl:basis-[50%] @lg:pt-48! @lg:pb-80 @lg:overflow-auto @lg:h-full @lg:max-h-[1440px] @lg:shadow-none" data-blocks--jobs-target="jobsListContainer">
+            <div class="px-8 @lg:px-0 mx-auto mb-32 flex justify-center @lg:justify-start block-max-w--lg">
+
+              <h2 class="text-lg font-medium">
+                1 job
+
+                <span class="text-md font-normal opacity-50">
+</span></h2></div>
+          <div>
+              <div class="block-max-w--lg mx-auto text-lg">
+    <ul id="jobs_list_container" class="company-links">
+        <li class="w-full">
+
+  <div class="relative flex flex-col items-center py-24 text-center @sm:px-24 @lg:px-64 hover:bg-gradient-block-base-bg">
+
+    <a class="@sm:line-clamp-2 flex wrap-anywhere" data-turbo="false" href="https://richmondamericanuniversitylondon.teamtailor.com/jobs/8766784-international-programmes-liaison">
+      <span class="absolute inset-0"></span>
+      INTERNATIONAL PROGRAMMES LIAISON
+</a>
+    <div class="text-md mt-4">
+<span>International Programmes</span>
+
+  <span class="mx-[2px]">&middot;</span>
+
+    <span>Richmond American University London</span>
+
+    <span class="mx-[2px]">&middot;</span>
+  <span class="inline-flex items-center gap-x-8">
+    Hybrid
+    <i class="fas fa-wifi h-20 w-16 text-xs"></i>
+</span></div>
+</div>
+</li>
+
+    </ul>
+</div>
+
+          </div>
+
+
+</div>
+</div></div></turbo-frame>
+</section>
+
+
+
+</main>
+  <footer data-section-model="footer">
+
+      <section class="block--about company-links bg-primary-text-background text-company-primary block-padding-x mt-auto" style="--block-title-color: rgba(var(--company-primary-text-color), 1);">
+    <div class="block-max-w--sm mx-auto py-80">
+      <h2
+        class="
+          font-company-header text-block-title mb-16 text-center text-4xl
+          wrap-break-word hyphens-auto
+        "
+      >
+        About Richmond American University London
+      </h2>
+
+
+      <div class="prose prose-block font-company-body company-links wrap-break-word"><p>We are the Pioneering Liberal Arts University</p><div><p>Situated in Chiswick Park, west London, Richmond American University London offers its students the chance to graduate with not only a UK accredited degree but also a US college degree. This truly international college education is what makes Richmond a unique university.</p><p><span>We have a distinctive athletic partnership (Richmond International Academic &amp; Soccer Academy), delivering a dual-accredited International Sports Management degree in Leeds - a great example of Richmond's innovative, cross-sector approach to education.</span></p></div></div>
+
+      <div class="mt-32 flex flex-wrap gap-y-16 text-lg">
+          <div class="w-full shrink-0 @md:w-1/2">
+            <span class="font-bold">
+              Founded in
+            </span>
+
+            1972
+          </div>
+
+          <div class="w-full shrink-0 @md:w-1/2">
+            <span class="font-bold">
+              Co-workers
+            </span>
+
+            200
+          </div>
+
+      </div>
+    </div>
+</section>
+
+    <div class="bg-company-primary text-company-primary block-padding-x mt-auto">
+        <div class="block-padding text-lg">
+  <div class="w-full mx-auto @sm:flex block-max-w--lg">
+      <div class="w-full @lg:shrink-0 @md:w-[47%] @md:text-center @lg:text-unset @lg:w-[25%] @md:pr-[3%] mb-40 @lg:mb-0 last:mb-0 footer-nav-menu">
+  <h2 class="font-company-header text-company-primary mb-16 text-xl">
+    Career site
+  </h2>
+
+  <ul class="flex flex-col gap-y-12">
+      <li class="w-full text-md leading-tight">
+        <a class="py-4 w-full company-link" href="https://richmondamericanuniversitylondon.teamtailor.com/">Start</a>
+
+</li>      <li class="w-full text-md leading-tight">
+        <a class="py-4 w-full company-link" href="https://richmondamericanuniversitylondon.teamtailor.com/jobs">Jobs</a>
+
+</li>      <li class="w-full text-md leading-tight">
+        <a class="py-4 w-full company-link" href="/data-privacy">Data &amp; privacy</a>
+
+</li>      <li class="w-full text-md leading-tight">
+                    <button data-controller="cookie-preferences" data-action="click-&gt;cookie-preferences#openCookiePreferences" aria-label="Manage cookies" class="company-link font-company-body text-unset py-4">Manage cookies</button>
+
+</li>  </ul>
+</div>
+
+
+
+    <div class="flex flex-col items-center justify-center grow shrink-0 text-base @sm:items-end @sm:justify-end">
+      <a class="text-company-primary hover:text-company-link text-ellipsis py-4" href="https://www.richmond.ac.uk/">richmond.ac.uk/</a>
+      
+
+        <div class="mt-8 flex">
+            <a class="text-company-primary hover:text-company-link gap-x-4" target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/richmonduniversity">
+              <i class="fab fa-facebook-square size-24 p-4 text-lg"></i>
+              <span class="sr-only">Facebook</span>
+</a>            <a class="text-company-primary hover:text-company-link gap-x-4" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/school/richmondunildn/posts/?feedView=all">
+              <i class="fab fa-linkedin size-24 p-4 text-lg"></i>
+              <span class="sr-only">LinkedIn</span>
+</a>            <a class="text-company-primary hover:text-company-link gap-x-4" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/richmondunildn/">
+              <i class="fab fa-instagram size-24 p-4 text-lg"></i>
+              <span class="sr-only">Instagram</span>
+</a>        </div>
+</div></div></div>
+
+
+      <div
+        class="
+          @sm:text-unset block-max-w--lg border-company-primary-text/15
+          mx-auto flex flex-col border-t py-16 text-center @sm:flex-row
+          @sm:justify-between
+        "
+      >
+        <div class="flex w-full justify-center @sm:w-auto">
+    <a class="text-company-primary hover:text-company-link" href="https://app.teamtailor.com/companies/RAfLAwK0L1c@eu/dashboard">Employee login</a>
+      <span class="mx-8">&middot;</span>
+      <a title="SSO: Single Sign-On" class="text-company-primary hover:text-company-link" href="/sso_login">SSO</a>
+</div>
+
+
+        <div class="flex w-full justify-center @sm:w-auto">
+            <a class="text-company-primary hover:text-company-link" href="/connect/login">Candidate Connect login</a>
+
+        </div>
+      </div>
+</div>  </footer>
+
+<section
+  id="section-auto-join"
+  aria-labelledby="auto-join-title"
+  class="block-padding-x z-career-autojoin relative mt-60 mb-[27px] @md:mb-[35px]"
+>
+  <div class="w-full px-16 pt-48 mx-auto rounded pb-72 block-max-w--lg bg-company-secondary text-company-secondary block-shadow">
+    <h2
+      id="auto-join-title"
+      class="font-company-header text-shadow text-center text-4xl"
+    >
+      Already working at Richmond American University London?
+    </h2>
+
+    <p class="text-center text-xl text-company-secondary/80 text-shadow">Let’s recruit together and find your next colleague.</p>
+
+      <div dir="ltr" class="relative mx-auto max-w-[500px] w-full px-16 py-8 mt-24 rounded cursor-pointer bg-company-secondary-text/15 text-company-secondary focus-within:bg-white focus-within:text-gray-700 focus-within:outline focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-company-secondary-text" data-controller="blocks--auto-join--form" data-action="click-&gt;blocks--auto-join--form#focusEmailField" data-blocks--auto-join--form-tooltip-login-value="Enter your email address" data-blocks--auto-join--form-tooltip-login-with-value="Log in to %{email}">
+  <form class="flex items-center justify-between leading-tight text-md" data-turbo="false" data-blocks--auto-join--form-target="form" data-action="turbo:submit-start-&gt;blocks--auto-join--form#handleBefore turbo:submit-end-&gt;blocks--auto-join--form#handleComplete" action="/en-GB/auto_join" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="Dbv_dmUVYnVFKfr4dbk_ZA6ahI1lfC3qFvI5JEfgR-adC9mGoE28aeq-Nk7RwfuQOQzj_VMf5MiGid1hpBFivA" />
+    <input value="richmondamericanuniversitylondon-demo.com" data-blocks--auto-join--form-target="domainField" type="hidden" name="domain" id="domain" />
+    <input data-blocks--auto-join--form-target="emailField" type="hidden" name="email" id="email" />
+
+    <input tabIndex="-1" required="required" type="email" autocomplete="off" aria-label="Email address without domain" class="absolute inset-0 opacity-0" data-blocks--auto-join--form-target="fullEmailField" name="full_email" id="full_email" />
+
+    <div class="flex min-w-0 shrink flex-nowrap">
+      <div contenteditable="true" class="auto-join__form__email focus:outline-hidden min-w-[2px] shrink-0" aria-label="Email address without domain" role="textbox" data-blocks--auto-join--form-target="emailEdit" data-placeholder="name"></div>
+
+        <span class="w-full truncate">@richmondamericanuniversitylondon-demo.com</span>
+    </div>
+
+    <button type="submit" aria-label="Log in" class="flex items-center relative justify-center text-current hover:opacity-80 focus-visible:outline-company-button" data-controller="tooltip" data-event-tracking="click" data-event-category="Account" data-event-name="Auto Joined: Create" data-event-label="Click" data-blocks--auto-join--form-target="submit">
+      <span class="sr-only">
+        Log in
+      </span>
+
+      <i class="fal fa-circle-chevron-right text-3xl"></i>
+</button>
+    <div
+      class="
+        absolute top-0 right-0 bottom-0 hidden items-center justify-center
+        pr-20 text-current
+      "
+      data-blocks--auto-join--form-target="loading"
+    >
+      <i class="fas fa-spinner fa-spin text-3xl"></i>
+    </div>
+</form></div>
+
+</div>
+  
+</section>
+
+
+  <aside class="
+    relative z-career-footer flex items-center justify-center shrink-0
+    font-sans font-normal bg-company-primary h-[152px] text-company-primary
+  " style="display: flex !important; visibility: visible !important;" id="e03e3df0faed783bac3f15aa02a78533e" aria-label="Applicant tracking system by Teamtailor" data-turbo-permanent="true">
+  <a rel="noopener" target="_blank" class="flex flex-col items-center group p-4" style="display: flex !important; visibility: visible !important;" href="https://www.teamtailor.com/?utm_campaign=poweredby&amp;utm_content=richmondamericanuniversitylondon.teamtailor.com&amp;utm_medium=referral&amp;utm_source=career-site">
+    <svg xmlns="http://www.w3.org/2000/svg" width="1118" height="120" viewBox="0 0 1118 120" fill="none" aria-hidden="true" class="h-auto w-[160px]">
+<g clip-path="url(#clip0_798_46955)">
+<path d="M97 3C99.8 3 101.2 3.00013 102.27 3.54492C103.21 4.02429 103.976 4.78966 104.455 5.73047C105 6.79998 105 8.20005 105 11V13C105 15.8 105 17.2 104.455 18.2695C103.976 19.2103 103.21 19.9757 102.27 20.4551C101.2 20.9999 99.8 21 97 21H78C55.6306 21 37.5 39.1306 37.5 61.5C37.5002 83.8693 55.6307 102 78 102C78.929 102 79.3936 102 79.7822 102.062C81.9217 102.4 83.5996 104.078 83.9385 106.218C84 106.606 84 107.071 84 108V114C84 114.929 84 115.394 83.9385 115.782C83.5996 117.922 81.9217 119.6 79.7822 119.938C79.3936 120 78.929 120 78 120C45.6896 120 19.5002 93.8104 19.5 61.5C19.5 52.5557 21.5066 44.0804 25.0947 36.5C27.0452 32.3794 29.4636 28.7838 32.2807 25.6724C33.8299 23.9614 34.6044 23.1059 34.6281 22.5657C34.6502 22.0629 34.4741 21.6661 34.0866 21.345C33.6703 21 32.5868 21 30.42 21H8C5.20005 21 3.79998 20.9999 2.73047 20.4551C1.78966 19.9757 1.02429 19.2103 0.544922 18.2695C0.000134289 17.2 0 15.8 0 13V11C0 8.20005 0.000134289 6.79998 0.544922 5.73047C1.02429 4.78966 1.78966 4.02429 2.73047 3.54492C3.79998 3.00013 5.20005 3 8 3H97Z" fill="currentColor"></path>
+<path d="M165 0C165.929 0 166.394 -3.48613e-05 166.782 0.0615234C168.922 0.400396 170.6 2.07835 170.938 4.21777C171 4.60644 171 5.07099 171 6V12C171 12.929 171 13.3936 170.938 13.7822C170.6 15.9217 168.922 17.5996 166.782 17.9385C166.394 18 165.929 18 165 18C145.084 18 128.572 30.8171 123.282 48.0954C123.001 49.0142 122.86 49.4736 122.972 49.8903C123.067 50.2405 123.316 50.5778 123.623 50.7706C123.989 51 124.497 51 125.514 51H159C161.8 51 163.2 51.0001 164.27 51.5449C165.21 52.0243 165.976 52.7897 166.455 53.7305C167 54.8 167 56.2 167 59V61C167 63.8 167 65.2 166.455 66.2695C165.976 67.2103 165.21 67.9757 164.27 68.4551C163.2 68.9999 161.8 69 159 69H125.514C124.497 69 123.989 69 123.623 69.2294C123.316 69.4222 123.067 69.7595 122.972 70.1097C122.86 70.5264 123.001 70.9858 123.282 71.9046C128.572 89.1829 145.084 102 165 102C165.929 102 166.394 102 166.782 102.062C168.922 102.4 170.6 104.078 170.938 106.218C171 106.606 171 107.071 171 108V114C171 114.929 171 115.394 170.938 115.782C170.6 117.922 168.922 119.6 166.782 119.938C166.394 120 165.929 120 165 120C131.277 120 103.5 93.3845 103.5 60C103.5 26.6155 131.277 0 165 0Z" fill="currentColor"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M241.5 0C259.899 0 276.363 8.28171 287.369 21.3203C287.877 21.8596 288.425 22.5655 289.146 23.4961C298.053 34.9895 302.531 48.893 304.857 63.5264C307.204 78.2891 307.469 94.6052 307.497 111C307.502 113.795 307.504 115.193 306.96 116.265C306.482 117.206 305.715 117.974 304.774 118.454C303.704 119 302.302 119 299.5 119H297.5C294.702 119 293.303 119.001 292.234 118.457C291.293 117.978 290.53 117.217 290.05 116.276C289.504 115.209 289.502 113.806 289.496 110.999C289.489 107.681 289.472 104.42 289.432 101.217C289.395 98.2621 289.376 96.7844 288.969 96.3576C288.593 95.9641 288.133 95.8174 287.599 95.9208C287.019 96.0329 286.096 97.2997 284.249 99.8332C279.757 105.995 273.874 111.175 266.5 114.56C258.889 118.053 250.422 120 241.5 120C208.363 120 181.5 93.1371 181.5 60C181.5 26.8629 208.363 0 241.5 0ZM241.5 18C218.304 18 199.5 36.804 199.5 60C199.5 83.196 218.304 102 241.5 102C264.696 102 283.5 83.196 283.5 60C283.5 36.804 264.696 18 241.5 18Z" fill="currentColor"></path>
+<path d="M497 0C526.221 0 552.5 22.7027 552.5 57C552.5 95.0168 521.055 120 489.5 120C487.17 120 486.006 120 485.087 119.619C483.862 119.112 482.888 118.138 482.381 116.913C482 115.994 482 114.83 482 112.5V109.5C482 107.17 482 106.006 482.381 105.087C482.888 103.862 483.862 102.888 485.087 102.381C486.006 102 487.17 102 489.5 102C512.285 102 534.5 83.9432 534.5 57C534.5 33.0573 516.699 18 497 18C478.532 18.0001 465.867 27.7274 457.301 44.4678C449.181 60.3353 445.149 83.2682 444.572 107C444.548 108.006 444.536 108.508 444.467 108.89C444.081 111.021 442.457 112.607 440.317 112.94C439.935 113 439.456 113 438.5 113C438.22 113 437.982 112.996 437.775 112.994C437.387 112.998 436.964 113 436.5 113H434.5C431.698 113 430.297 112.999 429.245 112.477C428.3 112.006 427.569 111.301 427.068 110.371C426.511 109.337 426.465 107.891 426.371 105.001C425.621 81.9847 421.59 59.8893 413.699 44.4678C405.133 27.7273 392.468 18 374 18C354.301 18 336.5 33.0573 336.5 57C336.5 83.9432 358.715 102 381.5 102C383.83 102 384.994 102 385.913 102.381C387.138 102.888 388.112 103.862 388.619 105.087C389 106.006 389 107.17 389 109.5V112.5C389 114.83 389 115.994 388.619 116.913C388.112 118.138 387.138 119.112 385.913 119.619C384.994 120 383.83 120 381.5 120C349.945 120 318.5 95.0168 318.5 57C318.5 22.7027 344.779 0 374 0C399.151 0 416.639 13.2604 427.682 32.5C429.629 35.8934 431.232 39.4058 432.552 43.0068C433.709 46.1664 434.288 47.7462 434.796 48.0155C435.283 48.274 435.715 48.2741 436.202 48.0159C436.709 47.7467 437.289 46.168 438.447 43.0107C439.775 39.3911 441.38 35.8769 443.318 32.5C454.361 13.2605 471.849 5.9338e-05 497 0Z" fill="currentColor"></path>
+<path d="M653 3C655.8 3 657.2 3.00013 658.27 3.54492C659.21 4.02429 659.976 4.78966 660.455 5.73047C661 6.79998 661 8.20005 661 11V13C661 15.8 661 17.2 660.455 18.2695C659.976 19.2103 659.21 19.9757 658.27 20.4551C657.2 20.9999 655.8 21 653 21H634C611.631 21 593.5 39.1306 593.5 61.5C593.5 83.8693 611.631 102 634 102C634.929 102 635.394 102 635.782 102.062C637.922 102.4 639.6 104.078 639.938 106.218C640 106.606 640 107.071 640 108V114C640 114.929 640 115.394 639.938 115.782C639.6 117.922 637.922 119.6 635.782 119.938C635.394 120 634.929 120 634 120C601.69 120 575.5 93.8104 575.5 61.5C575.5 52.5557 577.507 44.0804 581.095 36.5C583.045 32.3794 585.464 28.7838 588.281 25.6724C589.83 23.9614 590.604 23.1059 590.628 22.5657C590.65 22.0629 590.474 21.6661 590.087 21.345C589.67 21 588.587 21 586.42 21H564C561.2 21 559.8 20.9999 558.73 20.4551C557.79 19.9757 557.024 19.2103 556.545 18.2695C556 17.2 556 15.8 556 13V11C556 8.20005 556 6.79998 556.545 5.73047C557.024 4.78966 557.79 4.02429 558.73 3.54492C559.8 3.00013 561.2 3 564 3H653Z" fill="currentColor"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M721 0C739.578 0 756.184 8.44405 767.189 21.7031C767.607 22.1853 768.066 22.7783 768.633 23.5098C777.54 35.0032 782.018 48.9066 784.345 63.54C786.692 78.3027 786.956 94.6189 786.984 111.014C786.989 113.809 786.991 115.207 786.447 116.278C785.969 117.22 785.202 117.988 784.262 118.468C783.191 119.014 781.79 119.014 778.987 119.014H776.987C774.189 119.014 772.789 119.014 771.721 118.471C770.78 117.992 770.017 117.23 769.536 116.29C768.991 115.223 768.988 113.819 768.982 111.013C768.976 107.696 768.959 104.435 768.919 101.233C768.882 98.2809 768.863 96.8047 768.456 96.3778C768.08 95.9843 767.62 95.8376 767.086 95.9408C766.507 96.0527 765.584 97.3179 763.738 99.8484C759.247 106.003 753.368 111.178 746 114.56C738.389 118.053 729.922 120 721 120C687.863 120 661 93.1371 661 60C661 26.8629 687.863 0 721 0ZM721 18C697.804 18 679 36.804 679 60C679 83.196 697.804 102 721 102C744.196 102 763 83.196 763 60C763 36.804 744.196 18 721 18Z" fill="currentColor"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M972.5 0C1005.64 0 1032.5 26.8629 1032.5 60C1032.5 93.1371 1005.64 120 972.5 120C939.363 120 912.5 93.1371 912.5 60C912.5 26.8629 939.363 0 972.5 0ZM972.5 18C949.304 18 930.5 36.804 930.5 60C930.5 83.196 949.304 102 972.5 102C995.696 102 1014.5 83.196 1014.5 60C1014.5 36.804 995.696 18 972.5 18Z" fill="currentColor"></path>
+<path d="M813.5 3C816.3 3 817.7 3.00007 818.77 3.54492C819.71 4.02425 820.476 4.78878 820.955 5.72949C821.5 6.79905 821.5 8.19974 821.5 11V111C821.5 113.8 821.5 115.2 820.955 116.27C820.476 117.21 819.71 117.976 818.77 118.455C817.7 119 816.3 119 813.5 119H811.5C808.7 119 807.3 119 806.23 118.455C805.29 117.976 804.524 117.21 804.045 116.27C803.5 115.2 803.5 113.8 803.5 111V11C803.5 8.19974 803.5 6.79905 804.045 5.72949C804.524 4.7888 805.29 4.02424 806.23 3.54492C807.3 3.00011 808.7 3 811.5 3H813.5Z" fill="currentColor"></path>
+<path d="M850.5 3C853.3 3 854.7 3.00014 855.77 3.54492C856.71 4.02429 857.476 4.78966 857.955 5.73047C858.5 6.79998 858.5 8.20004 858.5 11V58.7998C858.5 67.9091 858.507 74.2004 858.906 79.085C859.297 83.864 860.017 86.4991 861.007 88.4414C863.212 92.7691 866.731 96.2881 871.059 98.4932C873.001 99.4828 875.636 100.203 880.415 100.594C885.3 100.993 891.591 101 900.7 101H906C908.8 101 910.2 101 911.27 101.545C912.21 102.024 912.976 102.79 913.455 103.73C914 104.8 914 106.2 914 109V111C914 113.8 914 115.2 913.455 116.27C912.976 117.21 912.21 117.976 911.27 118.455C910.2 119 908.8 119 906 119H900.7C891.888 119 884.737 119.007 878.949 118.534C873.057 118.053 867.789 117.029 862.887 114.531C855.172 110.6 848.9 104.328 844.969 96.6133C842.471 91.7107 841.447 86.4432 840.966 80.5508C840.493 74.7632 840.5 67.6121 840.5 58.7998V11C840.5 8.20005 840.5 6.79998 841.045 5.73047C841.524 4.78966 842.29 4.02429 843.23 3.54492C844.3 3.00013 845.7 3 848.5 3H850.5Z" fill="currentColor"></path>
+<path d="M1110 3C1112.8 3 1114.2 3.00014 1115.27 3.54492C1116.21 4.02429 1116.98 4.78966 1117.46 5.73047C1118 6.79998 1118 8.20004 1118 11V13C1118 15.8 1118 17.2 1117.46 18.2695C1116.98 19.2103 1116.21 19.9757 1115.27 20.4551C1114.2 20.9999 1112.8 21 1110 21H1104.7C1095.59 21 1089.3 21.0072 1084.42 21.4062C1079.64 21.7967 1077 22.5172 1075.06 23.5068C1070.73 25.7119 1067.21 29.2309 1065.01 33.5586C1064.02 35.5009 1063.3 38.136 1062.91 42.915C1062.51 47.7996 1062.5 54.0909 1062.5 63.2002V111C1062.5 113.8 1062.5 115.2 1061.96 116.27C1061.48 117.21 1060.71 117.976 1059.77 118.455C1058.7 119 1057.3 119 1054.5 119H1052.5C1049.7 119 1048.3 119 1047.23 118.455C1046.29 117.976 1045.52 117.21 1045.04 116.27C1044.5 115.2 1044.5 113.8 1044.5 111V63.2002C1044.5 54.3879 1044.49 47.2368 1044.97 41.4492C1045.45 35.5568 1046.47 30.2893 1048.97 25.3867C1052.9 17.6721 1059.17 11.3996 1066.89 7.46875C1071.79 4.97079 1077.06 3.94727 1082.95 3.46582C1088.74 2.99296 1095.89 3 1104.7 3H1110Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_798_46955">
+<rect width="1118" height="120" fill="white"></rect>
+</clipPath>
+</defs>
+</svg>
+
+    <span class="mt-8 text-sm print:hidden">
+      <span class="mt-8 text-sm underline group-hover:text-teamtailor-pink">Applicant tracking system</span>
+
+      by Teamtailor
+    </span>
+</a></aside>
+
+
+
+    <script nonce="" data-token="/csLXuKpQDpd71kSrZwAnp/Etbbob0bGnC4vMR2YhFmAeUFJAkrTftQZYc3LPiPumMRHZUKAkgmNJJBI9Bx3KvjecSHzaOKgTg22SqlZmAzvIr8rDVlnIfYOGdnFRrrsJekg7LZu0Ec27McZf/erIVNQx4KOmK1N/y/XuAdJqwwBYbaXUCfBCjQAfottfgh+V5Q+ywFzxW+IjaHCzrl7c0JKwINOlEkkPvc2l1MOfujIp0GFGHYjus6W+0OLLE3Hew5OLPAH0G3oFwBGOSo8piXvEDl9FacnbaqxJdQt9uMaYQ==--/S2zwRTAUsXoTbi5--mOd8I1FUjhF4JPcJwJK6vA==">
+  (function () {
+    var pageviewToken = document.currentScript.dataset.token;
+
+    function trackPageView(url) {
+      var searchParams = new URLSearchParams(window.location.search);
+      var utmSource = searchParams.get('utm_source');
+      window.referrer = window.referrer || utmSource || document.referrer
+      var payload = {
+        ed: pageviewToken,
+        visitor_uuid: window.visitor_uuid,
+        referrer: window.referrer,
+        data: {
+          ua: navigator.userAgent,
+          referrer: document.referrer,
+        },
+        url: url,
+      };
+
+      var xmlhttp = new XMLHttpRequest();
+      xmlhttp.open('POST', '/pageview', true);
+      xmlhttp.setRequestHeader('Content-Type', 'application/json;charset=UTF-8');
+      xmlhttp.withCredentials = true;
+      xmlhttp.addEventListener('readystatechange', function () {
+        if (xmlhttp.readyState === XMLHttpRequest.DONE) {
+          const status = xmlhttp.status;
+          if (status === 0 || (status >= 200 && status < 400)) {
+            window.visitor_uuid = xmlhttp.responseText;
+          }
+        }
+      })
+
+      xmlhttp.send(JSON.stringify(payload));
+    }
+
+    window.trackPageView = trackPageView;
+
+    if (!window.analyticsPageviewCallback) {
+      window.analyticsPageviewCallback = true;
+      window.addEventListener('turbo:load', function(data){
+        window.trackPageView();
+      });
+    }
+  })();
+</script>
+
+    
+
+
+      
+</body></html>

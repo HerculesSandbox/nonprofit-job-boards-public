@@ -1,0 +1,59 @@
+Boards in job_boards.csv: 11030; with a reader: 8738
+Samples saved: 66
+
+Open jobs: 184216 (4434 new today); with relevant titles: 7171 (742 senior)
+  oracle: 100 boards read, 1 failed, 37207 jobs
+  icims: 268 boards read, 9 failed, 18473 jobs
+  paylocity: 1673 boards read, 11 failed, 17647 jobs
+  ukg: 319 boards read, 134 failed, 14836 jobs
+  adp: 1209 boards read, 37 failed, 10943 jobs
+  usajobs: 1 boards read, 0 failed, 7804 jobs
+  greenhouse: 353 boards read, 18 failed, 6039 jobs
+  bamboohr: 963 boards read, 29 failed, 3974 jobs
+  applicantpro: 337 boards read, 15 failed, 3294 jobs
+  jazzhr: 376 boards read, 0 failed, 3098 jobs
+  isolved: 366 boards read, 6 failed, 2924 jobs
+  paycor: 197 boards read, 1 failed, 2255 jobs
+  smartrecruiters: 32 boards read, 0 failed, 1993 jobs
+  lever: 73 boards read, 4 failed, 1323 jobs
+  workable: 75 boards read, 35 failed, 987 jobs
+  ashby: 68 boards read, 6 failed, 734 jobs
+  workday: 29 boards read, 53 failed, 728 jobs
+  applicantstack: 70 boards read, 1 failed, 632 jobs
+  jobvite: 24 boards read, 1 failed, 622 jobs
+  breezy: 130 boards read, 7 failed, 530 jobs
+  careerplug: 55 boards read, 1 failed, 330 jobs
+  trinet: 69 boards read, 4 failed, 167 jobs
+  hirebridge: 9 boards read, 0 failed, 102 jobs
+  hiringthing: 23 boards read, 3 failed, 84 jobs
+  recruitee: 13 boards read, 3 failed, 31 jobs
+  neogov: 1 boards read, 156 failed, 25 jobs
+Most common errors:
+    156 neogov: error: URLError: <urlopen error timed out>
+    134 ukg: error: HTTPError: HTTP Error 404: Not Found
+     50 workday: error: HTTPError: HTTP Error 429: Too Many Requests
+     37 adp: error: ValueError: not an ADP Workforce Now board
+     34 workable: error: HTTPError: HTTP Error 429: Too Many Requests
+     26 bamboohr: error: JSONDecodeError: Expecting value: line 1 column 1 (ch
+     18 greenhouse: error: HTTPError: HTTP Error 404: Not Found
+     15 applicantpro: error: ValueError: no domain_id on the board page
+     11 paylocity: error: ValueError: no pageData on the board page
+      8 icims: error: HTTPError: HTTP Error 404: Not Found
+      7 breezy: error: HTTPError: HTTP Error 404: Not Found
+      6 isolved: error: ValueError: no domain_id on the board page
+Run time: 21 min
+Allowed states: 20; pay floor: set
+Jobs read: 184216; shortlisted: 511
+Dropped at each filter: {'topic': 177045, 'level': 6405, 'location': 250, 'pay': 5}
+Shortlist by sector: {'nonprofit': 435, 'government': 76}
+Remote: 67 | pay listed: 72
+Jobs in scope: 742; already saved: 535; to fetch: 207
+Time limit reached: 147 jobs left for the next run
+Postings saved: 595 (549 with full text)
+  workday: 1 full, 36 thin or failed
+  neogov: 0 full, 9 thin or failed
+  usajobs: 7 full, 0 thin or failed
+  oracle: 3 full, 1 thin or failed
+  paylocity: 1 full, 0 thin or failed
+  bamboohr: 1 full, 0 thin or failed
+  smartrecruiters: 1 full, 0 thin or failed

@@ -1,0 +1,11 @@
+URL: https://tbe.taleo.net
+FINAL: https://tbe.taleo.net
+
+<html>
+<body onLoad='JavaScript:document.theForm.submit();'>
+<!--form action="http://www.taleo.com/solutions/business-edition-solutions.php" method="GET" name="theForm"-->
+<form action="https://tbe.taleo.net/login" method="GET" name="theForm">
+You are being redirected, click <a href="https://tbe.taleo.net/login">here if the page does not refresh</a>
+</form>
+</body>
+</html>

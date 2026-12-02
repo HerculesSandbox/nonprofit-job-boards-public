@@ -1,0 +1,474 @@
+URL: https://www.applitrack.com/i3academy/onlineapp/
+FINAL: https://www.applitrack.com/i3academy/onlineapp/
+
+<script type="text/javascript" src="https://ws.audioeye.com/ae.js"></script><script type="text/javascript" src="https://ws.audioeye.com/ae.js"></script>
+<!DOCTYPE html>
+<html lang="en">
+<head><title>
+	I3 Academy - Frontline Recruitment
+</title><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta name="Description" content="Frontline Recruiting and Hiring, Applicant Tracking for Educators. Online Job Employment Applications, Web Based Employment Applications for School Districts and Educational Institutions." /><script type="text/javascript" src="/i3academy/ruxitagentjs_ICA7NVfghjoqrux_10305250107141607.js" data-dtconfig="rid=RID_-2111248316|rpid=-2065218573|domain=applitrack.com|reportUrl=/i3academy/rb_bf28599crd|app=7927f457c7a0685b|srtbv=4|owasp=1|featureHash=ICA7NVfghjoqrux|vcv=1|rdnt=1|uxrgce=1|cuc=xvf2dww8|mel=100000|dpvc=1|md=mdcc1=a#sk--user-info-title ^rb span.sk--user-name.fa-angle-up-after,mdcc2=cAdminUserID,mdcc3=cAPPLICANT|lastModification=1795111261274|tp=500,50,0|srbbv=3|agentUri=/i3academy/ruxitagentjs_ICA7NVfghjoqrux_10305250107141607.js"></script><link href="/OLA2Common/onlineapp/StyleSheets/AppLandingStyle.css?v=17" rel="stylesheet" type="text/css" /><link href="/OLA2Common/onlineapp/StyleSheets/ADA.css?v=1" rel="stylesheet" type="text/css" /><link href="/OLA2Common/onlineapp/StyleSheets/Announcement.css" rel="stylesheet" type="text/css" /><link href="/JavaScript/fonts/font-awesome.min.css" rel="stylesheet" type="text/css" /></head>
+<body id="default">
+    <!-- Provide a header for screen readers -->
+    <script type="text/javascript" src="/JavaScript/jQuery/jquery-1.8.2.min.js"></script>
+    <script type="text/javascript" src="/OLA2Common/onlineapp/JavaScript/Announcement.js"></script>
+    <h1 class="HiddenButReadable">Frontline Applicant Tracking - <span id="LblScreenReaderClientName">I3 Academy</span></h1>
+    <a class="skip-main" href="#ApplicantMain" onclick="removeApplicantMainHashFromUrl();">Skip to main content</a>
+    <form name="frmMain" method="post" action="./" onsubmit="javascript:return WebForm_OnSubmit();" id="frmMain">
+<div>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwULLTE2NTAyMDc3MDEPFgIeD1BhZ2VMYW5ndWFnZUtleQUDZW5nFgQCAw8PFgIeBFRleHQFCkkzIEFjYWRlbXlkZAIFD2QWGGYPFgIeBXN0eWxlBRliYWNrZ3JvdW5kLWNvbG9yOiMwMDNhNzE7FgRmDxYEHgRocmVmBRlodHRwOi8vd3d3LmkzYWNhZGVteS5vcmcvHglpbm5lcmh0bWwFDE91ciBIb21lcGFnZWQCAQ8PFgIfAQUKSTMgQWNhZGVteWRkAgEPFgIeB1Zpc2libGVoFgICAQ8UKwACZGRkAgMPZBYGZg9kFggCAQ8WAh8EBQpDYXRlZ29yaWVzZAIDDxYCHwQFCUxvY2F0aW9uc2QCBQ8UKwACDxYEHgtfIURhdGFCb3VuZGceC18hSXRlbUNvdW50AgVkZBYCZg9kFgoCAQ9kFgICAQ8PFgQeC05hdmlnYXRlVXJsBSRkZWZhdWx0LmFzcHg/Q2F0ZWdvcnk9QWRtaW5pc3RyYXRpb24fAQUSQWRtaW5pc3RyYXRpb24gKDIpZGQCAg9kFgICAQ8PFgQfCAUqZGVmYXVsdC5hc3B4P0NhdGVnb3J5PUhpZ2grU2Nob29sK1RlYWNoaW5nHwEFGEhpZ2ggU2Nob29sIFRlYWNoaW5nICgxKWRkAgMPZBYCAgEPDxYEHwgFLGRlZmF1bHQuYXNweD9DYXRlZ29yeT1NaWRkbGUrU2Nob29sK1RlYWNoaW5nHwEFGk1pZGRsZSBTY2hvb2wgVGVhY2hpbmcgKDEpZGQCBA9kFgICAQ8PFgQfCAUuZGVmYXVsdC5hc3B4P0NhdGVnb3J5PVN0dWRlbnQrU3VwcG9ydCtTZXJ2aWNlcx8BBRxTdHVkZW50IFN1cHBvcnQgU2VydmljZXMgKDQpZGQCBQ9kFgICAQ8PFgQfCAUgZGVmYXVsdC5hc3B4P0NhdGVnb3J5PVN1YnN0aXR1dGUfAQUOU3Vic3RpdHV0ZSAoMylkZAIPDxQrAAIPFgQfBmcfBwIEZGQWAmYPZBYIAgEPZBYCAgEPDxYEHwgFTWRlZmF1bHQuYXNweD9BcHBsaVRyYWNrUG9zdGluZ1NlYXJjaD1sb2NhdGlvbjolMjJpMytBY2FkZW15K0NlbnRyYWwrT2ZmaWNlJTIyHwEFHWkzIEFjYWRlbXkgQ2VudHJhbCBPZmZpY2UgKDQpZGQCAg9kFgICAQ8PFgQfCAVJZGVmYXVsdC5hc3B4P0FwcGxpVHJhY2tQb3N0aW5nU2VhcmNoPWxvY2F0aW9uOiUyMmkzK0FjYWRlbXkrRWxlbWVudGFyeSUyMh8BBRlpMyBBY2FkZW15IEVsZW1lbnRhcnkgKDIpZGQCAw9kFgICAQ8PFgQfCAVDZGVmYXVsdC5hc3B4P0FwcGxpVHJhY2tQb3N0aW5nU2VhcmNoPWxvY2F0aW9uOiUyMmkzK0FjYWRlbXkrSGlnaCUyMh8BBRNpMyBBY2FkZW15IEhpZ2ggKDMpZGQCBA9kFgICAQ8PFgQfCAVFZGVmYXVsdC5hc3B4P0FwcGxpVHJhY2tQb3N0aW5nU2VhcmNoPWxvY2F0aW9uOiUyMmkzK0FjYWRlbXkrTWlkZGxlJTIyHwEFFWkzIEFjYWRlbXkgTWlkZGxlICgyKWRkAgEPZBYCAgEPZBYCAgEPFCsAAmRkZAICD2QWAgIBD2QWAgIBDxQrAAJkZGQCBA8WAh8FaGQCBQ8WAh8EBQhBbGwgSm9ic2QCBg9kFgICAQ8PFgQfCAUxaHR0cDovL3d3dy5hcHBsaXRyYWNrLmNvbS9wZGZzL2ZtbGFQb3N0ZXIyMDIzLnBkZh8BBQtGTUxBIG5vdGljZWRkAgcPZBYCZg9kFgYCAQ8WAh8FaBYGAgEPD2QPEBYCZgIBFgIWAh4OUGFyYW1ldGVyVmFsdWVkFgIfCWQWAgIDAgNkZAIDDw8WAh8BBRBDaG9vc2UgTGFuZ3VhZ2U6ZGQCBQ8QZGQWAGQCBQ8WAh8EBRM8aDI+aTMgQWNhZGVteTwvaDI+ZAIHDxYCHwQF5gM8c3Ryb25nPjxzcGFuIHN0eWxlPSJjb2xvcjojMDAwMDgwOyI+Q3VycmVudCBPcGVuaW5nczwvc3Bhbj48L3N0cm9uZz48YnIgLz4NCiZuYnNwOw0KPGg0PlRoYW5rcyBmb3IgY2hlY2tpbmcgb3V0IG91ciBqb2Igb3BlbmluZ3MuIFNlZSBzb21ldGhpbmcgdGhhdCBpbnRlcmVzdHMgeW91PyBBcHBseSBoZXJlLjwvaDQ+DQo8YnIgLz4NCjxiciAvPg0KVG8gZXN0YWJsaXNoIGEgY29tcGxldGUgcHJlLWVtcGxveW1lbnQgZmlsZSwgcGxlYXNlIGNvbXBsZXRlIHRoZSBvbmxpbmUgYXBwbGljYXRpb24uIFlvdXIgYXBwbGljYXRpb24gd2lsbCBiZSByZXRhaW5lZCBpbiBhY3RpdmUgc3RhdHVzIGZvciBvbmUgc2Nob29sIHllYXIuIElmIHlvdXIgcXVhbGlmaWNhdGlvbnMgbWVldCBvdXIgbmVlZHMsIHdlIHdpbGwgY29udGFjdCB5b3UgZm9yIGZ1cnRoZXIgaW5mb3JtYXRpb24gYW5kIGEgcG9zc2libGUgaW50ZXJ2aWV3LjxiciAvPg0KPGJyIC8+DQombmJzcDtkAggPFgIfAgUKd2lkdGg6NDklOxYKAgEPDxYCHwEFE0V4dGVybmFsIEFwcGxpY2FudHNkZAIFD2QWAgIBDxYEHwMFQWphdmFzY3JpcHQ6dm9pZChvcGVuQXBwV2luZG93KCdfYXBwbGljYXRpb24uYXNweD9zdGFydGluZz10cnVlJykpHwQFI1N0YXJ0IGFuIGFwcGxpY2F0aW9uIGZvciBlbXBsb3ltZW50ZAIHDxYCHwVoFgICAQ8WAh8EBRNKb2IgRmFpciBRdWljayBGb3JtZAIJD2QWAgIBDxYCHwQFGFVzZSBwYXNzY29kZXMgc2VudCB0byBtZWQCCw8WBB8DBT5qYXZhc2NyaXB0OnZvaWQob3BlbkFwcFdpbmRvdygnX2FwcGxpY2F0aW9uLmFzcHg/bG9naW49dHJ1ZScpKR8EBQZMb2cgaW5kAgkPFgIfAgUKd2lkdGg6NDklOxYIAgEPDxYCHwEFGEludGVybmFsIEFwcGxpY2FudHMgT05MWWRkAgcPFgQfAwUoZGVmYXVsdC5hc3B4P2ludGVybmFsPWludGVybmFsJmRpc3RyaWN0PR8EBRdWaWV3IGludGVybmFsIHBvc2l0aW9uc2QCCQ8WBB8DBU9qYXZhc2NyaXB0OnZvaWQob3BlbkFwcFdpbmRvdygnX2FwcGxpY2F0aW9uLmFzcHg/c3RhcnRpbmc9dHJ1ZSZpc0ludGVybmFsPTEmJykpHwQFHFN1Ym1pdCBhcyBhIEN1cnJlbnQgRW1wbG95ZWVkAgsPFgQfAwVMamF2YXNjcmlwdDp2b2lkKG9wZW5BcHBXaW5kb3coJ19hcHBsaWNhdGlvbi5hc3B4P2xvZ2luPXRydWUmaXNJbnRlcm5hbD0xJicpKR8EBQZMb2cgaW5kAgoPFgIfBAXCAjxoMj5OZWVkIEhlbHA/PC9oMj48YnIvPldlJ3JlIGhlcmUgdG8gaGVscCEgIEZvciBxdWVzdGlvbnMgcmVnYXJkaW5nIHBvc2l0aW9uIHF1YWxpZmljYXRpb25zIG9yIGFwcGxpY2F0aW9uIHByb2NlZHVyZXMsIHBsZWFzZSBjb250YWN0IEkzIEFjYWRlbXkgZGlyZWN0bHkuPGJyLz48YnIvPkZvciB0ZWNobmljYWwgcXVlc3Rpb25zIHJlZ2FyZGluZyB0aGUgQXBwbGljYW50IFRyYWNraW5nIHN5c3RlbSwgcGxlYXNlIGNvbnRhY3QgdGhlIEFwcGxpY2FudCBUcmFja2luZyBoZWxwIGRlc2sgdXNpbmcgdGhlIFJlcXVlc3QgVGVjaG5pY2FsIEhlbHAgbGluayBiZWxvdy5kAgsPDxYEHwEFFlJlcXVlc3QgVGVjaG5pY2FsIEhlbHAfCAU3aHR0cHM6Ly9mcm9udGxpbmVlZC5teS5zaXRlLmNvbS9yZWNydWl0aW5naGlyaW5nY2xhc3NpY2RkAg0PFgIfBAXoA1Bvd2VyZWQgYnkgRnJvbnRsaW5lIFRlY2hub2xvZ2llcyAtIEFwcGxpVHJhY2ssIEFwcGxpY2FudCBUcmFja2luZyBmb3IgRWR1Y2F0b3JzLiBPbmxpbmUgSm9iIEVtcGxveW1lbnQgQXBwbGljYXRpb25zLCBXZWIgQmFzZWQgRW1wbG95bWVudCBBcHBsaWNhdGlvbnMgZm9yIFNjaG9vbCBEaXN0cmljdHMgYW5kIEVkdWNhdGlvbmFsIEluc3RpdHV0aW9ucyAtIDxhIGhyZWY9J2h0dHA6Ly93d3cuYXNwZXhzb2x1dGlvbnMuY29tLyc+d3d3LmFzcGV4c29sdXRpb25zLmNvbTwvYT48YnIgLz5Zb3UgY2FuIGFsc28gdmlldyA8YSBocmVmPSdodHRwOi8vd3d3LmsxMmpvYnNwb3QuY29tL0FMLXRlYWNoaW5nLWpvYnMnPkFMIFRlYWNoaW5nIEpvYnM8L2E+IGF0IHd3dy5rMTJqb2JzcG90LmNvbS4gSzEySm9iU3BvdCBpcyBhIHNpdGUgdGhhdCBoYXMgdGhvdXNhbmRzIG9mIHRlYWNoaW5nIGpvYnMgLSBhbGwgZnJvbSBBcHBsaVRyYWNrIHNjaG9vbCBkaXN0cmljdHMuZBgHBRdNdWx0aVZpZXdMZWZ0TmF2aWdhdGlvbg8PZGZkBRJMaXN0Vmlld0FsbEFsbEpvYnMPZ2QFFExpc3RWaWV3Sm9iTG9jYXRpb25zDxQrAA5kZGRkZGRkPCsABAACBGRkZGYC/////w9kBRtMaXN0Vmlld0pvYkNhdGVnb3JpZXNOb0xpbmsPZ2QFFExpc3RWaWV3RmVhdHVyZWRKb2JzD2dkBRFNdWx0aVZpZXdQYWdlTWFpbg8PZGZkBRVMaXN0Vmlld0pvYkNhdGVnb3JpZXMPFCsADmRkZGRkZGQ8KwAFAAIFZGRkZgL/////D2RG7nwhDbvy1nCayI0ijDdlOdJCg8YeWUetIR5p4I/e9w==" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['frmMain'];
+if (!theForm) {
+    theForm = document.frmMain;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/i3academy/WebResource.axd?d=629qferSN5B29IYHxQYhksPN-MFwwu_T9O9xECcd3dsT0PW5GmpcCoKMjrvcuxBQ1h6mmIK4OfoUenWB8HvtLDrlgPBqdhwAV_4Gu0wX_x41&amp;t=639190653332169432" type="text/javascript"></script>
+
+
+<script src="/i3academy/WebResource.axd?d=AcZfmznXbIwNgYXenLUG5nSqobclSP-fBanLL0HVZ-gsiQw7l8jv4fYZ1K6iL3aLXjTt-0A9FIla8bpDmvjykr4xDXu6NnOC45_W3Ztvb5g1&amp;t=639190653332169432" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;
+return true;
+}
+//]]>
+</script>
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="CB29057D" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAAUl0YtVqpTSWsrXQ2C4+OTRvIcK0sl++1dnc5pNZ0fzucg6PccOveGWEsJ81cISLcxSgkecq/SPHtuAyPOxzyFsaxsGq0AWtDKEui7Wgr5DfI2TitHs/f7CfMQElTCRaE712icOn14FnLzTVDuo7NxO" />
+</div>
+    <div id="main">
+        
+        <!--header -->
+        <div id="header" style="background-color:#003a71;">
+            <div class="container">
+                <div class="left">
+                    <img class="link-arrow" src="/OLA2Common/OnlineApp/images/left-facing-arrow.png" alt='' style="margin-top:.3%;width:1.5em;"/>
+                    <h2 style="display: inline; font-size: 18px;">
+                        <a href="http://www.i3academy.org/" id="HrefClientHomePage">Our Homepage</a>
+                    </h2>
+                    <br />
+                    <div class="logo" role="banner">
+                        <a href="default.aspx">
+                            <img src='/OLA2Common/OnlineApp/images/atLogo.png' id='HeaderLogoLeft' alt='Frontline Education logo, home page' style='float: left; margin-top: 5px; padding-right: 10px;'/>
+                            </a><span id="LbLHeaderClientName" style="padding-top: 15px; float: left; display: block;">I3 Academy</span><br />
+
+                    </div>
+                </div>
+                <div class="right">
+                    <div id="SearchFormDiv" role="search">
+                        <div class="right-bg">
+                            <div class="left-bg">
+                                <div class="rowi">
+                                    <label for="AppliTrackPostingSearch">Job Search:</label>
+                                    <input name="AppliTrackPostingSearch" type="text" id="AppliTrackPostingSearch" class="input" />
+                                    <a id="LnkBtnSearch" class="button" href="javascript:__doPostBack(&#39;LnkBtnSearch&#39;,&#39;&#39;)"><span><span>search</span></span></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--header end-->
+        <div id="content">
+            <div class="container">
+                <div class="sidebar">
+                    <div class="box">
+                        <div class="corner-bottom-left">
+                            <div class="corner-top-right">
+                                <div class="corner-top-left">
+                                    <div class="indent">
+                                        <div class="container2"  role="navigation">
+                                            <!-- featured job section - shown when there are featured jobs -->
+                                            
+                                            <h2 class="title1">
+                                                <span id="VacanciesHeader">Vacancies</span></h2>
+                                            
+                                                    <!-- category and location section - shown when there are more than five jobs -->
+                                                    <div id="DivCategoryAndLocations">
+                                                        <div id="DivCatLocTabs">
+                                                            <ul>
+                                                                <li class="active"><a href="#DivCategoriesSection" id="CategoriesTabLink" data-tab="DivCategoriesSection" role="tab">Categories</a></li>
+                                                                <li><a href="#DivLocationsSection" id="LocationsTabLink" data-tab="DivLocationsSection" role="tab">Locations</a></li>
+                                                            </ul>
+                                                            <br />
+                                                        </div>
+                                                        <div id="DivCategoriesSection" class="tab-content active">
+                                                            
+                                                                    <ul>
+                                                                        
+                                                                    <li><a id="ListViewJobCategories_ctrl0_CatLnk" href="default.aspx?Category=Administration">Administration (2)</a></li>
+                                                                
+                                                                    <li><a id="ListViewJobCategories_ctrl1_CatLnk" href="default.aspx?Category=High+School+Teaching">High School Teaching (1)</a></li>
+                                                                
+                                                                    <li><a id="ListViewJobCategories_ctrl2_CatLnk" href="default.aspx?Category=Middle+School+Teaching">Middle School Teaching (1)</a></li>
+                                                                
+                                                                    <li><a id="ListViewJobCategories_ctrl3_CatLnk" href="default.aspx?Category=Student+Support+Services">Student Support Services (4)</a></li>
+                                                                
+                                                                    <li><a id="ListViewJobCategories_ctrl4_CatLnk" href="default.aspx?Category=Substitute">Substitute (3)</a></li>
+                                                                
+                                                                    </ul>
+                                                                
+                                                        </div>
+                                                        <div id="DivLocationsSection" class="tab-content">
+                                                            <label for="TxtZipCode">Search by Zip Code:</label>
+                                                            <input name="TxtZipCode" type="text" id="TxtZipCode" onkeypress="return ZipCode_OnKeyPress()" style="width:69px;" />
+                                                            <span id="TxtZipCodeRequired" style="color:Red;visibility:hidden;">*</span>
+                                                            <span id="regZip" style="color:Red;visibility:hidden;">Invalid zipcode</span>
+                                                            <input type="submit" name="BtnZip" value="Search" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;BtnZip&quot;, &quot;&quot;, true, &quot;Zip&quot;, &quot;&quot;, false, false))" id="BtnZip" style="display: none;" />
+                                                            
+                                                                    <ul>
+                                                                        
+                                                                    <li><a id="ListViewJobLocations_ctrl0_HyperLinkLocation" href="default.aspx?AppliTrackPostingSearch=location:%22i3+Academy+Central+Office%22">i3 Academy Central Office (4)</a></li>
+                                                                
+                                                                    <li><a id="ListViewJobLocations_ctrl1_HyperLinkLocation" href="default.aspx?AppliTrackPostingSearch=location:%22i3+Academy+Elementary%22">i3 Academy Elementary (2)</a></li>
+                                                                
+                                                                    <li><a id="ListViewJobLocations_ctrl2_HyperLinkLocation" href="default.aspx?AppliTrackPostingSearch=location:%22i3+Academy+High%22">i3 Academy High (3)</a></li>
+                                                                
+                                                                    <li><a id="ListViewJobLocations_ctrl3_HyperLinkLocation" href="default.aspx?AppliTrackPostingSearch=location:%22i3+Academy+Middle%22">i3 Academy Middle (2)</a></li>
+                                                                
+                                                                    </ul>
+                                                                
+                                                        </div>
+                                                    </div>
+                                                
+                                            <!-- left section footer -->
+                                             <a href="default.aspx?all=1" id="HrefAllJob" class="link">All Jobs</a>
+                                            <img class="link-arrow" src='/OLA2Common/OnlineApp/images/right-facing-arrow.png' alt='' style="margin-top:14.5%;width:1.4em"/>
+                                            <div id="FMLANotice" style="margin-top: 10px; border-top: 1px dashed #999; padding-top: 10px;">
+                                                <a id="FmlaNoticeLink" href="https://www.applitrack.com/pdfs/fmlaPoster2023.pdf">FMLA notice</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="site-content">
+                    <div class="indent" role="main">
+                        <div class="box2">
+                            <div class="tail-right">
+                                <div class="tail-left">
+                                    <div class="tail-top">
+                                        <div class="corner-bottom-right">
+                                            <div class="corner-bottom-left">
+                                                <div class="corner-top-right">
+                                                    <div class="corner-top-left">
+                                                        <div class="box-indent">
+                                                            
+                                                                    <div class="container">
+                                                                        <div style="float: right;">
+                                                                            
+                                                                        </div>
+                                                                        <div id="DivWelcomeImage" class="imgindent2">
+                                                                            <div id="WelcomeImageOverlay">
+                                                                            </div>
+                                                                        </div>
+                                                                        <div id="DivWelcomeTextContainer" style="margin-left: 200px">
+                                                                            <div id="DivWelcomeTitle"><h2>i3 Academy</h2></div>
+                                                                            <div id="DivWelcomeText"><strong><span style="color:#000080;">Current Openings</span></strong><br />
+&nbsp;
+<h4>Thanks for checking out our job openings. See something that interests you? Apply here.</h4>
+<br />
+<br />
+To establish a complete pre-employment file, please complete the online application. Your application will be retained in active status for one school year. If your qualifications meet our needs, we will contact you for further information and a possible interview.<br />
+<br />
+&nbsp;</div>
+                                                                        </div>
+                                                                    </div>
+                                                                
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="padding2">
+                            <div class="container">
+                                <div id="ExternalApplicantsContainer" class="col-1" style="width:49%;">
+                                    <div class="box3 col-pad maxheight">
+                                        <div class="tail-right maxheight">
+                                            <div class="tail-left maxheight">
+                                                <div class="tail-top maxheight">
+                                                    <div class="corner-bottom-right maxheight">
+                                                        <div class="corner-bottom-left maxheight">
+                                                            <div class="corner-top-right maxheight">
+                                                                <div class="corner-top-left maxheight">
+                                                                    <div class="box-indent">
+                                                                        <div class="container2" id="ApplicantMain" tabindex="-1">
+                                                                            <h2 class="title2">
+                                                                                <span id="ExternalApplicantsTitle">External Applicants</span></h2>
+                                                                            <div id="DivExternalImage">
+                                                                                <img alt="" src="/OLA2Common/onlineapp/images/page1-img2.jpg" class="imgindent" />
+                                                                            </div>
+                                                                            <div id="ExternalStartDiv">
+                                                                                <a href="javascript:void(openAppWindow('_application.aspx?starting=true'))" id="ExternalStartLink">Start an application for employment</a><br />
+                                                                                <br />
+                                                                            </div>
+                                                                            
+                                                                            <div id="PasscodesDiv">
+                                                                                <a href="javascript:void(openAppWindow('0usePasscodes.asp'))" id="PasscodesLink">Use passcodes sent to me</a></div>
+                                                                            <div class="clear">
+                                                                            </div>
+                                                                            <a href="javascript:void(openAppWindow('_application.aspx?login=true'))" id="ExternalLoginLink" class="link">Log in</a>
+                                                                            <img class="link-arrow" src='/OLA2Common/OnlineApp/images/right-facing-arrow.png' alt=''/>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div id="InternalApplicantsContainer" class="col-2" style="width:49%;">
+                                    <div class="box3 maxheight">
+                                        <div class="tail-right maxheight">
+                                            <div class="tail-left maxheight">
+                                                <div class="tail-top maxheight">
+                                                    <div class="corner-bottom-right maxheight">
+                                                        <div class="corner-bottom-left maxheight">
+                                                            <div class="corner-top-right maxheight">
+                                                                <div class="corner-top-left maxheight">
+                                                                    <div class="box-indent">
+                                                                        <div class="container2">
+                                                                            <h2 class="title2">
+                                                                                <span id="InternalApplicantsTitle">Internal Applicants ONLY</span></h2>
+                                                                            <div id="DivInternalImage">
+                                                                                <img alt="" src="/OLA2Common/onlineapp/images/page1-img3.jpg" class="imgindent" />
+                                                                            </div>
+                                                                            <div id="PanelInternalApplicant">
+	
+                                                                            Internal applicants only.<br/><br/>
+</div>
+                                                                            <a href="default.aspx?internal=internal&district=" id="HREFInternalPostings">View internal positions</a><br />
+                                                                            <br />
+                                                                            <a href="javascript:void(openAppWindow('_application.aspx?starting=true&isInternal=1&'))" id="HREFInternalStartLink">Submit as a Current Employee</a>
+                                                                            <div class="clear">
+                                                                            </div>
+                                                                            <a href="javascript:void(openAppWindow('_application.aspx?login=true&isInternal=1&'))" id="HREFInternalContinueLink" class="link">Log in</a>
+                                                                            <img class="link-arrow" src='/OLA2Common/OnlineApp/images/right-facing-arrow.png' alt=''/>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="indent1">
+                            <div id="DivTechHelpText"><h2>Need Help?</h2><br/>We're here to help!  For questions regarding position qualifications or application procedures, please contact I3 Academy directly.<br/><br/>For technical questions regarding the Applicant Tracking system, please contact the Applicant Tracking help desk using the Request Technical Help link below.</div>
+                            <a id="TechHelpLink" class="link" href="https://frontlineed.my.site.com/recruitinghiringclassic">Request Technical Help</a>
+                            <img class="link-arrow" src='/OLA2Common/OnlineApp/images/right-facing-arrow.png' alt='' style="margin-top:1.9em; width:1.5em;"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--footer -->
+        <div id="footer" role="contentinfo">
+            Powered by Frontline Recruiting and Hiring &copy;
+            <ul id="contactInfo" class="menu">
+            <li><a href='http://www.i3academy.org/' target='_blank'>I3 Academy</a></li><li><a href='https://maps.google.com/?q=loc:230 49th St N  Birmingham, AL 35212' target='_blank'>230 49th St N </a><li>Birmingham, AL 35212</li><li><a href='https://app.frontlineeducation.com' target='_blank'>Admin Login</a></ul>
+        </div>
+        <!--footer end-->
+    </div>
+    <script type="text/javascript">
+        $(document).ready(function load() {
+            setTabRoles();
+
+            var url = '' + window.location.search
+            if (url.indexOf("location") > 0) {
+                switchTabs($("#LocationsTabLink"), false);
+            } else {
+                switchTabs($("#CategoriesTabLink"), false);
+            }
+        });
+
+        function removeApplicantMainHashFromUrl() {
+            // Let the browser handle the anchor jump and hash update first
+            if (window.history && window.history.replaceState) {
+                setTimeout(function() {
+                    // Remove the hash from the URL after navigation
+                    window.history.replaceState(null, document.title, window.location.pathname + window.location.search);
+                }, 0);
+            }
+        }
+
+        function setTabRoles() {
+            // For each individual tab DIV, set aria-hidden attribute (hidden via CSS rule)
+            $(".tab-content").attr("aria-hidden", "true");
+
+            // Get the list of tab links
+            var tabList = $("#DivCatLocTabs ul")
+            tabList.attr("role", "tablist");
+
+            // For each item in the tabs list...
+            $(tabList).find("li > a").each(
+                function (a) {
+                    var tab = $(this)
+                    // Assign aria-selected attribute to the tab control, but do not remove the href
+                    tab.attr("aria-selected", "false").parent().attr("role", "presentation");
+
+                    // Assign aria attribute to the relevant tab panel
+                    $("#" + tab.attr("data-tab")).attr("aria-labelledby", tab.attr("id"));
+
+                    // Set the click event for each tab link
+                    tab.click(function (e) { e.preventDefault(); switchTabs(tab, true); });
+
+                });
+
+            // Set keydown events on tabList item for navigating tabs
+            $(tabList).delegate("a", "keydown",
+                function (e) {
+                    var tab = $(this);
+
+                    switch (e.which) {
+                        case 37: case 38:
+                            if (tab.parent().prev().length != 0) {
+                                tab.parent().prev().find("> a").click();
+                            } else {
+                                $(tabList).find("li:last > a").click();
+                            }
+                            break;
+                        case 39: case 40:
+                            if (tab.parent().next().length != 0) {
+                                tab.parent().next().find("> a").click();
+                            } else {
+                                $(tabList).find("li:first > a").click();
+                            }
+                            break;
+                    }
+                }
+            );
+        }
+
+        function switchTabs(tab, manualClick) {
+            // Change state of previously selected tabList item
+            $("#DivCatLocTabs ul").find("> li.active").removeClass("active").find("> a").attr("aria-selected", "false");
+
+            // Hide previously selected tab panel
+            $(".tab-content:visible").attr("aria-hidden", "true").removeClass("active");
+
+            // Show newly selected tab panel
+            $("#" + tab.attr("data-tab")).attr("aria-hidden", "false").addClass("active");
+
+            // Set state of newly selected tab list item
+            tab.attr("aria-selected", "true").parent().addClass("active");
+
+            //Set focus to the first heading in the newly revealed tab content
+            if(manualClick) {
+                $("#" + tab.attr("data-tab")).find("a, input").first().attr("tabindex", -1).focus();
+            }
+
+        }
+
+        function centerWin(zwidth, zheight) {
+            var winHeight
+            var winWidth
+            winHeight = screen.availHeight
+            winWidth = screen.width
+            if (zwidth > winWidth) { zwidth = winWidth }
+            if (zheight > winHeight) { zheight = winHeight }
+            zleft = parseInt((winWidth / 2) - (zwidth / 2))
+            if (zleft < 10) { zleft = 0 }
+            ztop = parseInt((winHeight / 2) - (zheight / 2))
+            if (ztop < 25) { ztop = 0 }
+            var x = "width=" + zwidth + ",height=" + zheight + ",left=" + zleft + ",top=" + ztop
+            return x
+        }
+
+        var win
+        function openAppWindow(URL) {
+            win = window.open(URL, "applyFor", "location=no,resizable=yes,scrollbars=yes," + centerWin(920, 650))
+            win.focus()
+        }
+
+        function ZipCode_OnKeyPress() {
+            if (window.event.keyCode == 13) {
+                if (Page_ClientValidate("Zip")) {
+                    document.getElementById("BtnZip").click()
+                }
+            }
+        }
+
+
+    </script>
+    <div id="DivHiddenFooter" style="display: none;">Powered by Frontline Technologies - AppliTrack, Applicant Tracking for Educators. Online Job Employment Applications, Web Based Employment Applications for School Districts and Educational Institutions - <a href='http://www.aspexsolutions.com/'>www.aspexsolutions.com</a><br />You can also view <a href='http://www.k12jobspot.com/AL-teaching-jobs'>AL Teaching Jobs</a> at www.k12jobspot.com. K12JobSpot is a site that has thousands of teaching jobs - all from AppliTrack school districts.</div>
+    
+<script type="text/javascript">
+//<![CDATA[
+var Page_Validators =  new Array(document.getElementById("TxtZipCodeRequired"), document.getElementById("regZip"));
+//]]>
+</script>
+
+<script type="text/javascript">
+//<![CDATA[
+var TxtZipCodeRequired = document.all ? document.all["TxtZipCodeRequired"] : document.getElementById("TxtZipCodeRequired");
+TxtZipCodeRequired.controltovalidate = "TxtZipCode";
+TxtZipCodeRequired.errormessage = "*";
+TxtZipCodeRequired.validationGroup = "Zip";
+TxtZipCodeRequired.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+TxtZipCodeRequired.initialvalue = "";
+var regZip = document.all ? document.all["regZip"] : document.getElementById("regZip");
+regZip.controltovalidate = "TxtZipCode";
+regZip.errormessage = "Invalid zipcode";
+regZip.validationGroup = "Zip";
+regZip.evaluationfunction = "RegularExpressionValidatorEvaluateIsValid";
+regZip.validationexpression = "\\d{5}-?(\\d{4})?$";
+//]]>
+</script>
+
+
+<script type="text/javascript">
+//<![CDATA[
+
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function") {
+    ValidatorOnLoad();
+}
+
+function ValidatorOnSubmit() {
+    if (Page_ValidationActive) {
+        return ValidatorCommonOnSubmit();
+    }
+    else {
+        return true;
+    }
+}
+        //]]>
+</script>
+</form>
+
+</body>
+</html>
