@@ -93,6 +93,19 @@ class TextTests(unittest.TestCase):
                 '"description": "<p>Direct evaluation.</p>", "qualifications": "PhD"}]}</script>')
         self.assertEqual(fd.jsonld_text(page), "Direct evaluation. PhD")
 
+    def test_jsonld_escaped_html_is_cleaned(self):
+        # Escaped tags inside structured data must not leak into the text.
+        page = '<script type="application/ld+json">{"@type": "JobPosting", "description": "&lt;p&gt;Lead the &lt;b&gt;MEL&lt;/b&gt; team.&lt;/p&gt;"}</script>'
+        self.assertEqual(fd.jsonld_text(page), "Lead the MEL team.")
+
+    def test_ukg_embedded_posting(self):
+        page = '<script>var o = new US.Opportunity.CandidateOpportunityDetail({"Description": "<p>Run the data team.</p>", "Qualifications": "<li>10 years</li>"});</script>'
+        self.assertEqual(fd.ukg_text(page), "Run the data team. 10 years")
+
+    def test_template_code_is_not_a_posting(self):
+        self.assertTrue(fd.looks_like_code("on : 0 --> 1 && showAllLocations() == false, text: $.t('Opportunity')"))
+        self.assertFalse(fd.looks_like_code("Director of Evaluation. Lead the team and build systems."))
+
     def test_page_text_drops_menus_and_scripts(self):
         page = "<nav>Home Jobs</nav><script>var x=1;</script><main><h1>Director</h1><p>Lead the team.</p></main><footer>(c)</footer>"
         self.assertEqual(fd.page_text(page), "Director Lead the team.")

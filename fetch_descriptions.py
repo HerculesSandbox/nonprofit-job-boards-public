@@ -148,10 +148,30 @@ def jsonld_text(page: str) -> str:
             if isinstance(item, dict) and "JobPosting" in str(item.get("@type", "")):
                 fields = [item.get(k, "") for k in ("description", "responsibilities", "qualifications",
                                                      "skills", "educationRequirements", "experienceRequirements")]
-                text = " ".join(pj.clean_text(f) for f in fields if isinstance(f, str) and f)
+                # Some sites escape the HTML inside the data ("&lt;p&gt;"): unescape first, then strip tags.
+                text = " ".join(pj.clean_text(pj.fb.html.unescape(f)) for f in fields if isinstance(f, str) and f)
                 if text:
                     return text
     return ""
+
+
+def ukg_text(page: str) -> str:
+    """UKG Pro Recruiting pages build the posting from data in a script ("CandidateOpportunityDetail({...})")."""
+    m = re.search(r"CandidateOpportunityDetail\((\{.*?\})\)\s*[;,)]", page, re.S)
+    if not m:
+        return ""
+    try:
+        data = json.loads(m.group(1))                                 # the opportunity's fields
+    except ValueError:
+        return ""
+    keys = ["Description", "Responsibilities", "Qualifications", "PreferredQualifications", "RequiredQualifications"]
+    parts = (pj.clean_text(pj.fb.html.unescape(data.get(k) or "")) for k in keys)
+    return " ".join(p for p in parts if p)                            # skip empty fields (no double spaces)
+
+
+def looks_like_code(text: str) -> bool:
+    """Page-template code (knockout bindings, script fragments) that slipped through as 'visible text'."""
+    return bool(re.search(r"\$\.t\(|function\s*\(|data-bind|&&\s*\w+\(\)", text[:2000]))
 
 
 def page_text(page: str) -> str:
@@ -167,7 +187,11 @@ def fetch_text_for(method: str, url: str) -> Tuple[str, str]:
         text = jsonld_text(raw)                                       # structured job data first
         if len(text) >= THIN_CHARS:
             return text, "jsonld"
-        return page_text(raw), "page"                                 # otherwise the page's visible text
+        text = ukg_text(raw)                                          # UKG's embedded posting data
+        if len(text) >= THIN_CHARS:
+            return text, "ukg"
+        text = page_text(raw)                                         # otherwise the page's visible text
+        return ("", "page (template code only)") if looks_like_code(text) else (text, "page")
     return text_from_api(method, pj.get_json(url)), method            # a system's API
 
 
