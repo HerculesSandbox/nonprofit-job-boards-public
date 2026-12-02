@@ -22,6 +22,7 @@ import json                                       # parse API answers and write 
 import os                                         # check whether the cache file exists
 import re                                         # find addresses, IDs and HTML blocks
 import sys                                        # exit code
+import threading                                  # per-system request limits
 import time                                       # pacing and the time limit
 from typing import Dict, List, Optional, Tuple    # type hints (Python 3.8 style)
 
@@ -33,6 +34,16 @@ MAX_CHARS = 40_000
 THIN_CHARS = 400
 # Pause after each request a worker makes, so no system is hit hard.
 PAUSE_SECONDS = 0.5
+# At most this many requests at once to any one system (Workday answered bursts of 8 with errors).
+PER_SYSTEM = 2
+LIMITS: Dict[str, threading.Semaphore] = {}                           # one gate per system, made on first use
+LIMITS_LOCK = threading.Lock()                                        # guards creating the gates
+
+
+def system_gate(platform: str) -> threading.Semaphore:
+    """The shared gate for one system, so no more than PER_SYSTEM of its requests run at once."""
+    with LIMITS_LOCK:
+        return LIMITS.setdefault(platform, threading.Semaphore(PER_SYSTEM))
 
 
 # ---------------------------------------------------------------------------
@@ -61,6 +72,26 @@ def detail_source(row: Dict[str, str]) -> Tuple[str, str]:
         return "lever", f"https://api.lever.co/v0/postings/{board}/{job_id}"
     if platform == "smartrecruiters" and board and job_id:
         return "smartrecruiters", f"https://api.smartrecruiters.com/v1/companies/{board}/postings/{job_id}"
+    if platform == "oracle":
+        # .../hcmUI/CandidateExperience/en/sites/{site}/job/{id} -> the public requisition-details resource.
+        m = re.match(r"https://([^/]+)/hcmUI/CandidateExperience/[a-z-]+/sites/([A-Za-z0-9_-]+)/job/(\d+)", url, re.I)
+        if m:
+            host, site, req = m.groups()
+            return "oracle", (f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails"
+                              f"?expand=all&onlyData=true&finder=ById;Id=%22{req}%22,siteNumber={site}")
+    if platform == "bamboohr":
+        # https://{company}.bamboohr.com/careers/{id} -> the JSON the page itself loads.
+        m = re.match(r"(https://[a-z0-9-]+\.bamboohr\.com)/careers/(\d+)", url, re.I)
+        if m:
+            return "bamboohr", f"{m.group(1)}/careers/{m.group(2)}/detail"
+    if platform == "workable" and board and job_id:
+        return "workable", f"https://apply.workable.com/api/v2/accounts/{board}/jobs/{job_id}"
+    if platform == "adp":
+        # The posting address carries the company (cid) and requisition (jobId) IDs.
+        cid, jid = re.search(r"cid=([0-9a-f-]{36})", url, re.I), re.search(r"jobId=([^&]+)", url)
+        if cid and jid:
+            return "adp", ("https://workforcenow.adp.com/mascsr/default/careercenter/public/events/staffing/"
+                           f"v1/job-requisitions/{jid.group(1)}?cid={cid.group(1)}&lang=en_US&locale=en_US")
     return "page", url                                                # read the posting page itself
 
 
@@ -86,6 +117,17 @@ def text_from_api(method: str, data) -> str:
         sections = ((data.get("jobAd") or {}).get("sections") or {})  # company, job, qualifications, more
         order = ["jobDescription", "qualifications", "additionalInformation", "companyDescription"]
         return " ".join(pj.clean_text((sections.get(k) or {}).get("text", "")) for k in order)
+    if method == "oracle":
+        item = (data.get("items") or [{}])[0]                         # one requisition per answer
+        keys = ["ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr", "CorporateDescriptionStr"]
+        return " ".join(pj.clean_text(item.get(k) or "") for k in keys).strip()
+    if method == "bamboohr":
+        opening = ((data.get("result") or {}).get("jobOpening") or {})
+        return pj.clean_text(opening.get("description", ""))
+    if method == "workable":
+        return " ".join(pj.clean_text(data.get(k) or "") for k in ("description", "requirements", "benefits")).strip()
+    if method == "adp":
+        return pj.clean_text(data.get("requisitionDescription", ""))
     return ""
 
 
@@ -118,25 +160,30 @@ def page_text(page: str) -> str:
     return pj.clean_text(page)
 
 
+def fetch_text_for(method: str, url: str) -> Tuple[str, str]:
+    """Fetch and convert one posting. Returns (text, method actually used); raises on errors."""
+    if method == "page":
+        raw = pj.fetch_text(url)                                      # the posting page's HTML
+        text = jsonld_text(raw)                                       # structured job data first
+        if len(text) >= THIN_CHARS:
+            return text, "jsonld"
+        return page_text(raw), "page"                                 # otherwise the page's visible text
+    return text_from_api(method, pj.get_json(url)), method            # a system's API
+
+
 def fetch_one(row: Dict[str, str]) -> Dict[str, str]:
     """Fetch one job's text. Never raises: a failure is saved as an empty, marked record."""
     method, url = detail_source(row)
     record = {"job_key": row["job_key"], "job_url": row.get("job_url", ""), "method": method,
               "fetched": datetime.date.today().isoformat(), "text": "", "chars": 0}
     try:
-        if method == "page":
-            raw = pj.fetch_text(url)                                  # the posting page's HTML
-            text = jsonld_text(raw)                                   # structured data first
-            if len(text) >= THIN_CHARS:
-                record["method"] = "jsonld"
-            else:
-                text = page_text(raw)                                 # otherwise the visible text
-        else:
-            text = text_from_api(method, pj.get_json(url))            # a system's API
+        with system_gate(row.get("platform", "")):                    # wait for this system's turn
+            text, record["method"] = fetch_text_for(method, url)
     except Exception as err:                                          # network error, bad JSON, removed job...
-        record["method"] += f" (failed: {type(err).__name__})"
+        code = getattr(err, "code", None)                             # HTTP status when there is one (404, 429...)
+        record["method"] += f" (failed: {type(err).__name__}{' ' + str(code) if code else ''})"
         text = ""
-    record["text"] = text[:MAX_CHARS]
+    record["text"] = text[:MAX_CHARS]                                 # long postings are mostly boilerplate
     record["chars"] = len(record["text"])
     time.sleep(PAUSE_SECONDS)                                         # be polite to the next request
     return record

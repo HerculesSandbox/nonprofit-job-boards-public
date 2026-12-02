@@ -34,8 +34,41 @@ class SourceTests(unittest.TestCase):
                          "https://api.lever.co/v0/postings/exampleorg/abc")
 
     def test_other_systems_read_the_page(self):
-        row = {"platform": "bamboohr", "job_key": "bamboohr:x:9", "job_url": "https://x.bamboohr.com/careers/9"}
-        self.assertEqual(fd.detail_source(row), ("page", "https://x.bamboohr.com/careers/9"))
+        row = {"platform": "paylocity", "job_key": "paylocity:x:9", "job_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/9"}
+        self.assertEqual(fd.detail_source(row), ("page", "https://recruiting.paylocity.com/Recruiting/Jobs/Details/9"))
+
+
+class FeedSourceTests(unittest.TestCase):
+    def test_oracle_bamboohr_workable_adp_use_their_feeds(self):
+        # Each page address should map to the feed its page loads.
+        cases = [
+            ({"platform": "oracle", "job_key": "oracle:b:7", "job_url": "https://abc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7"},
+             "https://abc.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%227%22,siteNumber=CX_1"),
+            ({"platform": "bamboohr", "job_key": "bamboohr:x:59", "job_url": "https://x.bamboohr.com/careers/59"},
+             "https://x.bamboohr.com/careers/59/detail"),
+            ({"platform": "workable", "job_key": "workable:acct:ABC123", "job_url": "https://apply.workable.com/acct/j/ABC123/"},
+             "https://apply.workable.com/api/v2/accounts/acct/jobs/ABC123"),
+            ({"platform": "adp", "job_key": "adp:c:9", "job_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=08f35822-69be-4d43-a247-0563a1b2c3d4&jobId=9001&lang=en_US"},
+             "https://workforcenow.adp.com/mascsr/default/careercenter/public/events/staffing/v1/job-requisitions/9001?cid=08f35822-69be-4d43-a247-0563a1b2c3d4&lang=en_US&locale=en_US"),
+        ]
+        for row, url in cases:
+            self.assertEqual(fd.detail_source(row), (row["platform"], url))
+
+    def test_feed_texts(self):
+        # Oracle joins description and qualifications; empty fields add only spaces, which are trimmed.
+        self.assertEqual(" ".join(fd.text_from_api("oracle", {"items": [{"ExternalDescriptionStr": "<p>Lead MEL.</p>",
+                                                                      "ExternalQualificationsStr": "PhD"}]}).split()),
+                         "Lead MEL. PhD")
+        self.assertIn("Lead MEL.", fd.text_from_api("oracle", {"items": [{"ExternalDescriptionStr": "<p>Lead MEL.</p>"}]}))
+        self.assertEqual(fd.text_from_api("bamboohr", {"result": {"jobOpening": {"description": "<p>Run evaluation.</p>"}}}), "Run evaluation.")
+        self.assertEqual(fd.text_from_api("workable", {"description": "<p>A</p>", "requirements": "<li>B</li>"}), "A B")
+        self.assertEqual(fd.text_from_api("adp", {"requisitionDescription": "<b>C</b>"}), "C")
+
+    def test_failure_records_http_code(self):
+        err = fd.pj.urllib.error.HTTPError("u", 429, "Too Many Requests", {}, None)
+        with mock.patch.object(fd.pj, "get_json", side_effect=err), mock.patch.object(fd, "PAUSE_SECONDS", 0):
+            rec = fd.fetch_one({"job_key": "lever:a:1", "platform": "lever", "job_url": "u"})
+        self.assertEqual(rec["method"], "lever (failed: HTTPError 429)")
 
 
 class TextTests(unittest.TestCase):
