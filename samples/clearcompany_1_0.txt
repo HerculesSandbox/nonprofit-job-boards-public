@@ -1,0 +1,44 @@
+URL: https://nexdine.clearcompany.com/careers
+FINAL: https://nexdine.clearcompany.com/careers
+
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title></title>
+
+        <!-- load fonts for the backbone app -->
+        <link
+            rel="stylesheet"
+            type="text/css"
+            href="https://fonts.googleapis.com/css?family=Merriweather|Great+Vibes|Open+Sans|Roboto:300,400,500|Raleway:300,400,700"
+        />
+
+        <!-- load clearco-ui v1 fonts (Public Sans = body, Atkinson Hyperlegible Next = headings) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="stylesheet"
+            type="text/css"
+            href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        />
+
+        <!--
+    Add in all the necessary script files from the backbone app that we need to make sure are present before doing anything else
+      -->
+        <script src="https://cc-app-static.clearcompany.com/AWS-Production/2026.1202/build/baseBundle.js"></script>
+        <script src="https://cc-app-static.clearcompany.com/AWS-Production/2026.1202/build/js/appConfig.js"></script>
+        <script>
+            window.$ccAppType = 'app';
+        </script>
+      <script type="module" crossorigin src="https://cc-webapp-static.clearcompany.com/clearco-webapp/clearco-webapp-2026.1202.0/assets/index-ETfF2_zl.js"></script>
+      <link rel="stylesheet" crossorigin href="https://cc-webapp-static.clearcompany.com/clearco-webapp/clearco-webapp-2026.1202.0/assets/cc__index-FMfDQ9G1.css">
+    </head>
+
+    <body class="refresh-app-wrapper consumer login-body">
+        <div id="root"></div>
+
+        <script src="https://cc-app-static.clearcompany.com/AWS-Production/2026.1202/build/js/lib/cc/ads.js"></script>
+    </body>
+</html>
