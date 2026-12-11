@@ -10,6 +10,14 @@
   whether to merge it; once I say yes, merge it yourself, so I don't have to switch to GitHub.
 - Never commit secrets. API keys go in `.env` (ignored by git); list the key names in `.env.example`.
 
+## Project notes
+- `NOTES.md` holds decisions, terms, to-dos, open questions and a session log.
+- At the start of a session, read `NOTES.md` before doing anything else.
+- Before finishing, update `NOTES.md` with what changed: new decisions, finished or new to-dos,
+  and one line in the session log. Put the update in the same pull request as the work.
+- When a chat starts getting long, ask me whether to update the notes now.
+- The public-repo rule below applies to the notes too: technical details only.
+
 ## This project
 - A job-board finder for nonprofit and philanthropy roles in impact, data and evaluation.
 - This repo is PUBLIC. Never put personal details in code, comments, commit messages or PRs:
