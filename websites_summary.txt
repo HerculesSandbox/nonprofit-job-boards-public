@@ -1,0 +1,13 @@
+U.S. organizations with no website in orgs.csv: 24087
+Wikidata organizations with a website: 14817
+  of them, organizations on our list: 97
+Organizations to guess for now: 0
+Guesses cleared because another organization claims the site: 0
+
+Checked this run: 0
+Organizations needing a website: 24087; found: 1886
+Found by source: {'wikidata': 97, 'guess': 1789}
+  tier A: 72 of 709
+  tier B: 269 of 2566
+  tier funder: 183 of 8239
+  tier C: 1362 of 12573
