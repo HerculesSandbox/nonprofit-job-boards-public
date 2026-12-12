@@ -1,0 +1,109 @@
+Crawls: CC-MAIN-2026-47, CC-MAIN-2026-43, CC-MAIN-2026-39
+  CC-MAIN-2026-47 paylocity: 2 blocks, 3409 new boards
+  CC-MAIN-2026-47 adp: 3 blocks, 2096 new boards
+  CC-MAIN-2026-47 paycom: 1 blocks, 0 new boards
+  CC-MAIN-2026-47 ukg: 4 blocks, 2355 new boards
+  skipped block cdx-00107.gz @ 289352768 after 3 tries: IncompleteRead(54208 bytes read, 295362 more expected)
+  skipped block cdx-00107.gz @ 289702338 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00107.gz @ 290054065 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00107.gz @ 290400972 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00107.gz @ 290736834 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00107.gz @ 291082067 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00107.gz @ 291424517 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00107.gz @ 291792082 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  CC-MAIN-2026-47 workday: 28 blocks, 2343 new boards
+  skipped block cdx-00083.gz @ 322975435 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00083.gz @ 324012600 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00083.gz @ 323751901 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00083.gz @ 324271526 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00083.gz @ 322732394 after 3 tries: IncompleteRead(229014 bytes read, 14027 more expected)
+  CC-MAIN-2026-47 icims: 16 blocks, 1659 new boards
+  CC-MAIN-2026-47 bamboohr: 4 blocks, 3454 new boards
+  CC-MAIN-2026-47 applicantpro: 2 blocks, 373 new boards
+  CC-MAIN-2026-47 jazzhr: 1 blocks, 68 new boards
+  CC-MAIN-2026-47 isolved: 2 blocks, 263 new boards
+  CC-MAIN-2026-47 dayforce: 5 blocks, 1941 new boards
+  skipped block cdx-00122.gz @ 209874553 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  CC-MAIN-2026-47 paycor: 1 blocks, 0 new boards
+  CC-MAIN-2026-47 greenhouse: 28 blocks, 4281 new boards
+  CC-MAIN-2026-47 lever: 1 blocks, 1 new boards
+  CC-MAIN-2026-47 ashby: 3 blocks, 1118 new boards
+  skipped block cdx-00036.gz @ 638349245 after 3 tries: <HTTPError 503: 'Service Unavailable'>  skipped block cdx-00036.gz @ 638032474 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+
+  skipped block cdx-00036.gz @ 637755704 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00036.gz @ 638671872 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00036.gz @ 639304931 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00036.gz @ 638992975 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  CC-MAIN-2026-47 applitrack: 6 blocks, 0 new boards
+  CC-MAIN-2026-47 neogov: 2 blocks, 0 new boards
+  CC-MAIN-2026-43 paylocity: 2 blocks, 2706 new boards
+  CC-MAIN-2026-43 adp: 3 blocks, 1479 new boards
+  CC-MAIN-2026-43 paycom: 1 blocks, 0 new boards
+  CC-MAIN-2026-43 ukg: 6 blocks, 1073 new boards
+  skipped block cdx-00106.gz @ 792939293 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00106.gz @ 792575433 after 3 tries: IncompleteRead(148023 bytes read, 215837 more expected)
+  skipped block cdx-00106.gz @ 790581096 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00106.gz @ 793642025 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00106.gz @ 793300427 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00106.gz @ 794672505 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00106.gz @ 793987125 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00106.gz @ 794332479 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  CC-MAIN-2026-43 workday: 27 blocks, 1215 new boards
+  CC-MAIN-2026-43 icims: 16 blocks, 1494 new boards
+  CC-MAIN-2026-43 bamboohr: 4 blocks, 1676 new boards
+  CC-MAIN-2026-43 applicantpro: 1 blocks, 259 new boards
+  CC-MAIN-2026-43 jazzhr: 2 blocks, 48 new boards
+  CC-MAIN-2026-43 isolved: 1 blocks, 177 new boards
+  CC-MAIN-2026-43 dayforce: 3 blocks, 239 new boards
+  CC-MAIN-2026-43 paycor: 1 blocks, 0 new boards
+  CC-MAIN-2026-43 greenhouse: 27 blocks, 1051 new boards
+  CC-MAIN-2026-43 lever: 1 blocks, 266 new boards
+  CC-MAIN-2026-43 ashby: 2 blocks, 549 new boards
+  skipped block cdx-00036.gz @ 401421994 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00036.gz @ 400530739 after 3 tries: IncompleteRead(25293 bytes read, 253859 more expected)
+  CC-MAIN-2026-43 applitrack: 6 blocks, 1200 new boards
+  CC-MAIN-2026-43 neogov: 2 blocks, 0 new boards
+  CC-MAIN-2026-39 paylocity: 2 blocks, 2473 new boards
+  CC-MAIN-2026-39 adp: 3 blocks, 1181 new boards
+  CC-MAIN-2026-39 paycom: 1 blocks, 0 new boards
+  CC-MAIN-2026-39 ukg: 4 blocks, 633 new boards
+  skipped block cdx-00106.gz @ 263711458 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00106.gz @ 263335773 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00106.gz @ 264058347 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  skipped block cdx-00106.gz @ 259852304 after 3 tries: IncompleteRead(194544 bytes read, 154977 more expected)
+  skipped block cdx-00106.gz @ 262988338 after 3 tries: IncompleteRead(204238 bytes read, 143197 more expected)
+  CC-MAIN-2026-39 workday: 24 blocks, 889 new boards
+  CC-MAIN-2026-39 icims: 15 blocks, 621 new boards
+  skipped block cdx-00039.gz @ 672998673 after 3 tries: <HTTPError 503: 'Service Unavailable'>
+  CC-MAIN-2026-39 bamboohr: 5 blocks, 1439 new boards
+  CC-MAIN-2026-39 applicantpro: 2 blocks, 210 new boards
+  CC-MAIN-2026-39 jazzhr: 1 blocks, 44 new boards
+  CC-MAIN-2026-39 isolved: 1 blocks, 154 new boards
+  CC-MAIN-2026-39 dayforce: 2 blocks, 143 new boards
+  CC-MAIN-2026-39 paycor: 1 blocks, 1 new boards
+  CC-MAIN-2026-39 greenhouse: 29 blocks, 927 new boards
+  skipped block cdx-00027.gz @ 100490044 after 3 tries: IncompleteRead(173252 bytes read, 99856 more expected)
+  CC-MAIN-2026-39 lever: 1 blocks, 0 new boards
+  CC-MAIN-2026-39 ashby: 8 blocks, 1622 new boards
+  CC-MAIN-2026-39 applitrack: 6 blocks, 780 new boards
+  CC-MAIN-2026-39 neogov: 2 blocks, 0 new boards
+Boards in Common Crawl: 47910; to visit now: 0
+
+Visited this run: 0; still to visit: 0
+Boards visited so far: 53266; with a name: 31766; matched to our list: 2320
+  paylocity: 8588 visited, 8588 named, 850 matched, 0 errors
+  adp: 4756 visited, 0 named, 2 matched, 66 errors
+  ukg: 4061 visited, 0 named, 0 matched, 1722 errors
+  workday: 7509 visited, 106 named, 70 matched, 2873 errors
+  icims: 4112 visited, 2762 named, 86 matched, 756 errors
+  bamboohr: 6671 visited, 6665 named, 608 matched, 6 errors
+  applicantpro: 842 visited, 637 named, 83 matched, 0 errors
+  jazzhr: 160 visited, 160 named, 15 matched, 0 errors
+  isolved: 594 visited, 539 named, 58 matched, 0 errors
+  dayforce: 3838 visited, 2321 named, 43 matched, 1517 errors
+  paycor: 1 visited, 1 named, 0 matched, 0 errors
+  greenhouse: 6259 visited, 4791 named, 189 matched, 1468 errors
+  lever: 286 visited, 228 named, 3 matched, 58 errors
+  ashby: 3289 visited, 2860 named, 58 matched, 428 errors
+  applitrack: 2300 visited, 2108 named, 255 matched, 191 errors
+job_boards.csv: 54637 rows ({'website crawl': 52317, 'both': 1158, 'reverse search': 1162}); organizations with a hiring-system board: 13806
