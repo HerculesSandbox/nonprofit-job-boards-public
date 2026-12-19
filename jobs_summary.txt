@@ -1,0 +1,49 @@
+Boards in job_boards.csv: 11196; with a reader: 8885
+Samples saved: 66
+
+Open jobs: 189495 (7969 new today); with relevant titles: 7267 (714 senior)
+  oracle: 101 boards read, 1 failed, 38950 jobs
+  paylocity: 1728 boards read, 12 failed, 18003 jobs
+  adp: 1450 boards read, 51 failed, 12488 jobs
+  workday: 281 boards read, 266 failed, 11802 jobs
+  ukg: 231 boards read, 222 failed, 10928 jobs
+  usajobs: 1 boards read, 0 failed, 9128 jobs
+  greenhouse: 356 boards read, 20 failed, 6123 jobs
+  bamboohr: 999 boards read, 30 failed, 4207 jobs
+  applicantpro: 345 boards read, 15 failed, 3358 jobs
+  jazzhr: 384 boards read, 0 failed, 3304 jobs
+  isolved: 371 boards read, 6 failed, 2952 jobs
+  smartrecruiters: 33 boards read, 0 failed, 2264 jobs
+  paycor: 198 boards read, 1 failed, 2235 jobs
+  lever: 73 boards read, 4 failed, 1296 jobs
+  ashby: 74 boards read, 6 failed, 773 jobs
+  jobvite: 24 boards read, 1 failed, 657 jobs
+  applicantstack: 71 boards read, 0 failed, 607 jobs
+  breezy: 131 boards read, 7 failed, 532 jobs
+  careerplug: 55 boards read, 1 failed, 329 jobs
+  trinet: 71 boards read, 4 failed, 172 jobs
+  neogov: 5 boards read, 815 failed, 102 jobs
+  hirebridge: 9 boards read, 0 failed, 100 jobs
+  hiringthing: 24 boards read, 3 failed, 84 jobs
+  recruitee: 13 boards read, 3 failed, 36 jobs
+  icims: 0 boards read, 279 failed, 0 jobs
+  workable: 0 boards read, 110 failed, 0 jobs
+Most common errors:
+    815 neogov: error: URLError: <urlopen error timed out>
+    279 icims: error: HTTPError: HTTP Error 504: Gateway Time-out
+    227 workday: error: JSONDecodeError: Expecting value: line 1 column 1 (ch
+    134 ukg: error: HTTPError: HTTP Error 404: Not Found
+    110 workable: error: HTTPError: HTTP Error 429: Too Many Requests
+     88 ukg: error: HTTPError: HTTP Error 403: Forbidden
+     50 adp: error: ValueError: not an ADP Workforce Now board
+     27 bamboohr: error: JSONDecodeError: Expecting value: line 1 column 1 (ch
+     22 workday: error: HTTPError: HTTP Error 404: Not Found
+     20 greenhouse: error: HTTPError: HTTP Error 404: Not Found
+     15 applicantpro: error: ValueError: no domain_id on the board page
+     15 workday: error: HTTPError: HTTP Error 422: Unprocessable Entity
+Run time: 104 min
+Allowed states: 20; pay floor: set
+Jobs read: 189495; shortlisted: 501
+Dropped at each filter: {'topic': 182228, 'level': 6511, 'location': 252, 'pay': 3}
+Shortlist by sector: {'nonprofit': 420, 'government': 81}
+Remote: 66 | pay listed: 79
