@@ -1,0 +1,4 @@
+URL: https://ats.rippling.com/api/v2/board/landtrustsantacruz-careers/jobs
+FINAL: https://ats.rippling.com/api/v2/board/landtrustsantacruz-careers/jobs
+
+ERROR: <HTTPError 403: 'Forbidden'>

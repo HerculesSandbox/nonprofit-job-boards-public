@@ -1,0 +1,49 @@
+Boards in job_boards.csv: 10488; with a reader: 8333
+Samples saved: 66
+
+Open jobs: 175959 (3168 new today); with relevant titles: 6679 (662 senior)
+  oracle: 100 boards read, 1 failed, 38437 jobs
+  paylocity: 1681 boards read, 13 failed, 17541 jobs
+  neogov: 809 boards read, 38 failed, 17197 jobs
+  workday: 343 boards read, 196 failed, 16236 jobs
+  ukg: 290 boards read, 117 failed, 13441 jobs
+  adp: 1270 boards read, 46 failed, 10531 jobs
+  usajobs: 1 boards read, 0 failed, 7213 jobs
+  greenhouse: 344 boards read, 17 failed, 5979 jobs
+  bamboohr: 963 boards read, 32 failed, 3968 jobs
+  jazzhr: 354 boards read, 0 failed, 3093 jobs
+  smartrecruiters: 30 boards read, 0 failed, 2231 jobs
+  paycor: 179 boards read, 1 failed, 1954 jobs
+  lever: 73 boards read, 4 failed, 1139 jobs
+  workable: 82 boards read, 20 failed, 943 jobs
+  ashby: 83 boards read, 6 failed, 821 jobs
+  jobvite: 23 boards read, 1 failed, 626 jobs
+  applicantstack: 64 boards read, 1 failed, 526 jobs
+  breezy: 113 boards read, 5 failed, 505 jobs
+  careerplug: 51 boards read, 1 failed, 269 jobs
+  trinet: 61 boards read, 4 failed, 166 jobs
+  hiringthing: 19 boards read, 2 failed, 53 jobs
+  hirebridge: 7 boards read, 0 failed, 51 jobs
+  recruitee: 11 boards read, 1 failed, 36 jobs
+  icims: 0 boards read, 217 failed, 0 jobs
+  applicantpro: 0 boards read, 328 failed, 0 jobs
+  isolved: 0 boards read, 331 failed, 0 jobs
+Most common errors:
+    331 isolved: error: HTTPError: HTTP Error 503: Service Unavailable
+    328 applicantpro: error: HTTPError: HTTP Error 503: Service Unavailable
+    217 icims: error: URLError: <urlopen error [Errno -2] Name or service n
+    159 workday: error: HTTPError: HTTP Error 429: Too Many Requests
+    117 ukg: error: HTTPError: HTTP Error 404: Not Found
+     46 adp: error: ValueError: not an ADP Workforce Now board
+     38 neogov: error: URLError: <urlopen error timed out>
+     25 workday: error: HTTPError: HTTP Error 404: Not Found
+     23 bamboohr: error: JSONDecodeError: Expecting value: line 1 column 1 (ch
+     19 workable: error: HTTPError: HTTP Error 429: Too Many Requests
+     17 greenhouse: error: HTTPError: HTTP Error 404: Not Found
+     13 paylocity: error: ValueError: no pageData on the board page
+Run time: 86 min
+Allowed states: 20; pay floor: set
+Jobs read: 175959; shortlisted: 432
+Dropped at each filter: {'topic': 169280, 'level': 6001, 'location': 244, 'pay': 2}
+Shortlist by sector: {'nonprofit': 369, 'government': 63}
+Remote: 59 | pay listed: 64
